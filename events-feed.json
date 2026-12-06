@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "events": [
     {
       "title": "Bhagavad Gita Classes (ISKCON Canberra)",
@@ -2889,26 +2889,6 @@
       "state": "Illinois"
     },
     {
-      "title": "Saturday Evening Vishnu Sahasranama Parayanam and Shiva Abhishekam",
-      "category": "Temple Event",
-      "city": "Chicago",
-      "area": "Aurora",
-      "venue": "Sri Venkateswara Swami (Balaji) Temple",
-      "address": "1145 Sullivan Road, Aurora, IL 60506",
-      "dates": "2026-12-05",
-      "recurrence": "",
-      "time": "Sri Vishnu Sahasranama Parayanam 6:00 PM; Sri Siva Abhishekam 6:30 PM",
-      "cost": "",
-      "organizer": "Sri Venkateswara Swami (Balaji) Temple",
-      "contact": "+1 (630) 844-2252",
-      "description": "Part of the temple's Saturday schedule for December 5, 2026, which also includes morning Suprabhatha seva, abhishekams, Satyanarayana Vratam and Srivari Kalyanotsavam by pre-booking, and Ekantha Seva at 8:30 PM.",
-      "source_url": "https://svsbalaji.org/",
-      "verified_on": "2026-12-05",
-      "source_quality": "official",
-      "country": "United States",
-      "state": "Illinois"
-    },
-    {
       "title": "Vaikunta Ekadashi",
       "category": "Temple Event",
       "city": "Chicago",
@@ -3189,26 +3169,6 @@
       "state": "Texas"
     },
     {
-      "title": "Karya Siddhi Hanuman Abhisheka and Annaprasada Seva",
-      "category": "Annadanam",
-      "city": "Dallas",
-      "area": "Frisco",
-      "venue": "Karya Siddhi Hanuman Temple",
-      "address": "",
-      "dates": "2026-12-05",
-      "recurrence": "",
-      "time": "Hanuman Abhisheka 8:00 AM to 9:30 AM; Annaprasada Seva (lunch) 12:30 PM to 2:00 PM at JMH Pavilion; Hanuman Chalisa and Aarati 11:45 AM to 12:15 PM and 7:45 PM to 8:15 PM",
-      "cost": "",
-      "organizer": "Karya Siddhi Hanuman Temple",
-      "contact": "",
-      "description": "Saturday program at the Frisco Hanuman temple including the Karya Siddhi Hanuman Abhisheka, Sahasralingarchana and Rudrabhisheka, and Annaprasada Seva lunch served at the JMH Pavilion.",
-      "source_url": "https://dallashanuman.org/",
-      "verified_on": "2026-12-05",
-      "source_quality": "official",
-      "country": "United States",
-      "state": "Texas"
-    },
-    {
       "title": "Vaikunta Ekadashi",
       "category": "Temple Event",
       "city": "Dallas",
@@ -3407,6 +3367,26 @@
       "source_quality": "official",
       "country": "United States",
       "state": "Washington"
+    },
+    {
+      "title": "Mandala Pooja for Sri Ayyappa Swami",
+      "category": "Group Pooja",
+      "city": "Chicago",
+      "area": "Aurora",
+      "venue": "Sri Venkateswara Swami (Balaji) Temple",
+      "address": "1145 Sullivan Road, Aurora, IL 60506",
+      "dates": "2026-12-06 to 2027-01-13",
+      "recurrence": "Daily",
+      "time": "",
+      "cost": "",
+      "organizer": "Sri Venkateswara Swami (Balaji) Temple",
+      "contact": "+1 (630) 844-2252",
+      "description": "Daily Mandala Pooja for Sri Ayyappa Swami at the Balaji Temple in Aurora, beginning December 6, 2026 with Abhishekam for Sri Ayyappa Swami (Utsava Murthi) at 11:00 AM, running daily to January 13, 2027, per the temple's published schedule.",
+      "source_url": "https://svsbalaji.org/",
+      "verified_on": "2026-12-06",
+      "source_quality": "official",
+      "country": "United States",
+      "state": "Illinois"
     }
   ]
 }
