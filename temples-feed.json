@@ -694,7 +694,8 @@
     }
    ],
    "state": "Andhra Pradesh",
-   "stateTe": "ఆంధ్రప్రదేశ్"
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India"
   },
   {
    "booking": {
@@ -791,7 +792,8 @@
    ],
    "specialQuotas": [],
    "state": "Andhra Pradesh",
-   "stateTe": "ఆంధ్రప్రదేశ్"
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India"
   },
   {
    "booking": {
@@ -1130,7 +1132,8 @@
    ],
    "specialQuotas": [],
    "state": "Andhra Pradesh",
-   "stateTe": "ఆంధ్రప్రదేశ్"
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India"
   },
   {
    "booking": {
@@ -1702,7 +1705,8 @@
    ],
    "specialQuotas": [],
    "state": "Telangana",
-   "stateTe": "తెలంగాణ"
+   "stateTe": "తెలంగాణ",
+   "country": "India"
   },
   {
    "booking": {
@@ -2100,7 +2104,8 @@
    ],
    "specialQuotas": [],
    "state": "Andhra Pradesh",
-   "stateTe": "ఆంధ్రప్రదేశ్"
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India"
   },
   {
    "booking": {
@@ -2627,7 +2632,8 @@
    ],
    "specialQuotas": [],
    "state": "Andhra Pradesh",
-   "stateTe": "ఆంధ్రప్రదేశ్"
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India"
   },
   {
    "booking": {
@@ -3254,7 +3260,8 @@
    ],
    "specialQuotas": [],
    "state": "Telangana",
-   "stateTe": "తెలంగాణ"
+   "stateTe": "తెలంగాణ",
+   "country": "India"
   },
   {
    "booking": {
@@ -3626,7 +3633,8 @@
    ],
    "specialQuotas": [],
    "state": "Telangana",
-   "stateTe": "తెలంగాణ"
+   "stateTe": "తెలంగాణ",
+   "country": "India"
   },
   {
    "booking": {
@@ -4014,7 +4022,8 @@
    ],
    "specialQuotas": [],
    "state": "Telangana",
-   "stateTe": "తెలంగాణ"
+   "stateTe": "తెలంగాణ",
+   "country": "India"
   },
   {
    "booking": {
@@ -4256,7 +4265,8 @@
    ],
    "specialQuotas": [],
    "state": "Telangana",
-   "stateTe": "తెలంగాణ"
+   "stateTe": "తెలంగాణ",
+   "country": "India"
   },
   {
    "booking": {
@@ -4584,7 +4594,8 @@
    ],
    "specialQuotas": [],
    "state": "Andhra Pradesh",
-   "stateTe": "ఆంధ్రప్రదేశ్"
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India"
   },
   {
    "booking": {
@@ -5040,7 +5051,8 @@
     }
    ],
    "state": "Kerala",
-   "stateTe": "కేరళ"
+   "stateTe": "కేరళ",
+   "country": "India"
   },
   {
    "booking": {
@@ -5290,7 +5302,8 @@
    ],
    "specialQuotas": [],
    "state": "Pennsylvania",
-   "stateTe": "పెన్సిల్వేనియా"
+   "stateTe": "పెన్సిల్వేనియా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -5407,7 +5420,8 @@
    ],
    "specialQuotas": [],
    "state": "New Jersey",
-   "stateTe": "న్యూజెర్సీ"
+   "stateTe": "న్యూజెర్సీ",
+   "country": "United States"
   },
   {
    "booking": {
@@ -5610,7 +5624,8 @@
    ],
    "specialQuotas": [],
    "state": "Texas",
-   "stateTe": "టెక్సాస్"
+   "stateTe": "టెక్సాస్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -5735,7 +5750,8 @@
    ],
    "specialQuotas": [],
    "state": "Texas",
-   "stateTe": "టెక్సాస్"
+   "stateTe": "టెక్సాస్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -5907,7 +5923,8 @@
    ],
    "specialQuotas": [],
    "state": "New York",
-   "stateTe": "న్యూయార్క్"
+   "stateTe": "న్యూయార్క్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -6173,7 +6190,8 @@
    ],
    "specialQuotas": [],
    "state": "California",
-   "stateTe": "కాలిఫోర్నియా"
+   "stateTe": "కాలిఫోర్నియా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -6320,7 +6338,8 @@
    ],
    "specialQuotas": [],
    "state": "California",
-   "stateTe": "కాలిఫోర్నియా"
+   "stateTe": "కాలిఫోర్నియా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -6497,7 +6516,8 @@
    ],
    "specialQuotas": [],
    "state": "Georgia",
-   "stateTe": "జార్జియా"
+   "stateTe": "జార్జియా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -6710,7 +6730,8 @@
     }
    ],
    "state": "Maryland",
-   "stateTe": "మేరీల్యాండ్"
+   "stateTe": "మేరీల్యాండ్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -6877,7 +6898,8 @@
    ],
    "specialQuotas": [],
    "state": "England",
-   "stateTe": "ఇంగ్లాండ్"
+   "stateTe": "ఇంగ్లాండ్",
+   "country": "United Kingdom"
   },
   {
    "booking": {
@@ -7050,7 +7072,8 @@
    ],
    "specialQuotas": [],
    "state": "England",
-   "stateTe": "ఇంగ్లాండ్"
+   "stateTe": "ఇంగ్లాండ్",
+   "country": "United Kingdom"
   },
   {
    "booking": {
@@ -7339,7 +7362,8 @@
    ],
    "specialQuotas": [],
    "state": "England",
-   "stateTe": "ఇంగ్లాండ్"
+   "stateTe": "ఇంగ్లాండ్",
+   "country": "United Kingdom"
   },
   {
    "booking": {
@@ -7470,7 +7494,8 @@
    ],
    "specialQuotas": [],
    "state": "England",
-   "stateTe": "ఇంగ్లాండ్"
+   "stateTe": "ఇంగ్లాండ్",
+   "country": "United Kingdom"
   },
   {
    "booking": {
@@ -7582,7 +7607,8 @@
    ],
    "specialQuotas": [],
    "state": "England",
-   "stateTe": "ఇంగ్లాండ్"
+   "stateTe": "ఇంగ్లాండ్",
+   "country": "United Kingdom"
   },
   {
    "booking": {
@@ -7744,7 +7770,8 @@
    ],
    "specialQuotas": [],
    "state": "Ontario",
-   "stateTe": "ఒంటారియో"
+   "stateTe": "ఒంటారియో",
+   "country": "Canada"
   },
   {
    "booking": {
@@ -7938,7 +7965,8 @@
    ],
    "specialQuotas": [],
    "state": "Ontario",
-   "stateTe": "ఒంటారియో"
+   "stateTe": "ఒంటారియో",
+   "country": "Canada"
   },
   {
    "booking": {
@@ -8163,7 +8191,8 @@
    ],
    "specialQuotas": [],
    "state": "New South Wales",
-   "stateTe": "న్యూ సౌత్ వేల్స్"
+   "stateTe": "న్యూ సౌత్ వేల్స్",
+   "country": "Australia"
   },
   {
    "booking": {
@@ -8252,7 +8281,8 @@
    ],
    "specialQuotas": [],
    "state": "Victoria",
-   "stateTe": "విక్టోరియా"
+   "stateTe": "విక్టోరియా",
+   "country": "Australia"
   },
   {
    "booking": {
@@ -8398,7 +8428,8 @@
    ],
    "specialQuotas": [],
    "state": "Singapore",
-   "stateTe": "సింగపూర్"
+   "stateTe": "సింగపూర్",
+   "country": "Singapore"
   },
   {
    "booking": {
@@ -8598,7 +8629,8 @@
    ],
    "specialQuotas": [],
    "state": "Singapore",
-   "stateTe": "సింగపూర్"
+   "stateTe": "సింగపూర్",
+   "country": "Singapore"
   },
   {
    "booking": {
@@ -8673,7 +8705,8 @@
    ],
    "specialQuotas": [],
    "state": "Selangor",
-   "stateTe": "సెలంగోర్"
+   "stateTe": "సెలంగోర్",
+   "country": "Malaysia"
   },
   {
    "booking": {
@@ -8790,7 +8823,8 @@
     }
    ],
    "state": "Abu Dhabi",
-   "stateTe": "అబుదాబి"
+   "stateTe": "అబుదాబి",
+   "country": "United Arab Emirates"
   },
   {
    "booking": {
@@ -8861,7 +8895,8 @@
    ],
    "specialQuotas": [],
    "state": "Dubai",
-   "stateTe": "దుబాయ్"
+   "stateTe": "దుబాయ్",
+   "country": "United Arab Emirates"
   },
   {
    "booking": {
@@ -8961,7 +8996,8 @@
    ],
    "specialQuotas": [],
    "state": "Colorado",
-   "stateTe": "కోలోరాడో"
+   "stateTe": "కోలోరాడో",
+   "country": "United States"
   },
   {
    "booking": {
@@ -9065,7 +9101,8 @@
    ],
    "specialQuotas": [],
    "state": "Colorado",
-   "stateTe": "కోలోరాడో"
+   "stateTe": "కోలోరాడో",
+   "country": "United States"
   },
   {
    "booking": {
@@ -9165,7 +9202,8 @@
    ],
    "specialQuotas": [],
    "state": "Minnesota",
-   "stateTe": "మిన్నెసోటా"
+   "stateTe": "మిన్నెసోటా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -9295,7 +9333,8 @@
    ],
    "specialQuotas": [],
    "state": "Missouri",
-   "stateTe": "మిస్సోరి"
+   "stateTe": "మిస్సోరి",
+   "country": "United States"
   },
   {
    "booking": {
@@ -9525,7 +9564,8 @@
    ],
    "specialQuotas": [],
    "state": "Texas",
-   "stateTe": "టెక్సాస్"
+   "stateTe": "టెక్సాస్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -9648,7 +9688,8 @@
    ],
    "specialQuotas": [],
    "state": "Texas",
-   "stateTe": "టెక్సాస్"
+   "stateTe": "టెక్సాస్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -9770,7 +9811,8 @@
    ],
    "specialQuotas": [],
    "state": "Texas",
-   "stateTe": "టెక్సాస్"
+   "stateTe": "టెక్సాస్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -9984,7 +10026,8 @@
    ],
    "specialQuotas": [],
    "state": "Wisconsin",
-   "stateTe": "విస్కాన్సిన్"
+   "stateTe": "విస్కాన్సిన్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -10106,7 +10149,8 @@
    ],
    "specialQuotas": [],
    "state": "Nebraska",
-   "stateTe": "నెబ్రాస్కా"
+   "stateTe": "నెబ్రాస్కా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -10360,7 +10404,8 @@
    ],
    "specialQuotas": [],
    "state": "Massachusetts",
-   "stateTe": "మసాచుసెట్స్"
+   "stateTe": "మసాచుసెట్స్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -10648,7 +10693,8 @@
    ],
    "specialQuotas": [],
    "state": "New Jersey",
-   "stateTe": "న్యూజెర్సీ"
+   "stateTe": "న్యూజెర్సీ",
+   "country": "United States"
   },
   {
    "booking": {
@@ -10843,7 +10889,8 @@
    ],
    "specialQuotas": [],
    "state": "Pennsylvania",
-   "stateTe": "పెన్సిల్వేనియా"
+   "stateTe": "పెన్సిల్వేనియా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -11061,7 +11108,8 @@
    ],
    "specialQuotas": [],
    "state": "Maryland",
-   "stateTe": "మేరీల్యాండ్"
+   "stateTe": "మేరీల్యాండ్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -11243,7 +11291,8 @@
    ],
    "specialQuotas": [],
    "state": "Virginia",
-   "stateTe": "వర్జీనియా"
+   "stateTe": "వర్జీనియా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -11489,7 +11538,8 @@
    ],
    "specialQuotas": [],
    "state": "Virginia",
-   "stateTe": "వర్జీనియా"
+   "stateTe": "వర్జీనియా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -11714,7 +11764,8 @@
    ],
    "specialQuotas": [],
    "state": "North Carolina",
-   "stateTe": "నార్త్ కరోలినా"
+   "stateTe": "నార్త్ కరోలినా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -11903,7 +11954,8 @@
    ],
    "specialQuotas": [],
    "state": "Georgia",
-   "stateTe": "జార్జియా"
+   "stateTe": "జార్జియా",
+   "country": "United States"
   },
   {
    "booking": {
@@ -12076,7 +12128,8 @@
    ],
    "specialQuotas": [],
    "state": "Illinois",
-   "stateTe": "ఇల్లినాయిస్"
+   "stateTe": "ఇల్లినాయిస్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -12326,7 +12379,8 @@
    ],
    "specialQuotas": [],
    "state": "Maryland",
-   "stateTe": "మేరీల్యాండ్"
+   "stateTe": "మేరీల్యాండ్",
+   "country": "United States"
   },
   {
    "booking": {
@@ -12518,7 +12572,8 @@
    ],
    "specialQuotas": [],
    "state": "Ontario",
-   "stateTe": "ఒంటారియో"
+   "stateTe": "ఒంటారియో",
+   "country": "Canada"
   },
   {
    "booking": {
@@ -12754,7 +12809,8 @@
    ],
    "specialQuotas": [],
    "state": "Ontario",
-   "stateTe": "ఒంటారియో"
+   "stateTe": "ఒంటారియో",
+   "country": "Canada"
   },
   {
    "booking": {
@@ -12861,7 +12917,8 @@
    ],
    "specialQuotas": [],
    "state": "Alberta",
-   "stateTe": "ఆల్బర్టా"
+   "stateTe": "ఆల్బర్టా",
+   "country": "Canada"
   },
   {
    "booking": {
@@ -12998,7 +13055,8 @@
    ],
    "specialQuotas": [],
    "state": "England",
-   "stateTe": "ఇంగ్లాండ్"
+   "stateTe": "ఇంగ్లాండ్",
+   "country": "United Kingdom"
   },
   {
    "booking": {
@@ -13093,7 +13151,8 @@
    ],
    "specialQuotas": [],
    "state": "England",
-   "stateTe": "ఇంగ్లాండ్"
+   "stateTe": "ఇంగ్లాండ్",
+   "country": "United Kingdom"
   },
   {
    "booking": {
@@ -13203,7 +13262,8 @@
     }
    ],
    "state": "Scotland",
-   "stateTe": "స్కాట్లాండ్"
+   "stateTe": "స్కాట్లాండ్",
+   "country": "United Kingdom"
   },
   {
    "booking": {
@@ -13339,7 +13399,8 @@
    ],
    "specialQuotas": [],
    "state": "New South Wales",
-   "stateTe": "న్యూ సౌత్ వేల్స్"
+   "stateTe": "న్యూ సౌత్ వేల్స్",
+   "country": "Australia"
   },
   {
    "booking": {
@@ -13597,7 +13658,8 @@
    ],
    "specialQuotas": [],
    "state": "Victoria",
-   "stateTe": "విక్టోరియా"
+   "stateTe": "విక్టోరియా",
+   "country": "Australia"
   },
   {
    "booking": {
@@ -13708,7 +13770,8 @@
    ],
    "specialQuotas": [],
    "state": "Queensland",
-   "stateTe": "క్వీన్స్‌ల్యాండ్"
+   "stateTe": "క్వీన్స్‌ల్యాండ్",
+   "country": "Australia"
   },
   {
    "booking": {
@@ -13858,7 +13921,8 @@
    ],
    "specialQuotas": [],
    "state": "Western Australia",
-   "stateTe": "పశ్చిమ ఆస్ట్రేలియా"
+   "stateTe": "పశ్చిమ ఆస్ట్రేలియా",
+   "country": "Australia"
   },
   {
    "booking": {
@@ -14051,7 +14115,8 @@
    ],
    "specialQuotas": [],
    "state": "Auckland Region",
-   "stateTe": "ఆక్లాండ్ ప్రాంతం"
+   "stateTe": "ఆక్లాండ్ ప్రాంతం",
+   "country": "New Zealand"
   },
   {
    "booking": {
@@ -14201,7 +14266,8 @@
    ],
    "specialQuotas": [],
    "state": "Singapore",
-   "stateTe": "సింగపూర్"
+   "stateTe": "సింగపూర్",
+   "country": "Singapore"
   },
   {
    "booking": {
@@ -14298,7 +14364,8 @@
    ],
    "specialQuotas": [],
    "state": "Singapore",
-   "stateTe": "సింగపూర్"
+   "stateTe": "సింగపూర్",
+   "country": "Singapore"
   },
   {
    "booking": {
@@ -14439,7 +14506,8 @@
    ],
    "specialQuotas": [],
    "state": "Federal Territory of Kuala Lumpur",
-   "stateTe": "కౌలాలంపూర్ సమాఖ్య భూభాగం"
+   "stateTe": "కౌలాలంపూర్ సమాఖ్య భూభాగం",
+   "country": "Malaysia"
   },
   {
    "booking": {
@@ -14560,7 +14628,8 @@
    ],
    "specialQuotas": [],
    "state": "Muscat Governorate, Oman",
-   "stateTe": "మస్కట్ గవర్నరేట్, ఒమన్"
+   "stateTe": "మస్కట్ గవర్నరేట్, ఒమన్",
+   "country": "Oman"
   },
   {
    "booking": {
@@ -14665,7 +14734,8 @@
    ],
    "specialQuotas": [],
    "state": "Muscat Governorate, Oman",
-   "stateTe": "మస్కట్ గవర్నరేట్, ఒమన్"
+   "stateTe": "మస్కట్ గవర్నరేట్, ఒమన్",
+   "country": "Oman"
   },
   {
    "booking": {
@@ -14746,7 +14816,8 @@
    ],
    "specialQuotas": [],
    "state": "Capital Governorate, Bahrain",
-   "stateTe": "రాజధాని గవర్నరేట్, బహ్రెయిన్"
+   "stateTe": "రాజధాని గవర్నరేట్, బహ్రెయిన్",
+   "country": "Bahrain"
   },
   {
    "booking": {
@@ -14851,7 +14922,8 @@
    ],
    "specialQuotas": [],
    "state": "North Rhine-Westphalia, Germany",
-   "stateTe": "నార్త్ రైన్-వెస్ట్‌ఫాలియా, జర్మనీ"
+   "stateTe": "నార్త్ రైన్-వెస్ట్‌ఫాలియా, జర్మనీ",
+   "country": "Germany"
   },
   {
    "booking": {
@@ -14959,7 +15031,8 @@
    ],
    "specialQuotas": [],
    "state": "Canton of Zurich, Switzerland",
-   "stateTe": "జ్యూరిచ్ కాంటన్, స్విట్జర్లాండ్"
+   "stateTe": "జ్యూరిచ్ కాంటన్, స్విట్జర్లాండ్",
+   "country": "Switzerland"
   },
   {
    "booking": {
@@ -15175,7 +15248,8 @@
    ],
    "specialQuotas": [],
    "state": "Île-de-France, France",
-   "stateTe": "ఇల్-ద-ఫ్రాన్స్, ఫ్రాన్స్"
+   "stateTe": "ఇల్-ద-ఫ్రాన్స్, ఫ్రాన్స్",
+   "country": "France"
   },
   {
    "booking": {
@@ -15355,7 +15429,8 @@
    ],
    "specialQuotas": [],
    "state": "Gauteng, South Africa",
-   "stateTe": "గౌటెంగ్, దక్షిణాఫ్రికా"
+   "stateTe": "గౌటెంగ్, దక్షిణాఫ్రికా",
+   "country": "South Africa"
   },
   {
    "booking": {
@@ -15457,7 +15532,8 @@
    ],
    "specialQuotas": [],
    "state": "Western Division, Fiji",
-   "stateTe": "పశ్చిమ విభాగం, ఫిజీ"
+   "stateTe": "పశ్చిమ విభాగం, ఫిజీ",
+   "country": "Fiji"
   }
  ],
  "version": 1
