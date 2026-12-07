@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "temples": [
   {
    "booking": {
@@ -236,10 +236,10 @@
     "en": "The Lord of the Seven Hills — among the most visited temples in the world, where devotees believe Sri Venkateswara grants the boons of those who climb to Him.",
     "te": "ఏడుకొండల స్వామి — ప్రపంచంలోనే అత్యధికంగా భక్తులు దర్శించే ఆలయాల్లో ఒకటి; తన వద్దకు ఎక్కి వచ్చే భక్తుల కోరికలను శ్రీ వేంకటేశ్వరుడు తీరుస్తాడని భక్తుల విశ్వాసం."
    },
-   "heroImage": null,
+   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg",
    "id": "tirumala",
-   "imageCredit": null,
-   "imageLicense": null,
+   "imageCredit": "Nikhilb239 / Wikimedia Commons",
+   "imageLicense": "CC BY-SA 4.0",
    "lastVerified": "2026-12-06",
    "mapsUrl": null,
    "name": {
@@ -748,7 +748,7 @@
     "en": "The presiding deity of Vijayawada — Goddess Kanaka Durga on Indrakeeladri hill, on the banks of the Krishna River, with Sri Malleswara Swamy worshipped beside her.",
     "te": "విజయవాడ అధిదేవత — కృష్ణా నది ఒడ్డున ఇంద్రకీలాద్రి కొండపై శ్రీ మల్లేశ్వర స్వామితో కలిసి వెలసిన శ్రీ కనక దుర్గాదేవి."
    },
-   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bezawada_Kanaka_Durga_Temple.jpg/500px-Bezawada_Kanaka_Durga_Temple.jpg",
+   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bezawada_Kanaka_Durga_Temple.jpg/960px-Bezawada_Kanaka_Durga_Temple.jpg",
    "id": "vijayawada-kanaka-durga",
    "imageCredit": "EnrichIndegi / Wikimedia Commons",
    "imageLicense": "CC BY-SA 4.0",
@@ -858,7 +858,7 @@
     "en": "Shiva as the Vayu (air) Lingam on the banks of the Swarnamukhi, with Goddess Gnana Prasunambika — famed across India for the Rahu-Ketu Sarpa Dosha Nivarana Puja.",
     "te": "స్వర్ణముఖి నది ఒడ్డున జ్ఞాన ప్రసూనాంబిక సమేతంగా వాయు లింగంగా వెలసిన శివుడు — రాహు-కేతు సర్పదోష నివారణ పూజకు దేశవ్యాప్తంగా ప్రసిద్ధి చెందిన క్షేత్రం."
    },
-   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Srikalahasti_temple_and_Hill.jpg/960px-Srikalahasti_temple_and_Hill.jpg",
+   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Srikalahasti_temple_and_Hill.jpg/1280px-Srikalahasti_temple_and_Hill.jpg",
    "id": "srikalahasti",
    "imageCredit": "iMahesh / Wikimedia Commons",
    "imageLicense": "CC BY-SA 4.0",
@@ -1261,7 +1261,7 @@
     "en": "The Pancha Narasimha Kshetram — the Lord in five forms in a hill cave, in a black-granite temple rebuilt in 2022, about 60 km from Hyderabad.",
     "te": "పంచ నరసింహ క్షేత్రం — కొండ గుహలో ఐదు రూపాల్లో వెలసిన స్వామి; 2022లో పునర్నిర్మించిన నల్లరాతి ఆలయం, హైదరాబాద్‌కు సుమారు 60 కి.మీ."
    },
-   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/30/Yadadri_Temple_on_the_hilltop.jpg",
+   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Yadadri_Temple_on_the_hilltop.jpg/1280px-Yadadri_Temple_on_the_hilltop.jpg",
    "id": "yadagirigutta",
    "imageCredit": "Saket789 / Wikimedia Commons",
    "imageLicense": "CC BY-SA 4.0",
@@ -1840,7 +1840,7 @@
     "en": "The Lord who shows his true Varaha–Narasimha form only once a year — on every other day he rests under a covering of sandalwood paste, revealed at Chandanotsavam on Akshaya Tritiya.",
     "te": "ఏటా ఒక్క రోజు మాత్రమే నిజరూపంలో కనిపించే వరాహ–నరసింహుడు — మిగతా రోజులన్నీ చందనపు పూతతో ఉంటారు; అక్షయ తృతీయ నాడు చందనోత్సవంలో నిజరూప దర్శనం లభిస్తుంది."
    },
-   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/81/Simhachalam_Gopuram.jpg",
+   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Simhachalam_Gopuram.jpg/1280px-Simhachalam_Gopuram.jpg",
    "id": "simhachalam",
    "imageCredit": "Anirudh Emani / Wikimedia Commons",
    "imageLicense": "CC BY-SA 3.0",
@@ -2742,7 +2742,7 @@
     "en": "Dakshina Ayodhya — the 17th-century temple built by Bhakta Ramadasu on the banks of the Godavari, where the state celebrates the Sita Rama Kalyanam every Sri Rama Navami.",
     "te": "దక్షిణ అయోధ్య — గోదావరి తీరంలో భక్త రామదాసు 17వ శతాబ్దంలో నిర్మించిన ఆలయం; ప్రతి శ్రీ రామ నవమికి ఇక్కడ రాష్ట్ర ప్రభుత్వం సీతా రామ కల్యాణం జరుపుతుంది."
    },
-   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sri_sita_rama_temple_bhadrachalam_temple_view.jpg",
+   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sri_sita_rama_temple_bhadrachalam_temple_view.jpg/1280px-Sri_sita_rama_temple_bhadrachalam_temple_view.jpg",
    "id": "bhadrachalam",
    "imageCredit": "WithShivaram / Wikimedia Commons",
    "imageLicense": "CC BY-SA 4.0",
@@ -3387,10 +3387,10 @@
     "en": "Revered as Dakshina Kasi, the Kashi of the South — famed for Kode Mokku, the vow in which a devotee leads a bull (kode) around the shrine, and for the sacred Dharma Gundam tank.",
     "te": "'దక్షిణ కాశీ'గా ప్రసిద్ధి — భక్తుడు కోడెను (ఎద్దును) ఆలయం చుట్టూ తిప్పే కోడె మొక్కుకు, పవిత్ర ధర్మ గుండానికి ప్రసిద్ధి."
    },
-   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sri_Raja_Rajeshwara_temple.jpg",
+   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Vemalawada_Ramanna_Temple.jpg",
    "id": "vemulawada",
-   "imageCredit": "Thistheyear2023 via Wikimedia Commons",
-   "imageLicense": "CC BY-SA 4.0",
+   "imageCredit": "RATHOD SRAVAN / Wikimedia Commons",
+   "imageLicense": "CC0 1.0 (Public domain)",
    "lastVerified": "2026-12-06",
    "mapsUrl": null,
    "name": {
@@ -4389,7 +4389,7 @@
     "en": "The swayambhu Vinayaka who sits in a well that is always full of water — the Satya Peetham, where disputes are settled by a solemn oath before the Lord.",
     "te": "ఎల్లప్పుడూ నీటితో నిండి ఉండే బావిలో కొలువైన స్వయంభూ వినాయకుడు — స్వామి సాక్షిగా ప్రమాణం చేసి వివాదాలు తీర్చుకునే సత్య పీఠంగా ఈ క్షేత్రం ప్రసిద్ధి."
    },
-   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/2d/View_of_Kanipakam_Temple%2C_Chittoor_district.jpg",
+   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/View_of_Kanipakam_Temple%2C_Chittoor_district.jpg/1280px-View_of_Kanipakam_Temple%2C_Chittoor_district.jpg",
    "id": "kanipakam",
    "imageCredit": "Adityamadhav83 / Wikimedia Commons",
    "imageLicense": "Attribution — dual-licensed on Wikimedia Commons; any use permitted with attribution",
@@ -4698,7 +4698,7 @@
     "en": "The Mandala–Makaravilakku pilgrimage: after a 41-day vratham, devotees carry the irumudi up the forest hill from Pamba and climb the 18 holy steps to Lord Ayyappa — in a temple that opens only in season.",
     "te": "మండల–మకరవిళక్కు తీర్థయాత్రకు నిలయం — 41 రోజుల వ్రతం తర్వాత భక్తులు ఇరుముడి కట్టును తలపై మోసుకుని పంబ నుండి అటవీ కొండ ఎక్కి, 18 పవిత్ర మెట్లు ఎక్కి అయ్యప్ప స్వామిని దర్శించుకుంటారు — సీజన్‌లో మాత్రమే తెరుచుకునే ఆలయంలో."
    },
-   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Sabarimala_sannidhaanam.jpg",
+   "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sabarimala_sannidhaanam.jpg/1280px-Sabarimala_sannidhaanam.jpg",
    "id": "sabarimala",
    "imageCredit": "Ambannan007 / Wikimedia Commons",
    "imageLicense": "CC0 1.0 (Public domain)",
