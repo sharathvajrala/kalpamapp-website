@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "events": [
   {
    "title": "Bhagavad Gita Classes (ISKCON Canberra)",
@@ -6047,6 +6047,26 @@
    "source_quality": "official",
    "country": "United States",
    "state": "Washington"
+  },
+  {
+   "title": "Sankanthi Sambaralu",
+   "category": "Cultural",
+   "city": "Erie",
+   "area": "Erie",
+   "venue": "Erie High School",
+   "address": "3180 CO Rd 5, Erie, CO 80516",
+   "dates": "January 16, 2027",
+   "recurrence": "",
+   "time": "4:00 PM – 10:00 PM",
+   "cost": "",
+   "organizer": "Colorado Sankranthi",
+   "contact": "",
+   "description": "The main Colorado Sankranthi Sambaralu 2027 celebration in Erie takes place on Saturday, January 16, 2027, from 4:00 PM to 10:00 PM at Erie High School (3180 CO Rd 5, Erie, CO 80516).",
+   "source_url": "http://www.coloradosankranthi.org/",
+   "verified_on": "2026-12-08",
+   "source_quality": "official",
+   "country": "United States",
+   "state": "Colorado"
   }
  ]
 }
