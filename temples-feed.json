@@ -167,6 +167,7 @@
       }
      },
      {
+      "currency": "INR",
       "mode": "online-booking",
       "name": {
        "en": "Special Entry Darshan",
@@ -177,6 +178,7 @@
        "te": "సమయ-నిర్దేశిత ప్రవేశ దర్శనం, అధికారిక టీటీడీ పోర్టల్‌లో మాత్రమే బుక్ చేసుకోవాలి. నెలవారీ కోటా సుమారు మూడు నెలల ముందు విడుదల అవుతుంది (ఫిబ్రవరి 2027 కోసం, 2026 నవంబర్ 24న ఉదయం 10 గంటలకు); ప్రసిద్ధ తేదీలు త్వరగా అయిపోతాయి. బుకింగ్ సమయంలో ఉపయోగించిన ఫోటో గుర్తింపు కార్డునే వెంట తీసుకురండి."
       },
       "priceINR": 300,
+      "priceLocal": 300,
       "reportingPoint": null,
       "reportingPointTe": null,
       "waitTime": {
@@ -213,6 +215,7 @@
       }
      },
      {
+      "currency": "INR",
       "mode": "online-booking",
       "name": {
        "en": "SRIVANI Trust Break Darshan",
@@ -223,6 +226,7 @@
        "te": "శ్రీవాణి ట్రస్టుకు విరాళంతో ముడిపడిన బ్రేక్ దర్శనం, అధికారిక టీటీడీ పోర్టల్‌లో బుక్ చేసుకోవాలి; దీని నెలవారీ కోటా ఇతర కోటాలతో పాటు విడుదల అవుతుంది (ఫిబ్రవరి 2027 కోసం, 2026 నవంబర్ 23న ఉదయం 11 గంటలకు). శ్రీవాణి ట్రస్ట్ విరాళం రూ.10,500 — అధికారిక బుకింగ్ పోర్టల్ డాష్‌బోర్డులో పేర్కొన్నది (2026 డిసెంబర్ 6న తనిఖీ చేశారు). ఈ విరాళంతో బ్రేక్ దర్శనానికి అర్హత లభిస్తుంది; దర్శన టికెట్ మాత్రం రూ.300 ప్రత్యేక ప్రవేశ దర్శనమే."
       },
       "priceINR": 10500,
+      "priceLocal": 10500,
       "reportingPoint": null,
       "reportingPointTe": null
      }
@@ -275,6 +279,7 @@
    "sevas": [
     {
      "booking": "online (electronic dip / e-DIP)",
+     "currency": "INR",
      "name": {
       "en": "Suprabhatam",
       "te": "సుప్రభాతం"
@@ -286,11 +291,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 120,
+     "priceLocal": 120,
      "time": "03:00–03:30, daily",
      "timeTe": "03:00–03:30, ప్రతిరోజూ"
     },
     {
      "booking": "online (electronic dip / e-DIP)",
+     "currency": "INR",
      "name": {
       "en": "Thomala Seva",
       "te": "తోమాల సేవ"
@@ -302,11 +309,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 220,
+     "priceLocal": 220,
      "time": "03:30–04:00, daily (arjitha participation Tue–Thu)",
      "timeTe": "03:30–04:00, ప్రతిరోజూ (ఆర్జిత భక్తుల భాగస్వామ్యం మంగళ–గురు)"
     },
     {
      "booking": "online (electronic dip / e-DIP)",
+     "currency": "INR",
      "name": {
       "en": "Archana (Sahasranama Archana)",
       "te": "అర్చన (సహస్రనామ అర్చన)"
@@ -318,11 +327,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 220,
+     "priceLocal": 220,
      "time": "04:15–05:00, daily (arjitha participation Tue–Thu)",
      "timeTe": "04:15–05:00, ప్రతిరోజూ (ఆర్జిత భక్తుల భాగస్వామ్యం మంగళ–గురు)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Kalyanotsavam",
       "te": "కల్యాణోత్సవం"
@@ -334,11 +345,13 @@
      "per": "couple",
      "priceAsOf": "2019-09",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "10:00–12:00, daily",
      "timeTe": "10:00–12:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Arjita Brahmotsavam",
       "te": "ఆర్జిత బ్రహ్మోత్సవం"
@@ -350,11 +363,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "12:30–14:00, daily",
      "timeTe": "12:30–14:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Unjal Seva (Dolotsavam)",
       "te": "ఊంజల్ సేవ (డోలోత్సవం)"
@@ -366,11 +381,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "11:00–13:00, daily",
      "timeTe": "11:00–13:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Vasanthotsavam (daily)",
       "te": "వసంతోత్సవం (దైనందిన)"
@@ -382,11 +399,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 300,
+     "priceLocal": 300,
      "time": "14:30–15:00, daily",
      "timeTe": "14:30–15:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sahasra Deepalankarana Seva",
       "te": "సహస్ర దీపాలంకార సేవ"
@@ -398,11 +417,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "17:00–17:30, daily",
      "timeTe": "17:00–17:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Visesha Puja",
       "te": "విశేష పూజ"
@@ -414,11 +435,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 600,
+     "priceLocal": 600,
      "time": "06:00–06:30, Monday",
      "timeTe": "06:00–06:30, సోమవారం"
     },
     {
      "booking": "online (electronic dip / e-DIP)",
+     "currency": "INR",
      "name": {
       "en": "Ashtadala Pada Padmaradhana",
       "te": "అష్టదళ పాదపద్మారాధన"
@@ -430,11 +453,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 1250,
+     "priceLocal": 1250,
      "time": "06:00–07:00, Tuesday",
      "timeTe": "06:00–07:00, మంగళవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sahasra Kalasabhishekam",
       "te": "సహస్ర కలశాభిషేకం"
@@ -446,11 +471,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 850,
+     "priceLocal": 850,
      "time": "05:00–05:30, Wednesday",
      "timeTe": "05:00–05:30, బుధవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Tiruppavada Seva",
       "te": "తిరుప్పావాడ సేవ"
@@ -462,11 +489,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 850,
+     "priceLocal": 850,
      "time": "06:00–08:00, Thursday",
      "timeTe": "06:00–08:00, గురువారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Poorabhishekam",
       "te": "పూరాభిషేకం"
@@ -478,11 +507,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 750,
+     "priceLocal": 750,
      "time": "03:00–04:00, Friday",
      "timeTe": "03:00–04:00, శుక్రవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Vastralankara Seva (Melchat Vastram)",
       "te": "వస్త్రాలంకార సేవ (మేల్చాట్ వస్త్రం)"
@@ -494,11 +525,13 @@
      "per": "couple",
      "priceAsOf": "2019-09",
      "priceINR": 12250,
+     "priceLocal": 12250,
      "time": "03:00–04:00, Friday",
      "timeTe": "03:00–04:00, శుక్రవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nijapada Darshanam",
       "te": "నిజపాద దర్శనం"
@@ -510,11 +543,13 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "04:30–05:30, Friday",
      "timeTe": "04:30–05:30, శుక్రవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Teppotsavam (Annual float festival)",
       "te": "తెప్పోత్సవం (వార్షిక)"
@@ -525,11 +560,13 @@
      },
      "per": "person",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "18:00, five days a year (Phalguna / Feb–Mar)",
      "timeTe": "18:00, ఏటా ఐదు రోజులు (ఫాల్గుణం / ఫిబ్రవరి–మార్చి)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Vasanthotsavam (Annual)",
       "te": "వసంతోత్సవం (వార్షిక)"
@@ -540,11 +577,13 @@
      },
      "per": "person",
      "priceINR": 300,
+     "priceLocal": 300,
      "time": "13:00, three days in March or April",
      "timeTe": "13:00, మార్చి లేదా ఏప్రిల్‌లో మూడు రోజులు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Padmavathi Parinayam (Annual)",
       "te": "పద్మావతి పరిణయం (వార్షిక)"
@@ -555,11 +594,13 @@
      },
      "per": "person",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "16:00, May (three days)",
      "timeTe": "16:00, మే (మూడు రోజులు)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Abhideyaka Abhishekam / Jyesthabhishekam (Annual)",
       "te": "అభిదేయక అభిషేకం / జ్యేష్ఠాభిషేకం (వార్షిక)"
@@ -570,11 +611,13 @@
      },
      "per": "person",
      "priceINR": 400,
+     "priceLocal": 400,
      "time": "07:00, June (three days)",
      "timeTe": "07:00, జూన్ (మూడు రోజులు)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Pushpa Pallaki (Annual)",
       "te": "పుష్ప పల్లకి (వార్షిక)"
@@ -585,11 +628,13 @@
      },
      "per": "person",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "18:00, July",
      "timeTe": "18:00, జూలై"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Koil Alwar Thirumanjanam",
       "te": "కోయిల్ ఆళ్వార్ తిరుమంజనం"
@@ -600,11 +645,13 @@
      },
      "per": "person",
      "priceINR": 300,
+     "priceLocal": 300,
      "time": "08:00, four times a year (Tuesdays before Ugadi, Anivara Asthanam, Brahmotsavam and Vaikunta Ekadasi)",
      "timeTe": "08:00, ఏటా నాలుగు సార్లు (ఉగాది, అనివార అస్థానం, బ్రహ్మోత్సవం, వైకుంఠ ఏకాదశికి ముందు వచ్చే మంగళవారాలు)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Pavithrotsavam (Annual)",
       "te": "పవిత్రోత్సవం (వార్షిక)"
@@ -615,11 +662,13 @@
      },
      "per": "person",
      "priceINR": 2500,
+     "priceLocal": 2500,
      "time": "08:00, August (three days)",
      "timeTe": "08:00, ఆగస్టు (మూడు రోజులు)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Pushpayagam (Annual)",
       "te": "పుష్పయాగం (వార్షిక)"
@@ -631,6 +680,7 @@
      "per": "person",
      "priceAsOf": "2019-09",
      "priceINR": 700,
+     "priceLocal": 700,
      "time": "08:00–09:00, November",
      "timeTe": "08:00–09:00, నవంబర్"
     }
@@ -809,6 +859,7 @@
     "generalHours": [],
     "types": [
      {
+      "currency": "INR",
       "mode": "walk-in",
       "name": {
        "en": "Special Entrance Darshanam",
@@ -819,10 +870,12 @@
        "te": "దేవస్థానం దర్శన పేజీలో ప్రచురించినట్లు (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది), చెల్లింపు టికెట్‌తో ప్రవేశ దర్శనం."
       },
       "priceINR": 50,
+      "priceLocal": 50,
       "reportingPoint": null,
       "reportingPointTe": null
      },
      {
+      "currency": "INR",
       "mode": "online-booking",
       "name": {
        "en": "Seeghra Darsanam",
@@ -833,10 +886,12 @@
        "te": "దేవస్థానం దర్శన పేజీలో ప్రచురించినట్లు (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది), చెల్లింపు టికెట్‌తో శీఘ్ర (వేగవంతమైన) దర్శనం."
       },
       "priceINR": 200,
+      "priceLocal": 200,
       "reportingPoint": null,
       "reportingPointTe": null
      },
      {
+      "currency": "INR",
       "mode": "online-booking",
       "name": {
        "en": "Antaralaya Darshanam",
@@ -847,6 +902,7 @@
        "te": "గర్భగుడికి ముందు ఉండే అంతరాలయం నుండి దర్శనం. దేవస్థానం దర్శన పేజీలో ప్రచురించినట్లు (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది), ఈ దర్శనానికి సంప్రదాయ వస్త్రధారణ మాత్రమే అనుమతిస్తారు."
       },
       "priceINR": 500,
+      "priceLocal": 500,
       "reportingPoint": null,
       "reportingPointTe": null
      }
@@ -890,6 +946,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Rahu Ketu Sarpa Dosha Nivarana Puja (₹500 ticket)",
       "te": "రాహు కేతు సర్పదోష నివారణ పూజ (₹500 టికెట్)"
@@ -900,11 +957,13 @@
      },
      "per": "person",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "06:00–17:00, daily",
      "timeTe": "06:00–17:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Rahu Ketu Sarpa Dosha Nivarana Puja (₹750 ticket)",
       "te": "రాహు కేతు సర్పదోష నివారణ పూజ (₹750 టికెట్)"
@@ -915,11 +974,13 @@
      },
      "per": "person",
      "priceINR": 750,
+     "priceLocal": 750,
      "time": "06:00–17:00, daily",
      "timeTe": "06:00–17:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Rahu Ketu Sarpa Dosha Nivarana Puja (₹1,500 ticket)",
       "te": "రాహు కేతు సర్పదోష నివారణ పూజ (₹1,500 టికెట్)"
@@ -930,11 +991,13 @@
      },
      "per": "person",
      "priceINR": 1500,
+     "priceLocal": 1500,
      "time": "06:00–17:00, daily",
      "timeTe": "06:00–17:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Rahu Ketu Sarpa Dosha Nivarana Puja (₹2,500 ticket)",
       "te": "రాహు కేతు సర్పదోష నివారణ పూజ (₹2,500 టికెట్)"
@@ -945,11 +1008,13 @@
      },
      "per": "person",
      "priceINR": 2500,
+     "priceLocal": 2500,
      "time": "06:00–17:00, daily",
      "timeTe": "06:00–17:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Rahu Ketu Sarpa Dosha Nivarana Puja (₹5,000 ticket)",
       "te": "రాహు కేతు సర్పదోష నివారణ పూజ (₹5,000 టికెట్)"
@@ -960,11 +1025,13 @@
      },
      "per": "person",
      "priceINR": 5000,
+     "priceLocal": 5000,
      "time": "06:00–17:00, daily",
      "timeTe": "06:00–17:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Archana",
       "te": "అర్చన"
@@ -973,10 +1040,12 @@
       "en": "Archana to Sri Kalahasteeswara Swamy, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది) శ్రీ కాళహస్తీశ్వర స్వామికి అర్చన."
      },
-     "priceINR": 50
+     "priceINR": 50,
+     "priceLocal": 50
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Chandi Homam",
       "te": "చండీ హోమం"
@@ -985,10 +1054,12 @@
       "en": "Chandi Homam performed at the temple, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "ఆలయంలో జరిగే చండీ హోమం — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 1116
+     "priceINR": 1116,
+     "priceLocal": 1116
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Mahanyasapurvaka Ekadasa Rudrabhishekam",
       "te": "మహాన్యాసపూర్వక ఏకాదశ రుద్రాభిషేకం"
@@ -997,10 +1068,12 @@
       "en": "Abhishekam to the Lord preceded by Mahanyasa, with eleven Rudra recitations, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "మహాన్యాసంతో, పదకొండు రుద్ర పఠనాలతో స్వామివారికి అభిషేకం — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 1500
+     "priceINR": 1500,
+     "priceLocal": 1500
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nitya Kalyanam",
       "te": "నిత్య కల్యాణం"
@@ -1009,10 +1082,12 @@
       "en": "The daily celestial wedding of the Lord with Goddess Gnana Prasunambika, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "జ్ఞాన ప్రసూనాంబిక సమేతంగా స్వామివారి నిత్య కల్యాణం — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 1116
+     "priceINR": 1116,
+     "priceLocal": 1116
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Rudra Homam",
       "te": "రుద్ర హోమం"
@@ -1021,10 +1096,12 @@
       "en": "Rudra Homam performed at the temple, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "ఆలయంలో జరిగే రుద్ర హోమం — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 1116
+     "priceINR": 1116,
+     "priceLocal": 1116
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Guru Dakshinamurthy Abhishekam",
       "te": "గురు దక్షిణామూర్తి అభిషేకం"
@@ -1033,10 +1110,12 @@
       "en": "Abhishekam to Sri Guru Dakshinamurthy, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "శ్రీ గురు దక్షిణామూర్తికి అభిషేకం — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 300
+     "priceINR": 300,
+     "priceLocal": 300
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Mrutyunjaya Abhishekam",
       "te": "మృత్యుంజయ అభిషేకం"
@@ -1045,10 +1124,12 @@
       "en": "Abhishekam to Sri Mrutyunjaya Swamy, offered for health and long life, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "ఆరోగ్యం, దీర్ఘాయుష్షు కోసం చేసే శ్రీ మృత్యుంజయ స్వామి అభిషేకం — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 1000
+     "priceINR": 1000,
+     "priceLocal": 1000
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Saneeswara Abhishekam",
       "te": "శనీశ్వర అభిషేకం"
@@ -1057,10 +1138,12 @@
       "en": "Abhishekam to Sri Saneeswara Swamy, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "శ్రీ శనీశ్వర స్వామికి అభిషేకం — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 300
+     "priceINR": 300,
+     "priceLocal": 300
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Swamy Ammavarla Abhishekam",
       "te": "స్వామి అమ్మవార్ల అభిషేకం"
@@ -1069,10 +1152,12 @@
       "en": "Abhishekam to Swamy and Ammavaru together, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "స్వామి, అమ్మవార్లకు కలిపి అభిషేకం — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 1000
+     "priceINR": 1000,
+     "priceLocal": 1000
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Swarna Pushparchana",
       "te": "స్వర్ణ పుష్పార్చన"
@@ -1081,10 +1166,12 @@
       "en": "Archana to the Lord with golden flowers, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "బంగారు పుష్పాలతో స్వామివారికి అర్చన — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 1000
+     "priceINR": 1000,
+     "priceLocal": 1000
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Gopuja",
       "te": "గోపూజ"
@@ -1093,10 +1180,12 @@
       "en": "Worship of the cow at the temple, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "ఆలయంలో గోపూజ — దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 200
+     "priceINR": 200,
+     "priceLocal": 200
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Suprabhata Seva",
       "te": "సుప్రభాత సేవ"
@@ -1105,7 +1194,8 @@
       "en": "The first seva of the day — the Lord is woken with the Suprabhatam, from the Devasthanam's Pratyaksha Seva list (read live 6 December 2026).",
       "te": "రోజులో తొలి సేవ — సుప్రభాతంతో స్వామివారిని మేల్కొలుపుతారు; దేవస్థానం ప్రత్యక్ష సేవా జాబితా ప్రకారం (2026 డిసెంబర్ 6న ప్రత్యక్షంగా చదివినది)."
      },
-     "priceINR": 200
+     "priceINR": 200,
+     "priceLocal": 200
     }
    ],
    "sources": [
@@ -1306,6 +1396,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Suprabhatha Darshanam",
       "te": "సుప్రభాత దర్శనం"
@@ -1316,11 +1407,13 @@
      },
      "per": "person",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "03:30–04:00, daily",
      "timeTe": "03:30–04:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nijabhishekam (1 person)",
       "te": "నిజాభిషేకం (ఒకరు)"
@@ -1331,11 +1424,13 @@
      },
      "per": "person",
      "priceINR": 400,
+     "priceLocal": 400,
      "time": "05:15–06:15, daily",
      "timeTe": "05:15–06:15, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nijabhishekam (for couples)",
       "te": "నిజాభిషేకం (దంపతులకు)"
@@ -1346,11 +1441,13 @@
      },
      "per": "couple",
      "priceINR": 800,
+     "priceLocal": 800,
      "time": "05:15–06:15, daily",
      "timeTe": "05:15–06:15, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sahasra Namarchana (Morning)",
       "te": "సహస్ర నామార్చన (ఉదయం)"
@@ -1361,11 +1458,13 @@
      },
      "per": "person",
      "priceINR": 300,
+     "priceLocal": 300,
      "time": "06:15–07:00, daily",
      "timeTe": "06:15–07:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sahasra Namarchana (Evening)",
       "te": "సహస్ర నామార్చన (సాయంత్రం)"
@@ -1376,11 +1475,13 @@
      },
      "per": "person",
      "priceINR": 300,
+     "priceLocal": 300,
      "time": "19:45–20:15, daily",
      "timeTe": "19:45–20:15, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Suvarna Pushparchana",
       "te": "సువర్ణ పుష్పార్చన"
@@ -1391,11 +1492,13 @@
      },
      "per": "person",
      "priceINR": 600,
+     "priceLocal": 600,
      "time": "07:00–21:00 (in slots), daily",
      "timeTe": "07:00–21:00 (స్లాట్లలో), ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Sudarshana Narasimha Maha Homam",
       "te": "శ్రీ సుదర్శన నరసింహ మహా హోమం"
@@ -1406,11 +1509,13 @@
      },
      "per": "couple",
      "priceINR": 1250,
+     "priceLocal": 1250,
      "time": "07:30–08:45, daily",
      "timeTe": "07:30–08:45, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Nitya Kalyanam",
       "te": "శ్రీ స్వామి వారి నిత్య కల్యాణం"
@@ -1421,11 +1526,13 @@
      },
      "per": "couple",
      "priceINR": 1500,
+     "priceLocal": 1500,
      "time": "09:45–11:30, daily",
      "timeTe": "09:45–11:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Annaprasana",
       "te": "అన్నప్రాశన"
@@ -1436,11 +1543,13 @@
      },
      "per": "couple",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "10:00–14:30, daily",
      "timeTe": "10:00–14:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Satya Narayana Swamy Vratham",
       "te": "శ్రీ సత్యనారాయణ స్వామి వ్రతం"
@@ -1451,11 +1560,13 @@
      },
      "per": "couple",
      "priceINR": 800,
+     "priceLocal": 800,
      "time": "Four batches daily: 07:30, 10:00, 12:00, 16:00",
      "timeTe": "ప్రతిరోజూ నాలుగు బ్యాచ్‌లు: 07:30, 10:00, 12:00, 16:00"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Laksha Pushparchana",
       "te": "శ్రీ స్వామి వారి లక్ష పుష్పార్చన"
@@ -1466,11 +1577,13 @@
      },
      "per": "couple",
      "priceINR": 2500,
+     "priceLocal": 2500,
      "time": "09:00–10:30, every Ekadashi",
      "timeTe": "09:00–10:30, ప్రతి ఏకాదశి నాడు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Jodu Sevalu (Vendi Mokku Jodu Sevalu)",
       "te": "జోడు సేవలు (వెండి మొక్కు జోడు సేవలు)"
@@ -1481,11 +1594,13 @@
      },
      "per": "person",
      "priceINR": 700,
+     "priceLocal": 700,
      "time": "17:30–18:30, daily",
      "timeTe": "17:30–18:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Ammavari Unjal Seva",
       "te": "అమ్మవారి ఊంజల్ సేవ"
@@ -1496,11 +1611,13 @@
      },
      "per": "person",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "17:00–18:00, every Friday",
      "timeTe": "17:00–18:00, ప్రతి శుక్రవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Darbar Seva",
       "te": "దర్బార్ సేవ"
@@ -1511,11 +1628,13 @@
      },
      "per": "person",
      "priceINR": 516,
+     "priceLocal": 516,
      "time": "18:30–19:00, daily",
      "timeTe": "18:30–19:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Veda Ashirvachanam",
       "te": "వేద ఆశీర్వచనం"
@@ -1526,11 +1645,13 @@
      },
      "per": "person",
      "priceINR": 600,
+     "priceLocal": 600,
      "time": "07:00–19:00, daily",
      "timeTe": "07:00–19:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Shayanotsavam",
       "te": "శయనోత్సవం"
@@ -1541,11 +1662,13 @@
      },
      "per": "person",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "21:30–21:45, daily",
      "timeTe": "21:30–21:45, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sataghatabhishekam",
       "te": "శతఘటాభిషేకం"
@@ -1556,6 +1679,7 @@
      },
      "per": "person",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "05:15–07:15, on Swathi Nakshatram only (monthly)",
      "timeTe": "05:15–07:15, స్వాతి నక్షత్రం నాడు మాత్రమే (నెలవారీ)"
     },
@@ -1577,6 +1701,7 @@
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Thiru Kalyana Mahotsavam",
       "te": "శ్రీ స్వామి వారి తిరు కల్యాణ మహోత్సవం"
@@ -1587,11 +1712,13 @@
      },
      "per": "couple",
      "priceINR": 3000,
+     "priceLocal": 3000,
      "time": "20:00–22:00, on scheduled days",
      "timeTe": "20:00–22:00, నిర్ణీత రోజుల్లో"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Saswata Kalyanam (10 years)",
       "te": "శాశ్వత కల్యాణం (10 ఏళ్లు)"
@@ -1602,11 +1729,13 @@
      },
      "per": "person",
      "priceINR": 10000,
+     "priceLocal": 10000,
      "time": "Perpetual scheme — kalyanam performed in your name for 10 years",
      "timeTe": "శాశ్వత పథకం — 10 ఏళ్లపాటు మీ పేరుతో కల్యాణం జరుగుతుంది"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Saswata Nitya Nijabhishekam",
       "te": "శాశ్వత నిత్య నిజాభిషేకం"
@@ -1617,11 +1746,13 @@
      },
      "per": "person",
      "priceINR": 15000,
+     "priceLocal": 15000,
      "time": "Perpetual scheme — Nijabhishekam performed daily in your name",
      "timeTe": "శాశ్వత పథకం — ప్రతిరోజూ మీ పేరుతో నిజాభిషేకం జరుగుతుంది"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Saswata Nitya Sahasra Namarchana",
       "te": "శాశ్వత నిత్య సహస్ర నామార్చన"
@@ -1632,11 +1763,13 @@
      },
      "per": "person",
      "priceINR": 15000,
+     "priceLocal": 15000,
      "time": "Perpetual scheme — Sahasra Namarchana performed daily in your name",
      "timeTe": "శాశ్వత పథకం — ప్రతిరోజూ మీ పేరుతో సహస్ర నామార్చన జరుగుతుంది"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Saswatha Brahmotsavam",
       "te": "శ్రీ స్వామి వారి శాశ్వత బ్రహ్మోత్సవం"
@@ -1647,11 +1780,13 @@
      },
      "per": "person",
      "priceINR": 15000,
+     "priceLocal": 15000,
      "time": "Perpetual scheme — performed on one day every year in your name",
      "timeTe": "శాశ్వత పథకం — ప్రతి ఏటా ఒక రోజు మీ పేరుతో జరుగుతుంది"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Saswatha Sahasra Namarchana",
       "te": "శ్రీ స్వామి వారి శాశ్వత సహస్ర నామార్చన"
@@ -1662,11 +1797,13 @@
      },
      "per": "person",
      "priceINR": 2500,
+     "priceLocal": 2500,
      "time": "Perpetual scheme — performed on one day every year in your name",
      "timeTe": "శాశ్వత పథకం — ప్రతి ఏటా ఒక రోజు మీ పేరుతో జరుగుతుంది"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Andal Ammavari Saswatha Abhishekam",
       "te": "శ్రీ ఆండాళ్ అమ్మవారి శాశ్వత అభిషేకం"
@@ -1677,6 +1814,7 @@
      },
      "per": "person",
      "priceINR": 2500,
+     "priceLocal": 2500,
      "time": "Perpetual scheme — performed on one Friday every year in your name",
      "timeTe": "శాశ్వత పథకం — ప్రతి ఏటా ఒక శుక్రవారం మీ పేరుతో జరుగుతుంది"
     }
@@ -1783,6 +1921,7 @@
       }
      },
      {
+      "currency": "INR",
       "mode": "online-booking",
       "name": {
        "en": "Seeghra Darshanam",
@@ -1793,6 +1932,7 @@
        "te": "వేగవంతమైన చెల్లింపు క్యూ. ఏపీ దేవాదాయ పోర్టల్‌లో (ఒక్కో బుకింగ్‌లో 6 టికెట్ల వరకు) బుక్ చేయండి లేదా ఆలయ కౌంటర్‌లో కొనండి. బుకింగ్‌లో వాడిన ఫోటో ఐడీ తీసుకురండి."
       },
       "priceINR": 100,
+      "priceLocal": 100,
       "reportingPoint": null,
       "reportingPointTe": null,
       "waitTime": {
@@ -1806,6 +1946,7 @@
       }
      },
      {
+      "currency": "INR",
       "mode": "online-booking",
       "name": {
        "en": "Athi Seeghra Darshanam",
@@ -1816,6 +1957,7 @@
        "te": "అత్యంత వేగవంతమైన చెల్లింపు క్యూ. ఏపీ దేవాదాయ పోర్టల్‌లో (ఒక్కో బుకింగ్‌లో 6 టికెట్ల వరకు) బుక్ చేయండి లేదా ఆలయ కౌంటర్‌లో కొనండి. బుకింగ్‌లో వాడిన ఫోటో ఐడీ తీసుకురండి."
       },
       "priceINR": 300,
+      "priceLocal": 300,
       "reportingPoint": null,
       "reportingPointTe": null
      },
@@ -1894,6 +2036,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Suprabhata Seva",
       "te": "సుప్రభాత సేవ"
@@ -1904,11 +2047,13 @@
      },
      "per": "person",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "04:00–04:30, daily",
      "timeTe": "04:00–04:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Aradhana Seva",
       "te": "ఆరాధన సేవ"
@@ -1919,11 +2064,13 @@
      },
      "per": "person",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "05:30–06:30 and 19:00–20:30, daily",
      "timeTe": "05:30–06:30, 19:00–20:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sahasranamarchana",
       "te": "సహస్రనామార్చన"
@@ -1934,11 +2081,13 @@
      },
      "per": "couple",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "About 07:30–08:30, daily",
      "timeTe": "సుమారు 07:30–08:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Lakshmi Sahasranamarchana",
       "te": "లక్ష్మీ సహస్రనామార్చన"
@@ -1949,11 +2098,13 @@
      },
      "per": "couple",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "Daily (slot shown on the portal)",
      "timeTe": "ప్రతిరోజూ (స్లాట్ పోర్టల్‌లో చూడండి)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Garuda Seva",
       "te": "గరుడ సేవ"
@@ -1964,11 +2115,13 @@
      },
      "per": "person",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "About 08:30–09:00, daily",
      "timeTe": "సుమారు 08:30–09:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nitya Kalyanam",
       "te": "నిత్య కల్యాణం"
@@ -1979,11 +2132,13 @@
      },
      "per": "couple",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "About 09:30–10:30, daily",
      "timeTe": "సుమారు 09:30–10:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Swarna Pushparchana",
       "te": "స్వర్ణ పుష్పార్చన"
@@ -1994,11 +2149,13 @@
      },
      "per": "couple",
      "priceINR": 2116,
+     "priceLocal": 2116,
      "time": "About 08:00–09:00, Thursdays and Sundays",
      "timeTe": "సుమారు 08:00–09:00, గురు, ఆదివారాల్లో"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Swarna Tulasidalarchana",
       "te": "స్వర్ణ తులసీదళార్చన"
@@ -2009,11 +2166,13 @@
      },
      "per": "couple",
      "priceINR": 2116,
+     "priceLocal": 2116,
      "time": "About 08:00–09:00, every Ekadashi",
      "timeTe": "సుమారు 08:00–09:00, ప్రతి ఏకాదశి నాడు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Swathi Homam",
       "te": "స్వాతి హోమం"
@@ -2024,11 +2183,13 @@
      },
      "per": "couple",
      "priceINR": 2500,
+     "priceLocal": 2500,
      "time": "About 08:00–09:00, monthly on Swathi Nakshatram",
      "timeTe": "సుమారు 08:00–09:00, నెలవారీ స్వాతి నక్షత్రం నాడు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Laksha Kunkumarchana",
       "te": "లక్ష కుంకుమార్చన"
@@ -2039,11 +2200,13 @@
      },
      "per": "couple",
      "priceINR": 2500,
+     "priceLocal": 2500,
      "time": "On scheduled days (see the portal)",
      "timeTe": "నిర్ణీత రోజుల్లో (పోర్టల్‌లో చూడండి)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Ammavari Kunkuma Pooja",
       "te": "అమ్మవారి కుంకుమ పూజ"
@@ -2054,11 +2217,13 @@
      },
      "per": "couple",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "During Sharannavaratri (Sep/Oct)",
      "timeTe": "శరన్నవరాత్రుల్లో (సెప్టెంబర్/అక్టోబర్)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Paroksha Chandana Samarpana",
       "te": "పరోక్ష చందన సమర్పణ"
@@ -2069,11 +2234,13 @@
      },
      "per": "person",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "16:30–17:00, daily (in absentia)",
      "timeTe": "16:30–17:00, ప్రతిరోజూ (పరోక్షం)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Ashtottara Shatanamarchana (Paroksha)",
       "te": "అష్టోత్తర శతనామార్చన (పరోక్షం)"
@@ -2084,6 +2251,7 @@
      },
      "per": "person",
      "priceINR": 216,
+     "priceLocal": 216,
      "time": "10:15–10:30, daily (in absentia)",
      "timeTe": "10:15–10:30, ప్రతిరోజూ (పరోక్షం)"
     }
@@ -2166,6 +2334,7 @@
       }
      },
      {
+      "currency": "INR",
       "mode": "online-booking",
       "name": {
        "en": "Seegra Darshanam (quick darshan)",
@@ -2176,6 +2345,7 @@
        "te": "రూ.200 టికెట్‌తో ప్రత్యేక క్యూలో తక్కువ నిరీక్షణతో దర్శనం. టికెట్‌తో పాటు 150 గ్రాముల భోగం (భంగి ప్రసాదం) ప్యాకెట్ ఇస్తారు. సమయాలు సర్వ దర్శనం వలెనే (దేవస్థానం దర్శన పేజీ ప్రకారం)."
       },
       "priceINR": 200,
+      "priceLocal": 200,
       "reportingPoint": null,
       "reportingPointTe": null,
       "waitTime": {
@@ -2189,6 +2359,7 @@
       }
      },
      {
+      "currency": "INR",
       "mode": "walk-in",
       "name": {
        "en": "Yantralayam Darshanam",
@@ -2199,6 +2370,7 @@
        "te": "రూ.50 టికెట్‌తో యంత్రాలయంలో దర్శనం; సమయాలు సర్వ దర్శనం వలెనే (దేవస్థానం దర్శన పట్టిక ప్రకారం). ఉదయం వేళల్లో రూ.100 ప్రత్యేక టికెట్‌తో భక్తులు యంత్రాలయంలో అభిషేకం కూడా చేయవచ్చు — సేవలు చూడండి."
       },
       "priceINR": 50,
+      "priceLocal": 50,
       "reportingPoint": null,
       "reportingPointTe": null
      }
@@ -2231,16 +2403,20 @@
    },
    "prasadam": [
     {
+     "currency": "INR",
      "name": "Sri Swamy Vari Prasadam (150 gms)",
      "nameTe": "శ్రీ స్వామి వారి ప్రసాదం (150 గ్రాములు)",
      "priceINR": 20,
+     "priceLocal": 20,
      "where": "Devasthanam prasadam counters: Up Hill near Ramalayam, 06:00–21:00; Down Hill near the steps and on the highway road near the Model Temple, round the clock (Devasthanam's prasadam page).",
      "whereTe": "దేవస్థానం ప్రసాద కౌంటర్లు: కొండపైన రామాలయం వద్ద, 06:00–21:00; కొండ దిగువన మెట్ల వద్ద, హైవే రోడ్డుపై మోడల్ టెంపుల్ వద్ద — రోజంతా (దేవస్థానం ప్రసాద పేజీ ప్రకారం)."
     },
     {
+     "currency": "INR",
      "name": "Bangi Prasadam (solid, 100 gms)",
      "nameTe": "భంగి ప్రసాదం (ఘన రూపం, 100 గ్రాములు)",
      "priceINR": 15,
+     "priceLocal": 15,
      "where": "The same Devasthanam prasadam counters. The Devasthanam notes this prasadam is unique to Annavaram and keeps for 15 to 20 days even in the open air (Devasthanam's prasadam page).",
      "whereTe": "అదే దేవస్థానం ప్రసాద కౌంటర్లలో. ఈ ప్రసాదం అన్నవరానికి మాత్రమే ప్రత్యేకమని, గాలిలో ఉంచినా 15–20 రోజులు నిల్వ ఉంటుందని దేవస్థానం తెలిపింది (దేవస్థానం ప్రసాద పేజీ ప్రకారం)."
     }
@@ -2248,6 +2424,7 @@
    "sevas": [
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Suprabhata Seva",
       "te": "శ్రీ స్వామి వారి సుప్రభాత సేవ"
@@ -2258,11 +2435,13 @@
      },
      "per": "person",
      "priceINR": 116,
+     "priceLocal": 116,
      "time": "03:30, daily",
      "timeTe": "03:30, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Vratham (Satyanarayana Vratham)",
       "te": "శ్రీ స్వామి వారి వ్రతం (సత్యనారాయణ వ్రతం)"
@@ -2273,11 +2452,13 @@
      },
      "per": "couple",
      "priceINR": 300,
+     "priceLocal": 300,
      "time": "Batches through the day, about 1 hour each, 06:00–18:00",
      "timeTe": "రోజంతా బ్యాచ్‌లుగా, ఒక్కోటి సుమారు 1 గంట, 06:00–18:00"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Special Vratham",
       "te": "శ్రీ స్వామి వారి ప్రత్యేక వ్రతం"
@@ -2288,11 +2469,13 @@
      },
      "per": "couple",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "Batches through the day, about 1 hour each, 06:00–18:00",
      "timeTe": "రోజంతా బ్యాచ్‌లుగా, ఒక్కోటి సుమారు 1 గంట, 06:00–18:00"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Visista Vratham",
       "te": "శ్రీ స్వామి వారి విశిష్ట వ్రతం"
@@ -2303,11 +2486,13 @@
      },
      "per": "couple",
      "priceINR": 1500,
+     "priceLocal": 1500,
      "time": "Batches through the day, about 1 hour each, 06:00–18:00",
      "timeTe": "రోజంతా బ్యాచ్‌లుగా, ఒక్కోటి సుమారు 1 గంట, 06:00–18:00"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamivari Nitya Kalyanam",
       "te": "శ్రీ స్వామివారి నిత్య కల్యాణం"
@@ -2318,11 +2503,13 @@
      },
      "per": "couple",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "09:30, daily",
      "timeTe": "09:30, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamivari Laksha Patri Pooja",
       "te": "శ్రీ స్వామివారి లక్ష పత్రి పూజ"
@@ -2333,11 +2520,13 @@
      },
      "per": "couple",
      "priceINR": 2500,
+     "priceLocal": 2500,
      "time": "08:00, daily",
      "timeTe": "08:00, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Ammavari Laksha Kunkumarchana",
       "te": "శ్రీ అమ్మవారి లక్ష కుంకుమార్చన"
@@ -2348,11 +2537,13 @@
      },
      "per": "couple",
      "priceINR": 2500,
+     "priceLocal": 2500,
      "time": "08:00, daily",
      "timeTe": "08:00, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Abhishekam by devotees (Yantralayam)",
       "te": "యంత్రాలయంలో భక్తుల అభిషేకం"
@@ -2363,11 +2554,13 @@
      },
      "per": "person",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "08:00–12:00, daily",
      "timeTe": "08:00–12:00, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Darbaru Mandapam (ticketed seating)",
       "te": "దర్బారు మండపం (టికెట్ సీటింగ్)"
@@ -2378,11 +2571,13 @@
      },
      "per": "person",
      "priceINR": 40,
+     "priceLocal": 40,
      "time": "18:00–19:00, daily",
      "timeTe": "18:00–19:00, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamivari Pavalimpu Seva",
       "te": "శ్రీ స్వామివారి పవళింపు సేవ"
@@ -2393,11 +2588,13 @@
      },
      "per": "person",
      "priceINR": 50,
+     "priceLocal": 50,
      "time": "14:00, daily",
      "timeTe": "14:00, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Pratyangiri Homam",
       "te": "ప్రత్యంగిరి హోమం"
@@ -2408,11 +2605,13 @@
      },
      "per": "couple",
      "priceINR": 750,
+     "priceLocal": 750,
      "time": "09:00, every Pournami (full moon) day",
      "timeTe": "09:00, ప్రతి పౌర్ణమి నాడు"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Swarna Pushparchana",
       "te": "స్వర్ణ పుష్పార్చన"
@@ -2423,11 +2622,13 @@
      },
      "per": "couple",
      "priceINR": 3000,
+     "priceLocal": 3000,
      "time": "Every Ekadasi",
      "timeTe": "ప్రతి ఏకాదశి నాడు"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Veda Aseervachanam",
       "te": "వేద ఆశీర్వచనం"
@@ -2438,11 +2639,13 @@
      },
      "per": "couple",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "As per devotee interest",
      "timeTe": "భక్తుల కోరిక మేరకు"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Go (Cow) Pooja",
       "te": "గో పూజ"
@@ -2453,11 +2656,13 @@
      },
      "per": "couple",
      "priceINR": 116,
+     "priceLocal": 116,
      "time": "Daily",
      "timeTe": "ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Sitaramula Pattabhishekam (Sri Ramalayam)",
       "te": "శ్రీ సీతారాముల పట్టాభిషేకం (శ్రీ రామాలయం)"
@@ -2468,6 +2673,7 @@
      },
      "per": "couple",
      "priceINR": 116,
+     "priceLocal": 116,
      "time": "On Punarvasu star day",
      "timeTe": "పునర్వసు నక్షత్రం నాడు"
     },
@@ -2489,6 +2695,7 @@
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Sri Lakshmi Prayuktha Ayushya Homam (in person)",
       "te": "శ్రీ లక్ష్మీ ప్రయుక్త ఆయుష్య హోమం (నేరుగా)"
@@ -2499,11 +2706,13 @@
      },
      "per": "couple",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "09:00, daily",
      "timeTe": "09:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Vratham (in absence of devotees — paroksha)",
       "te": "శ్రీ స్వామి వారి వ్రతం (భక్తుల గైర్హాజరులో — పరోక్ష)"
@@ -2514,11 +2723,13 @@
      },
      "per": "couple",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "09:00, daily",
      "timeTe": "09:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Swamy Vari Nitya Kalyanam (in absence of devotees — paroksha)",
       "te": "శ్రీ స్వామి వారి నిత్య కల్యాణం (భక్తుల గైర్హాజరులో — పరోక్ష)"
@@ -2529,11 +2740,13 @@
      },
      "per": "couple",
      "priceINR": 1500,
+     "priceLocal": 1500,
      "time": "09:00, daily",
      "timeTe": "09:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Lakshmi Prayuktha Ayushya Homam (in absence of devotees — paroksha)",
       "te": "శ్రీ లక్ష్మీ ప్రయుక్త ఆయుష్య హోమం (భక్తుల గైర్హాజరులో — పరోక్ష)"
@@ -2544,11 +2757,13 @@
      },
      "per": "couple",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "09:00, daily",
      "timeTe": "09:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Vanadurga Ammavari Chandi Homam (in absence of devotees — paroksha)",
       "te": "శ్రీ వనదుర్గ అమ్మవారి చండీ హోమం (భక్తుల గైర్హాజరులో — పరోక్ష)"
@@ -2559,11 +2774,13 @@
      },
      "per": "couple",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "Every Friday",
      "timeTe": "ప్రతి శుక్రవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Vanadurga Ammavari Pratyangira Homam (in absence of devotees — paroksha)",
       "te": "శ్రీ వనదుర్గ అమ్మవారి ప్రత్యంగిరా హోమం (భక్తుల గైర్హాజరులో — పరోక్ష)"
@@ -2574,11 +2791,13 @@
      },
      "per": "couple",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "Every Pournami (full moon) day",
      "timeTe": "ప్రతి పౌర్ణమి నాడు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Kanakadurga Ammavari Chandi Homam (in absence of devotees — paroksha)",
       "te": "శ్రీ కనకదుర్గ అమ్మవారి చండీ హోమం (భక్తుల గైర్హాజరులో — పరోక్ష)"
@@ -2589,11 +2808,13 @@
      },
      "per": "couple",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "Every Mula Nakshatram day",
      "timeTe": "ప్రతి మూలా నక్షత్రం నాడు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Surya Namaskaramulu",
       "te": "సూర్య నమస్కారములు"
@@ -2604,6 +2825,7 @@
      },
      "per": "couple",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "Every Sunday",
      "timeTe": "ప్రతి ఆదివారం"
     }
@@ -2715,6 +2937,7 @@
       }
      },
      {
+      "currency": "INR",
       "mode": "online-booking",
       "name": {
        "en": "Special Darshanam",
@@ -2726,6 +2949,7 @@
       },
       "priceAsOf": "2025-05",
       "priceINR": 100,
+      "priceLocal": 100,
       "reportingPoint": null,
       "reportingPointTe": null,
       "waitTime": {
@@ -2781,6 +3005,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Suprabhatham",
       "te": "సుప్రభాతం"
@@ -2792,11 +3017,13 @@
      "per": "person",
      "priceAsOf": "2025-05",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "04:30 (Mon–Sat), 04:00 (Sun)",
      "timeTe": "04:30 (సోమ–శని), 04:00 (ఆదివారం)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Abhishekam at Bhadruni Kovela",
       "te": "భద్రుని కోవెల అభిషేకం"
@@ -2808,11 +3035,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "07:00, Monday–Saturday",
      "timeTe": "07:00, సోమవారం–శనివారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Antharalaya Abhishekam",
       "te": "అంతరాలయ అభిషేకం"
@@ -2824,11 +3053,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 1500,
+     "priceLocal": 1500,
      "time": "07:00, Sunday",
      "timeTe": "07:00, ఆదివారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Antaralaya Archana",
       "te": "అంతరాలయ అర్చన"
@@ -2840,11 +3071,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 300,
+     "priceLocal": 300,
      "time": "07:30–20:00, daily",
      "timeTe": "07:30–20:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sahasra Namarchana",
       "te": "సహస్ర నామార్చన"
@@ -2856,11 +3089,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "08:30, daily",
      "timeTe": "08:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nithya Kalyanam",
       "te": "నిత్య కల్యాణం"
@@ -2872,11 +3107,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 1500,
+     "priceLocal": 1500,
      "time": "09:00, daily",
      "timeTe": "09:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Vendi Radha Seva (silver chariot seva)",
       "te": "వెండి రథ సేవ"
@@ -2888,11 +3125,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "18:00, daily",
      "timeTe": "18:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Alaya Chuttu Seva",
       "te": "ఆలయ చుట్టు సేవ"
@@ -2904,11 +3143,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "19:00, daily",
      "timeTe": "19:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Vahana Seva",
       "te": "వాహన సేవ"
@@ -2920,11 +3161,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "19:00, daily",
      "timeTe": "19:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Pavalimpu Seva",
       "te": "పవళింపు సేవ"
@@ -2936,11 +3179,13 @@
      "per": "person",
      "priceAsOf": "2025-05",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "21:00, daily",
      "timeTe": "21:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Archana at Upalayams",
       "te": "ఉపాలయాల్లో అర్చన"
@@ -2952,11 +3197,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 50,
+     "priceLocal": 50,
      "time": "07:30–20:00, daily",
      "timeTe": "07:30–20:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Gopuja",
       "te": "గోపూజ"
@@ -2968,11 +3215,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 25,
+     "priceLocal": 25,
      "time": "08:00–12:00, daily",
      "timeTe": "08:00–12:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sandhya Harathi",
       "te": "సంధ్యా హారతి"
@@ -2984,11 +3233,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "18:00, Friday",
      "timeTe": "18:00, శుక్రవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Suvarna Tulasi Ashtothara Namarchana",
       "te": "సువర్ణ తులసి అష్టోత్తర నామార్చన"
@@ -3000,11 +3251,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "08:30–11:00, Saturday",
      "timeTe": "08:30–11:00, శనివారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Suvarna Pushpa Ashtothara Namarchana",
       "te": "సువర్ణ పుష్ప అష్టోత్తర నామార్చన"
@@ -3016,11 +3269,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "09:00–11:00, Sunday",
      "timeTe": "09:00–11:00, ఆదివారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Pattabhishekam",
       "te": "పట్టాభిషేకం"
@@ -3032,11 +3287,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "11:00, on Pushyami Nakshatram day every month",
      "timeTe": "11:00, ప్రతి నెలా పుష్యమి నక్షత్రం నాడు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sudarshana Homam",
       "te": "సుదర్శన హోమం"
@@ -3048,11 +3305,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 1516,
+     "priceLocal": 1516,
      "time": "09:00, on Chitha Nakshatram day every month",
      "timeTe": "09:00, ప్రతి నెలా చిత్త నక్షత్రం నాడు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Laksha Kumkumarchana",
       "te": "లక్ష కుంకుమార్చన"
@@ -3064,11 +3323,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "15:30, on Bahula Ekadasi day every month",
      "timeTe": "15:30, ప్రతి నెలా బహుళ ఏకాదశి నాడు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Veda Asirvachanam",
       "te": "వేద ఆశీర్వచనం"
@@ -3080,11 +3341,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 500,
+     "priceLocal": 500,
      "time": "Slots daily: morning 08:00–11:30 (every 30 minutes) and evening 17:00–18:30, after darshan in Beda Mandapam",
      "timeTe": "రోజూ స్లాట్లు: ఉదయం 08:00–11:30 (ప్రతి 30 నిమిషాలకు), సాయంత్రం 17:00–18:30, బేడా మండపంలో దర్శనం తర్వాత"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Tulasimala Alankarana to Sri Swamy Vaaru",
       "te": "శ్రీ స్వామి వారికి తులసిమాల అలంకరణ"
@@ -3096,11 +3359,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "07:00, every Saturday",
      "timeTe": "07:00, ప్రతి శనివారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nithya Sarva Kainkarya Seva (Udayasthamana Seva)",
       "te": "నిత్య సర్వ కైంకర్య సేవ (ఉదయాస్తమాన సేవ)"
@@ -3112,11 +3377,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 5000,
+     "priceLocal": 5000,
      "time": "05:00–21:30, daily",
      "timeTe": "05:00–21:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Ramanavami Muthyala Samarpana",
       "te": "శ్రీ రామనవమి ముత్యాల సమర్పణ"
@@ -3128,11 +3395,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 10000,
+     "priceLocal": 10000,
      "time": "During Sri Rama Navami Brahmotsavams",
      "timeTe": "శ్రీ రామ నవమి బ్రహ్మోత్సవాల సమయంలో"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nithya Pula Alankarana Seva",
       "te": "నిత్య పూల అలంకరణ సేవ"
@@ -3144,11 +3413,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 5000,
+     "priceLocal": 5000,
      "time": "Monday–Saturday",
      "timeTe": "సోమవారం–శనివారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Tulabharam",
       "te": "తులాభారం"
@@ -3160,11 +3431,13 @@
      "per": "person",
      "priceAsOf": "2025-05",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "Slots daily: 07:00–13:00 and 15:00–20:00",
      "timeTe": "రోజూ స్లాట్లు: 07:00–13:00, 15:00–20:00"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Anjaneya Swamy Vaari Abhishekam",
       "te": "శ్రీ ఆంజనేయ స్వామి వారి అభిషేకం"
@@ -3176,11 +3449,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "08:00, Tuesday",
      "timeTe": "08:00, మంగళవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Ranganayaka Swamy Vaari Abhishekam",
       "te": "శ్రీ రంగనాయక స్వామి వారి అభిషేకం"
@@ -3192,11 +3467,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "08:00, Wednesday",
      "timeTe": "08:00, బుధవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Govindaraja Swamy Vaari Abhishekam",
       "te": "శ్రీ గోవిందరాజ స్వామి వారి అభిషేకం"
@@ -3208,11 +3485,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "08:00, Thursday",
      "timeTe": "08:00, గురువారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Lakshmi Tayaru Ammavari Abhishekam",
       "te": "శ్రీ లక్ష్మీ తాయారు అమ్మవారి అభిషేకం"
@@ -3224,11 +3503,13 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "08:00, Friday",
      "timeTe": "08:00, శుక్రవారం"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Yogananda Lakshmi Narasimha Swamy Vaari Abhishekam",
       "te": "శ్రీ యోగానంద లక్ష్మీ నరసింహ స్వామి వారి అభిషేకం"
@@ -3240,6 +3521,7 @@
      "per": "couple",
      "priceAsOf": "2025-05",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "08:00, Saturday",
      "timeTe": "08:00, శనివారం"
     }
@@ -3362,6 +3644,7 @@
       }
      },
      {
+      "currency": "INR",
       "mode": "online-booking",
       "name": {
        "en": "Sheegra Darshanam (quick darshan)",
@@ -3372,6 +3655,7 @@
        "te": "వేగవంతమైన దర్శన టికెట్ — అధికారిక దేవస్థాన వెబ్‌సైట్‌లో ఆర్జిత సేవల కింద, ఆలయ కౌంటర్ వద్ద లభిస్తుంది."
       },
       "priceINR": 100,
+      "priceLocal": 100,
       "reportingPoint": null,
       "reportingPointTe": null,
       "waitTime": {
@@ -3502,6 +3786,7 @@
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Maha Lingarchana",
       "te": "మహా లింగార్చన"
@@ -3512,6 +3797,7 @@
      },
      "per": "person",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "18:30–20:30, daily",
      "timeTe": "18:30–20:30, ప్రతిరోజూ"
     },
@@ -3533,6 +3819,7 @@
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Aakula Puja",
       "te": "ఆకుల పూజ"
@@ -3543,11 +3830,13 @@
      },
      "per": "person",
      "priceINR": 600,
+     "priceLocal": 600,
      "time": "19:00–20:30, daily",
      "timeTe": "19:00–20:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Pallaki Seva",
       "te": "పల్లకి సేవ"
@@ -3558,11 +3847,13 @@
      },
      "per": "person",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "From 19:00, daily",
      "timeTe": "19:00 నుండి, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Pedda Seva",
       "te": "పెద్ద సేవ"
@@ -3573,6 +3864,7 @@
      },
      "per": "person",
      "priceINR": 350,
+     "priceLocal": 350,
      "time": "After Pallaki Seva, daily",
      "timeTe": "పల్లకి సేవ తర్వాత, ప్రతిరోజూ"
     },
@@ -3695,6 +3987,7 @@
       }
      },
      {
+      "currency": "INR",
       "mode": "walk-in",
       "name": {
        "en": "Special Darshanam",
@@ -3705,6 +3998,7 @@
        "te": "వేగవంతమైన దర్శన టికెట్ — దేవస్థాన సేవా జాబితా ప్రకారం ఒక్కో టికెట్‌కు ఒకరు; ఆలయ కౌంటర్ వద్ద లభిస్తుంది."
       },
       "priceINR": 100,
+      "priceLocal": 100,
       "reportingPoint": null,
       "reportingPointTe": null,
       "waitTime": {
@@ -3763,6 +4057,7 @@
    "sevas": [
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Aksharabhyasam (Akshara Srikaram)",
       "te": "అక్షరాభ్యాసం (అక్షర శ్రీకారం)"
@@ -3773,11 +4068,13 @@
      },
      "per": "person",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "07:30–12:00 and 14:00–18:00, daily",
      "timeTe": "07:30–12:00, 14:00–18:00, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Special Aksharabhyasam (Special Akshara Srikaram)",
       "te": "ప్రత్యేక అక్షరాభ్యాసం (ప్రత్యేక అక్షర శ్రీకారం)"
@@ -3788,11 +4085,13 @@
      },
      "per": "person",
      "priceINR": 1000,
+     "priceLocal": 1000,
      "time": "07:30–12:00 and 14:00–18:00, daily",
      "timeTe": "07:30–12:00, 14:00–18:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Abhishekam",
       "te": "అభిషేకం"
@@ -3803,11 +4102,13 @@
      },
      "per": "person",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "04:30–07:30, daily",
      "timeTe": "04:30–07:30, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Special Kumkumarchana",
       "te": "ప్రత్యేక కుంకుమార్చన"
@@ -3818,11 +4119,13 @@
      },
      "per": "person",
      "priceINR": 150,
+     "priceLocal": 150,
      "time": "07:30–12:00 and 14:00–18:00, daily",
      "timeTe": "07:30–12:00, 14:00–18:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sri Satyanarayana Swamy Pooja",
       "te": "శ్రీ సత్యనారాయణ స్వామి పూజ"
@@ -3833,11 +4136,13 @@
      },
      "per": "person",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "Daily",
      "timeTe": "ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nithya Chandi Homam",
       "te": "నిత్య చండీ హోమం"
@@ -3848,11 +4153,13 @@
      },
      "per": "person",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "09:00–11:00, daily",
      "timeTe": "09:00–11:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Upanayanam",
       "te": "ఉపనయనం"
@@ -3863,11 +4170,13 @@
      },
      "per": "person",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "Daily",
      "timeTe": "ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Pallaki Seva",
       "te": "పల్లకి సేవ"
@@ -3878,11 +4187,13 @@
      },
      "per": "person",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "18:30, Fridays",
      "timeTe": "18:30, శుక్రవారాలు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Suvarna Pushparchana",
       "te": "సువర్ణ పుష్పార్చన"
@@ -3893,11 +4204,13 @@
      },
      "per": "person",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "08:00–10:00, Fridays",
      "timeTe": "08:00–10:00, శుక్రవారాలు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Shashvatha Kumkumarchana",
       "te": "శాశ్వత కుంకుమార్చన"
@@ -3908,11 +4221,13 @@
      },
      "per": "person",
      "priceINR": 1016,
+     "priceLocal": 1016,
      "time": "Once a year (saswatha endowment)",
      "timeTe": "ఏటా ఒకసారి (శాశ్వత దానం)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Shashvatha Pooja Abhishekam",
       "te": "శాశ్వత పూజ అభిషేకం"
@@ -3923,11 +4238,13 @@
      },
      "per": "person",
      "priceINR": 1116,
+     "priceLocal": 1116,
      "time": "Once a year (saswatha endowment)",
      "timeTe": "ఏటా ఒకసారి (శాశ్వత దానం)"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Vyasa Guha Pravesham",
       "te": "వ్యాస గుహ ప్రవేశం"
@@ -3938,11 +4255,13 @@
      },
      "per": "person",
      "priceINR": 5,
+     "priceLocal": 5,
      "time": "During temple hours, daily",
      "timeTe": "ఆలయ సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Gnana Jyothi Deepam",
       "te": "జ్ఞాన జ్యోతి దీపం"
@@ -3953,11 +4272,13 @@
      },
      "per": "person",
      "priceINR": 10,
+     "priceLocal": 10,
      "time": "During temple hours, daily",
      "timeTe": "ఆలయ సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Vahana Pooja — Scooter / Motor Cycle",
       "te": "వాహన పూజ — స్కూటర్ / మోటార్ సైకిల్"
@@ -3968,11 +4289,13 @@
      },
      "per": "person",
      "priceINR": 100,
+     "priceLocal": 100,
      "time": "During temple hours, daily",
      "timeTe": "ఆలయ సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Vahana Pooja — Car / Jeep",
       "te": "వాహన పూజ — కారు / జీప్"
@@ -3983,11 +4306,13 @@
      },
      "per": "person",
      "priceINR": 150,
+     "priceLocal": 150,
      "time": "During temple hours, daily",
      "timeTe": "ఆలయ సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Vahana Pooja — Bus / Lorry / Tractor",
       "te": "వాహన పూజ — బస్సు / లారీ / ట్రాక్టర్"
@@ -3998,6 +4323,7 @@
      },
      "per": "person",
      "priceINR": 200,
+     "priceLocal": 200,
      "time": "During temple hours, daily",
      "timeTe": "ఆలయ సమయాల్లో, ప్రతిరోజూ"
     }
@@ -4734,26 +5060,32 @@
    },
    "prasadam": [
     {
+     "currency": "INR",
      "name": "Aravana Payasam (per tin)",
      "nameTe": "అరవణ పాయసం (ఒక టిన్)",
      "priceAsOf": "2026-11",
      "priceINR": 100,
+     "priceLocal": 100,
      "where": "Devaswom prasadam counters at the Sannidhanam and Pamba.",
      "whereTe": "సన్నిధానం, పంబలోని దేవస్వం ప్రసాద కౌంటర్లు."
     },
     {
+     "currency": "INR",
      "name": "Appam (7 nos.)",
      "nameTe": "అప్పం (7)",
      "priceAsOf": "2026-11",
      "priceINR": 45,
+     "priceLocal": 45,
      "where": "Devaswom prasadam counters at the Sannidhanam and Pamba.",
      "whereTe": "సన్నిధానం, పంబలోని దేవస్వం ప్రసాద కౌంటర్లు."
     },
     {
+     "currency": "INR",
      "name": "Aadiya Sishta Neyy — ghee (100 ml)",
      "nameTe": "ఆదియ శిష్ట నెయ్యి (100 మి.లీ.)",
      "priceAsOf": "2026-11",
      "priceINR": 100,
+     "priceLocal": 100,
      "where": "Devaswom counters at the Sannidhanam.",
      "whereTe": "సన్నిధానంలోని దేవస్వం కౌంటర్లు."
     }
@@ -4761,6 +5093,7 @@
    "sevas": [
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Neyyabhishekam (ghee abhishekam)",
       "te": "నెయ్యభిషేకం"
@@ -4772,11 +5105,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 10,
+     "priceLocal": 10,
      "time": "3:30 AM–7:00 AM and 8:30 AM–11:00 AM (season)",
      "timeTe": "ఉదయం 3:30–7:00, 8:30–11:00 (సీజన్‌లో)"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Ganapathi Homam",
       "te": "గణపతి హోమం"
@@ -4788,11 +5123,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 375,
+     "priceLocal": 375,
      "time": "3:30 AM",
      "timeTe": "ఉదయం 3:30"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Usha Pooja",
       "te": "ఉషా పూజ"
@@ -4804,11 +5141,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 1500,
+     "priceLocal": 1500,
      "time": "7:30 AM",
      "timeTe": "ఉదయం 7:30"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Ucha Pooja",
       "te": "ఉచ్ఛ పూజ"
@@ -4820,11 +5159,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 3000,
+     "priceLocal": 3000,
      "time": "12:30 PM",
      "timeTe": "మధ్యాహ్నం 12:30"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Nithya Pooja",
       "te": "నిత్య పూజ"
@@ -4836,11 +5177,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 4000,
+     "priceLocal": 4000,
      "time": "Daily (the whole day's poojas)",
      "timeTe": "ప్రతిరోజూ (రోజంతా పూజలు)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Ashtabhishekam",
       "te": "అష్టాభిషేకం"
@@ -4852,11 +5195,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 6000,
+     "priceLocal": 6000,
      "time": "11:00 AM–11:30 AM",
      "timeTe": "ఉదయం 11:00–11:30"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Pushpabhishekam",
       "te": "పుష్పాభిషేకం"
@@ -4868,11 +5213,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 12500,
+     "priceLocal": 12500,
      "time": "7:00 PM–9:30 PM",
      "timeTe": "సాయంత్రం 7:00–9:30"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Laksharchana",
       "te": "లక్షార్చన"
@@ -4884,11 +5231,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 12500,
+     "priceLocal": 12500,
      "time": "On scheduled days",
      "timeTe": "నిర్ణయించిన రోజుల్లో"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Kalabhabhishekam",
       "te": "కలభాభిషేకం"
@@ -4900,11 +5249,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 38400,
+     "priceLocal": 38400,
      "time": "About 12:00 noon, before Ucha Pooja",
      "timeTe": "మధ్యాహ్నం సుమారు 12:00, ఉచ్ఛ పూజకు ముందు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Udayasthamana Pooja",
       "te": "ఉదయాస్తమాన పూజ"
@@ -4916,11 +5267,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 61800,
+     "priceLocal": 61800,
      "time": "Sunrise to sunset, on scheduled days",
      "timeTe": "నిర్ణయించిన రోజుల్లో, సూర్యోదయం నుండి సూర్యాస్తమయం వరకు"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Sahasra Kalasam",
       "te": "సహస్ర కలశం"
@@ -4932,11 +5285,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 91250,
+     "priceLocal": 91250,
      "time": "On scheduled days",
      "timeTe": "నిర్ణయించిన రోజుల్లో"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Utsavabali",
       "te": "ఉత్సవబలి"
@@ -4948,11 +5303,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 37500,
+     "priceLocal": 37500,
      "time": "During the annual Utsavam (Meenam)",
      "timeTe": "వార్షిక ఉత్సవ సమయంలో (మీనం)"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Padi Pooja",
       "te": "పడి పూజ"
@@ -4964,11 +5321,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 137900,
+     "priceLocal": 137900,
      "time": "Evening, about 7:00 PM, on scheduled days",
      "timeTe": "నిర్ణయించిన రోజుల్లో సాయంత్రం సుమారు 7:00"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Thulabharam",
       "te": "తులాభారం"
@@ -4980,11 +5339,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 625,
+     "priceLocal": 625,
      "time": "During darshan hours",
      "timeTe": "దర్శన సమయాల్లో"
     },
     {
      "booking": "online",
+     "currency": "INR",
      "name": {
       "en": "Muzhukappu",
       "te": "ముళుక్కాప్పు"
@@ -4996,11 +5357,13 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 950,
+     "priceLocal": 950,
      "time": "On scheduled days",
      "timeTe": "నిర్ణయించిన రోజుల్లో"
     },
     {
      "booking": "offline",
+     "currency": "INR",
      "name": {
       "en": "Bhagavathi Seva (Malikappuram)",
       "te": "భగవతి సేవ (మలికాపురం)"
@@ -5012,6 +5375,7 @@
      "per": "person",
      "priceAsOf": "2026-11",
      "priceINR": 250,
+     "priceLocal": 250,
      "time": "Evening, at the Malikappuram temple",
      "timeTe": "సాయంత్రం, మలికాపురం ఆలయంలో"
     }
@@ -5183,6 +5547,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Sri Venkateswara Archana",
       "te": "శ్రీ వేంకటేశ్వర అర్చన"
@@ -5193,12 +5558,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 8,
      "priceUnverified": true,
      "time": "Daily, after Suprabhatam; last archana about 30 minutes before temple closing",
      "timeTe": "ప్రతిరోజూ, సుప్రభాతం తర్వాత; చివరి అర్చన ఆలయం మూసివేయడానికి సుమారు 30 నిమిషాల ముందు"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Ekantha Seva",
       "te": "ఏకాంత సేవ"
@@ -5209,12 +5576,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 15,
      "priceUnverified": true,
      "time": "19:15, daily",
      "timeTe": "19:15, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Sri Satyanarayana Vratam",
       "te": "శ్రీ సత్యనారాయణ వ్రతం"
@@ -5225,12 +5594,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 51,
      "priceUnverified": true,
      "time": "11:00, Monday–Friday (weekdays)",
      "timeTe": "11:00, సోమవారం–శుక్రవారం (వారపు రోజులు)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Sri Srinivasa Kalyanam",
       "te": "శ్రీ శ్రీనివాస కల్యాణం"
@@ -5241,12 +5612,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 51,
      "priceUnverified": true,
      "time": "14:00, daily, if sponsor(s) present",
      "timeTe": "14:00, ప్రతిరోజూ, ప్రాయోజకులు ఉన్నప్పుడు"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Sri Ganesha Abhishekam",
       "te": "శ్రీ గణేశ అభిషేకం"
@@ -5257,12 +5630,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 101,
      "priceUnverified": true,
      "time": "11:00, first Saturday of the month",
      "timeTe": "11:00, నెల మొదటి శనివారం"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Nitya Seva (all pujas of the day)",
       "te": "నిత్య సేవ (రోజు పూజలన్నీ)"
@@ -5273,6 +5648,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 151,
      "priceUnverified": true,
      "time": "Daily, morning to temple closing",
      "timeTe": "ప్రతిరోజూ, ఉదయం నుండి ఆలయం మూసివేసే వరకు"
@@ -5533,6 +5909,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Sri Hanuman Archana (remote)",
       "te": "శ్రీ హనుమాన్ అర్చన (రిమోట్)"
@@ -5543,12 +5920,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 15,
      "priceUnverified": true,
      "time": "Daily (archana windows: Mon–Fri 09:00–12:30 & 18:00–20:15; Sat–Sun 10:00–20:15)",
      "timeTe": "ప్రతిరోజూ (అర్చన సమయాలు: సోమ–శుక్ర ఉదయం 9:00–మధ్యాహ్నం 12:30 & సాయంత్రం 6:00–8:15; శని–ఆది ఉదయం 10:00–రాత్రి 8:15)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Karya Siddhi Hanuman Thoram (remote)",
       "te": "కార్య సిద్ధి హనుమాన్ తోరం (రిమోట్)"
@@ -5559,12 +5938,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 15,
      "priceUnverified": true,
      "time": "Daily (thoram windows as for archana)",
      "timeTe": "ప్రతిరోజూ (తోరం సమయాలు అర్చన సమయాలే)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Abhisheka — Sri Marakata Hanuman",
       "te": "అభిషేకం — శ్రీ మరకత హనుమాన్"
@@ -5575,12 +5956,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 31,
      "priceUnverified": true,
      "time": "09:00, Tuesdays and Saturdays (weekly puja schedule)",
      "timeTe": "ఉదయం 9:00, మంగళ, శనివారాల్లో (వారపు పూజా షెడ్యూల్)"
     },
     {
      "booking": "offline",
+     "currency": "USD",
      "name": {
       "en": "Car Puja (Vaahana Puja)",
       "te": "కారు పూజ (వాహన పూజ)"
@@ -5591,6 +5974,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 51,
      "priceUnverified": true,
      "time": "Mon–Fri mornings 10:30–12:30; Mon, Wed, Thu, Fri evenings 18:00–20:00 (no evening car pujas on Tuesday); Sat–Sun 14:00–18:00",
      "timeTe": "సోమ–శుక్ర ఉదయం 10:30–మధ్యాహ్నం 12:30; సోమ, బుధ, గురు, శుక్ర సాయంత్రం 6:00–8:00 (మంగళవారం సాయంత్రం కారు పూజలు లేవు); శని–ఆది మధ్యాహ్నం 2:00–6:00"
@@ -5856,6 +6240,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Abhishekam (scheduled day)",
       "te": "అభిషేకం (నిర్ణయించిన రోజు)"
@@ -5866,12 +6251,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 75,
      "priceUnverified": true,
      "time": "On scheduled days",
      "timeTe": "నిర్ణయించిన రోజుల్లో"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Archana with flowers",
       "te": "పూలతో అర్చన"
@@ -5882,12 +6269,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 17,
      "priceUnverified": true,
      "time": "On scheduled days",
      "timeTe": "నిర్ణయించిన రోజుల్లో"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Archana with 2 apples",
       "te": "2 ఆపిల్ పండ్లతో అర్చన"
@@ -5898,6 +6287,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 12,
      "priceUnverified": true,
      "time": "On scheduled days",
      "timeTe": "నిర్ణయించిన రోజుల్లో"
@@ -6016,17 +6406,21 @@
    },
    "prasadam": [
     {
+     "currency": "USD",
      "name": "Ladoo (prasadham)",
      "nameTe": "లడ్డూ (ప్రసాదం)",
      "priceINR": null,
+     "priceLocal": 5.0,
      "priceUnverified": true,
      "where": "Temple canteen (food service), Malibu Hindu Temple. Ladoo: $5.00 per the temple's official food service page, checked 2026-12-07. Canteen food is saatvik, without onion and garlic.",
      "whereTe": "ఆలయ క్యాంటీన్ (ఆహార సేవ), మాలిబు హిందూ ఆలయం. లడ్డూ: $5.00 — ఆలయ అధికారిక ఆహార సేవ పేజీ ప్రకారం, 2026-12-07న తనిఖీ చేశారు. క్యాంటీన్ ఆహారం ఉల్లి, వెల్లుల్లి లేని సాత్విక ఆహారం."
     },
     {
+     "currency": "USD",
      "name": "Mixture (prasadham)",
      "nameTe": "మిక్చర్ (ప్రసాదం)",
      "priceINR": null,
+     "priceLocal": 3.0,
      "priceUnverified": true,
      "where": "Temple canteen (food service), Malibu Hindu Temple. Mixture: $3.00 per the temple's official food service page, checked 2026-12-07.",
      "whereTe": "ఆలయ క్యాంటీన్ (ఆహార సేవ), మాలిబు హిందూ ఆలయం. మిక్చర్: $3.00 — ఆలయ అధికారిక ఆహార సేవ పేజీ ప్రకారం, 2026-12-07న తనిఖీ చేశారు."
@@ -6636,6 +7030,7 @@
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Ayyappa Mandala — All Pujas for the Entire Season (sponsorship)",
       "te": "అయ్యప్ప మండలం — సీజన్ మొత్తం పూజలన్నీ (ప్రాయోజితం)"
@@ -6646,12 +7041,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 351,
      "priceUnverified": true,
      "time": "16 November 2026 – 19 January 2027 (Mandala–Makara season)",
      "timeTe": "2026 నవంబర్ 16 – 2027 జనవరి 19 (మండల–మకర సీజన్)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Ayyappa Mandala — Mandala Padi Puja (sponsorship)",
       "te": "అయ్యప్ప మండలం — మండల పడి పూజ (ప్రాయోజితం)"
@@ -6662,12 +7059,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 101,
      "priceUnverified": true,
      "time": "17 November 2026, 19:00–20:00",
      "timeTe": "2026 నవంబర్ 17, 19:00–20:00"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Ayyappa Mandala — Pushpabhishekam (sponsorship)",
       "te": "అయ్యప్ప మండలం — పుష్పాభిషేకం (ప్రాయోజితం)"
@@ -6678,6 +7077,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 31,
      "priceUnverified": true,
      "time": "28 November 2026, 19:00–21:00",
      "timeTe": "2026 నవంబర్ 28, 19:00–21:00"
@@ -7215,6 +7615,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "GBP",
      "name": {
       "en": "Simple Archana",
       "te": "సాధారణ అర్చన"
@@ -7225,12 +7626,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 2,
      "priceUnverified": true,
      "time": "During opening hours, daily",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "GBP",
      "name": {
       "en": "Archana with Coconut and Fruit Tray",
       "te": "కొబ్బరికాయ, పండ్ల ట్రేతో అర్చన"
@@ -7241,12 +7644,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 5,
      "priceUnverified": true,
      "time": "During opening hours, daily",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "GBP",
      "name": {
       "en": "Special Archana (Birthday, Wedding Anniversary)",
       "te": "ప్రత్యేక అర్చన (పుట్టినరోజు, వివాహ వార్షికోత్సవం)"
@@ -7257,12 +7662,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 10,
      "priceUnverified": true,
      "time": "During opening hours, daily",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "GBP",
      "name": {
       "en": "Vel Archanai",
       "te": "వేల్ అర్చన"
@@ -7273,12 +7680,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 25,
      "priceUnverified": true,
      "time": "During opening hours, daily",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "GBP",
      "name": {
       "en": "Abhishekam – 1 Deity",
       "te": "అభిషేకం – 1 దేవత"
@@ -7289,12 +7698,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 100,
      "priceUnverified": true,
      "time": "11:00 and 18:00, daily",
      "timeTe": "11:00, 18:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "GBP",
      "name": {
       "en": "Sri Murugan Abhishekam with Silver Kavasam Alangaram",
       "te": "వెండి కవచ అలంకారంతో శ్రీ మురుగన్ అభిషేకం"
@@ -7305,12 +7716,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 250,
      "priceUnverified": true,
      "time": "11:00 and 18:00, daily (abhishekam sessions)",
      "timeTe": "11:00, 18:00, ప్రతిరోజూ (అభిషేక సమయాలు)"
     },
     {
      "booking": "online",
+     "currency": "GBP",
      "name": {
       "en": "Navagraha Abhishekam",
       "te": "నవగ్రహ అభిషేకం"
@@ -7321,12 +7734,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 150,
      "priceUnverified": true,
      "time": "11:00 and 18:00, daily (abhishekam sessions)",
      "timeTe": "11:00, 18:00, ప్రతిరోజూ (అభిషేక సమయాలు)"
     },
     {
      "booking": "online",
+     "currency": "GBP",
      "name": {
       "en": "Car Pooja",
       "te": "కారు పూజ"
@@ -7337,6 +7752,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 20,
      "priceUnverified": true,
      "time": "By arrangement with the temple office",
      "timeTe": "ఆలయ కార్యాలయంతో ఏర్పాటు చేసుకోవాలి"
@@ -8076,6 +8492,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "AUD",
      "name": {
       "en": "Satya Narayana Pooja",
       "te": "సత్యనారాయణ పూజ"
@@ -8086,12 +8503,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 151.0,
      "priceUnverified": true,
      "time": "Saturdays 14:00 and Sundays 16:00 (temple schedule); also bookable as a private ceremony",
      "timeTe": "శనివారం 14:00, ఆదివారం 16:00 (ఆలయ కార్యక్రమం); ప్రైవేట్ కర్మగా కూడా బుక్ చేసుకోవచ్చు"
     },
     {
      "booking": "online",
+     "currency": "AUD",
      "name": {
       "en": "Kalyana Utsavam",
       "te": "కల్యాణ ఉత్సవం"
@@ -8102,12 +8521,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 301.0,
      "priceUnverified": true,
      "time": "Sundays 14:00",
      "timeTe": "ఆదివారం 14:00"
     },
     {
      "booking": "online",
+     "currency": "AUD",
      "name": {
       "en": "Sahasranama Archana",
       "te": "సహస్రనామ అర్చన"
@@ -8118,12 +8539,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 75.0,
      "priceUnverified": true,
      "time": "During temple hours, when temple rituals are not in progress",
      "timeTe": "ఆలయ సమయాల్లో, ఆలయ కర్మలు జరగని సమయంలో"
     },
     {
      "booking": "online",
+     "currency": "AUD",
      "name": {
       "en": "KumKuma Archana",
       "te": "కుంకుమ అర్చన"
@@ -8134,12 +8557,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 25.0,
      "priceUnverified": true,
      "time": "During temple hours, when temple rituals are not in progress",
      "timeTe": "ఆలయ సమయాల్లో, ఆలయ కర్మలు జరగని సమయంలో"
     },
     {
      "booking": "online",
+     "currency": "AUD",
      "name": {
       "en": "Linga Abhishekam with Ganga Jal",
       "te": "గంగాజలంతో లింగాభిషేకం"
@@ -8150,12 +8575,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 20.0,
      "priceUnverified": true,
      "time": "By online booking, on the booked date",
      "timeTe": "ఆన్‌లైన్ బుకింగ్ ద్వారా, బుక్ చేసిన తేదీన"
     },
     {
      "booking": "online",
+     "currency": "AUD",
      "name": {
       "en": "Car Pooja",
       "te": "వాహన పూజ"
@@ -8166,6 +8593,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 51.0,
      "priceUnverified": true,
      "time": "By online booking, on the booked date",
      "timeTe": "ఆన్‌లైన్ బుకింగ్ ద్వారా, బుక్ చేసిన తేదీన"
@@ -8373,6 +8801,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "SGD",
      "name": {
       "en": "Fruit Archanai",
       "te": "ఫల అర్చన"
@@ -8383,12 +8812,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 0.6,
      "priceUnverified": true,
      "time": "Booked online for the day of the visit; booked at archanai.sttemple.com and paid at the temple kiosk",
      "timeTe": "సందర్శన రోజుకు ఆన్‌లైన్‌లో బుక్ చేసుకోవాలి; archanai.sttemple.comలో బుక్ చేసి, ఆలయ కియోస్క్ వద్ద చెల్లించాలి"
     },
     {
      "booking": "online",
+     "currency": "SGD",
      "name": {
       "en": "Coconut Archanai",
       "te": "కొబ్బరికాయ అర్చన"
@@ -8399,6 +8830,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 1.2,
      "priceUnverified": true,
      "time": "Booked online for the day of the visit; booked at archanai.sttemple.com and paid at the temple kiosk",
      "timeTe": "సందర్శన రోజుకు ఆన్‌లైన్‌లో బుక్ చేసుకోవాలి; archanai.sttemple.comలో బుక్ చేసి, ఆలయ కియోస్క్ వద్ద చెల్లించాలి"
@@ -8538,6 +8970,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "SGD",
      "name": {
       "en": "Fruit Archanai (Term Archanai)",
       "te": "ఫల అర్చన (టర్మ్ అర్చన)"
@@ -8548,12 +8981,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 0.7,
      "priceUnverified": true,
      "time": "Booked online as a term archanai — daily, weekly or multiple dates, chosen on the booking page",
      "timeTe": "టర్మ్ అర్చనగా ఆన్‌లైన్‌లో బుక్ చేసుకోవాలి — బుకింగ్ పేజీలో రోజువారీ, వారంవారీ లేదా పలు తేదీలు ఎంచుకోవచ్చు"
     },
     {
      "booking": "online",
+     "currency": "SGD",
      "name": {
       "en": "Coconut Archanai (Term Archanai)",
       "te": "కొబ్బరికాయ అర్చన (టర్మ్ అర్చన)"
@@ -8564,12 +8999,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 1.5,
      "priceUnverified": true,
      "time": "Booked online as a term archanai — daily, weekly or multiple dates, chosen on the booking page",
      "timeTe": "టర్మ్ అర్చనగా ఆన్‌లైన్‌లో బుక్ చేసుకోవాలి — బుకింగ్ పేజీలో రోజువారీ, వారంవారీ లేదా పలు తేదీలు ఎంచుకోవచ్చు"
     },
     {
      "booking": "online",
+     "currency": "SGD",
      "name": {
       "en": "Abishega Package (Term Archanai)",
       "te": "అభిషేక ప్యాకేజీ (టర్మ్ అర్చన)"
@@ -8580,12 +9017,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 10,
      "priceUnverified": true,
      "time": "Booked online as a term archanai — daily, weekly or multiple dates, chosen on the booking page",
      "timeTe": "టర్మ్ అర్చనగా ఆన్‌లైన్‌లో బుక్ చేసుకోవాలి — బుకింగ్ పేజీలో రోజువారీ, వారంవారీ లేదా పలు తేదీలు ఎంచుకోవచ్చు"
     },
     {
      "booking": "online",
+     "currency": "SGD",
      "name": {
       "en": "Navadeepa Samarpanam (Term Archanai)",
       "te": "నవదీప సమర్పణం (టర్మ్ అర్చన)"
@@ -8596,6 +9035,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 10,
      "priceUnverified": true,
      "time": "Booked online as a term archanai — daily, weekly or multiple dates, chosen on the booking page",
      "timeTe": "టర్మ్ అర్చనగా ఆన్‌లైన్‌లో బుక్ చేసుకోవాలి — బుకింగ్ పేజీలో రోజువారీ, వారంవారీ లేదా పలు తేదీలు ఎంచుకోవచ్చు"
@@ -9306,6 +9746,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Archana",
       "te": "అర్చన"
@@ -9316,6 +9757,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 11,
      "priceUnverified": true,
      "time": "During opening hours, daily",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ప్రతిరోజూ"
@@ -9437,6 +9879,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Archana",
       "te": "అర్చన"
@@ -9447,12 +9890,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 11,
      "priceUnverified": true,
      "time": "During darshan hours, daily, at the temple",
      "timeTe": "దర్శన సమయాల్లో, ప్రతిరోజూ, ఆలయంలో"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Abhishek",
       "te": "అభిషేకం"
@@ -9463,12 +9908,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 11,
      "priceUnverified": true,
      "time": "During darshan hours, daily, at the temple",
      "timeTe": "దర్శన సమయాల్లో, ప్రతిరోజూ, ఆలయంలో"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Aarti",
       "te": "ఆరతి"
@@ -9479,12 +9926,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 25,
      "priceUnverified": true,
      "time": "08:00, 12:30 and 19:00, daily",
      "timeTe": "08:00, 12:30, 19:00, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Maha Archana",
       "te": "మహా అర్చన"
@@ -9495,12 +9944,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 31,
      "priceUnverified": true,
      "time": "During darshan hours, daily, at the temple",
      "timeTe": "దర్శన సమయాల్లో, ప్రతిరోజూ, ఆలయంలో"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Sahasra Archana",
       "te": "సహస్ర అర్చన"
@@ -9511,12 +9962,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 51,
      "priceUnverified": true,
      "time": "During darshan hours, daily, at the temple",
      "timeTe": "దర్శన సమయాల్లో, ప్రతిరోజూ, ఆలయంలో"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Car Pooja",
       "te": "కారు పూజ"
@@ -9527,6 +9980,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 51,
      "priceUnverified": true,
      "time": "By arrangement, at the temple",
      "timeTe": "ఏర్పాటు చేసుకుని, ఆలయంలో"
@@ -9915,6 +10369,7 @@
    "sevas": [
     {
      "booking": "offline",
+     "currency": "USD",
      "name": {
       "en": "Satyanarayana Puja",
       "te": "సత్యనారాయణ పూజ"
@@ -9925,12 +10380,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 101,
      "priceUnverified": true,
      "time": "By arrangement, at the temple",
      "timeTe": "ఏర్పాటు చేసుకోవాలి, ఆలయంలో"
     },
     {
      "booking": "offline",
+     "currency": "USD",
      "name": {
       "en": "Shiva Abhishekam (Any Deity)",
       "te": "శివ అభిషేకం (ఏ దేవతకైనా)"
@@ -9941,12 +10398,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 125,
      "priceUnverified": true,
      "time": "By arrangement, at the temple",
      "timeTe": "ఏర్పాటు చేసుకోవాలి, ఆలయంలో"
     },
     {
      "booking": "offline",
+     "currency": "USD",
      "name": {
       "en": "Kalyana Utsavam",
       "te": "కల్యాణ ఉత్సవం"
@@ -9957,12 +10416,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 251,
      "priceUnverified": true,
      "time": "By arrangement, at the temple",
      "timeTe": "ఏర్పాటు చేసుకోవాలి, ఆలయంలో"
     },
     {
      "booking": "offline",
+     "currency": "USD",
      "name": {
       "en": "Navagraha Puja",
       "te": "నవగ్రహ పూజ"
@@ -9973,12 +10434,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 101,
      "priceUnverified": true,
      "time": "By arrangement, at the temple",
      "timeTe": "ఏర్పాటు చేసుకోవాలి, ఆలయంలో"
     },
     {
      "booking": "offline",
+     "currency": "USD",
      "name": {
       "en": "Ayusha Homam",
       "te": "ఆయుష హోమం"
@@ -9989,12 +10452,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 101,
      "priceUnverified": true,
      "time": "By arrangement, at the temple",
      "timeTe": "ఏర్పాటు చేసుకోవాలి, ఆలయంలో"
     },
     {
      "booking": "offline",
+     "currency": "USD",
      "name": {
       "en": "Vahan Puja (vehicle puja)",
       "te": "వాహన పూజ"
@@ -10005,6 +10470,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 51,
      "priceUnverified": true,
      "time": "By arrangement; pay at the office",
      "timeTe": "ఏర్పాటు చేసుకోవాలి; కార్యాలయంలో చెల్లించాలి"
@@ -10514,6 +10980,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Ashtottara Archana",
       "te": "అష్టోత్తర అర్చన"
@@ -10524,12 +10991,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 11,
      "priceUnverified": true,
      "time": "During temple hours, daily",
      "timeTe": "ఆలయ సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Abhishekam – any deity",
       "te": "అభిషేకం – ఏ దేవతకైనా"
@@ -10540,12 +11009,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 45,
      "priceUnverified": true,
      "time": "During temple hours, by sponsorship",
      "timeTe": "ఆలయ సమయాల్లో, స్పాన్సర్‌షిప్ ద్వారా"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Car (Vahana) Puja",
       "te": "కారు (వాహన) పూజ"
@@ -10556,12 +11027,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 50,
      "priceUnverified": true,
      "time": "By online appointment only",
      "timeTe": "ఆన్‌లైన్ అపాయింట్‌మెంట్ ద్వారా మాత్రమే"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Aksharabhyasam",
       "te": "అక్షరాభ్యాసం"
@@ -10572,12 +11045,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 110,
      "priceUnverified": true,
      "time": "By prior appointment",
      "timeTe": "ముందస్తు అపాయింట్‌మెంట్ ద్వారా"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Annaprasana",
       "te": "అన్నప్రాసన"
@@ -10588,12 +11063,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 110,
      "priceUnverified": true,
      "time": "By prior appointment",
      "timeTe": "ముందస్తు అపాయింట్‌మెంట్ ద్వారా"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Namakaranam",
       "te": "నామకరణం"
@@ -10604,12 +11081,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 110,
      "priceUnverified": true,
      "time": "By prior appointment",
      "timeTe": "ముందస్తు అపాయింట్‌మెంట్ ద్వారా"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Satyanarayana Puja (Vratam) – special service",
       "te": "సత్యనారాయణ పూజ (వ్రతం) – ప్రత్యేక సేవ"
@@ -10620,12 +11099,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 250,
      "priceUnverified": true,
      "time": "By prior appointment (a group Satyanarayana Puja is also held on Saturdays, 16:00)",
      "timeTe": "ముందస్తు అపాయింట్‌మెంట్ ద్వారా (శనివారాల్లో 16:00కు సామూహిక సత్యనారాయణ పూజ కూడా జరుగుతుంది)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Sri Srinivasa Kalyanam",
       "te": "శ్రీ శ్రీనివాస కళ్యాణం"
@@ -10636,12 +11117,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 300,
      "priceUnverified": true,
      "time": "By prior appointment (also held on the 1st Sunday, 11:00)",
      "timeTe": "ముందస్తు అపాయింట్‌మెంట్ ద్వారా (మొదటి ఆదివారం 11:00కు కూడా జరుగుతుంది)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Upanayanam",
       "te": "ఉపనయనం"
@@ -10652,12 +11135,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 375,
      "priceUnverified": true,
      "time": "By prior appointment",
      "timeTe": "ముందస్తు అపాయింట్‌మెంట్ ద్వారా"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Wedding",
       "te": "వివాహం"
@@ -10668,6 +11153,7 @@
      },
      "per": "couple",
      "priceINR": null,
+     "priceLocal": 500,
      "priceUnverified": true,
      "time": "By prior appointment",
      "timeTe": "ముందస్తు అపాయింట్‌మెంట్ ద్వారా"
@@ -10997,6 +11483,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Archanai",
       "te": "అర్చన"
@@ -11007,12 +11494,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 11,
      "priceUnverified": true,
      "time": "During temple hours, daily",
      "timeTe": "ఆలయ సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Moksha Archanai",
       "te": "మోక్ష అర్చన"
@@ -11023,12 +11512,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 11,
      "priceUnverified": true,
      "time": "During temple hours, daily",
      "timeTe": "ఆలయ సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Sahasranamam Archana",
       "te": "సహస్రనామ అర్చన"
@@ -11039,12 +11530,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 15,
      "priceUnverified": true,
      "time": "During temple hours, daily",
      "timeTe": "ఆలయ సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Abhishekam – Lord Murugan (main deity)",
       "te": "అభిషేకం – శ్రీ మురుగన్ స్వామి (ప్రధాన దేవత)"
@@ -11055,12 +11548,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 101,
      "priceUnverified": true,
      "time": "10:00 on weekdays, 11:00 on weekends (scheduled abhishekam)",
      "timeTe": "వారపు రోజులు 10:00, వారాంతాలు 11:00 (షెడ్యూల్ అభిషేకం)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Abhishekam – other deities (Siva, Nataraja, Meenakshi, Palaniandavar, Ganesha)",
       "te": "అభిషేకం – ఇతర దేవతలు (శివుడు, నటరాజు, మీనాక్షి, పళని ఆండవర్, గణేశుడు)"
@@ -11071,12 +11566,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 51,
      "priceUnverified": true,
      "time": "At the scheduled daily abhishekam times",
      "timeTe": "షెడ్యూల్ చేసిన దైనందిన అభిషేక సమయాల్లో"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Flower Sponsorship",
       "te": "పుష్ప స్పాన్సర్‌షిప్"
@@ -11087,6 +11584,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 25,
      "priceUnverified": true,
      "time": "Daily, by request",
      "timeTe": "ప్రతిరోజూ, అభ్యర్థన మేరకు"
@@ -11637,6 +12135,7 @@
    "sevas": [
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Annual Arjitha Seva – Srivari Abhishekam",
       "te": "వార్షిక అర్జిత సేవ – శ్రీవారి అభిషేకం"
@@ -11647,12 +12146,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 1251,
      "priceUnverified": true,
      "time": "One Saturday each month, 09:00 (12-month package)",
      "timeTe": "ప్రతి నెల ఒక శనివారం, 09:00 (12 నెలల ప్యాకేజీ)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Annual Arjitha Seva – Padmavathi Abhishekam",
       "te": "వార్షిక అర్జిత సేవ – పద్మావతి అభిషేకం"
@@ -11663,12 +12164,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 451,
      "priceUnverified": true,
      "time": "One Friday each month, 10:00 (12-month package)",
      "timeTe": "ప్రతి నెల ఒక శుక్రవారం, 10:00 (12 నెలల ప్యాకేజీ)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Annual Arjitha Seva – Srinivasa Padmavathi Kalyanam",
       "te": "వార్షిక అర్జిత సేవ – శ్రీనివాస పద్మావతి కళ్యాణం"
@@ -11679,12 +12182,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 401,
      "priceUnverified": true,
      "time": "First Sunday each month, 11:30 (12-month package)",
      "timeTe": "ప్రతి నెల మొదటి ఆదివారం, 11:30 (12 నెలల ప్యాకేజీ)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Annual Arjitha Seva – Satyanarayana Vratham",
       "te": "వార్షిక అర్జిత సేవ – సత్యనారాయణ వ్రతం"
@@ -11695,12 +12200,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 401,
      "priceUnverified": true,
      "time": "On the temple Satyanarayana Vratham dates, 19:00 (12-month package)",
      "timeTe": "ఆలయ సత్యనారాయణ వ్రత తేదీల్లో, 19:00 (12 నెలల ప్యాకేజీ)"
     },
     {
      "booking": "online",
+     "currency": "USD",
      "name": {
       "en": "Annual Arjitha Seva – Hanuman Vadamala (monthly)",
       "te": "వార్షిక అర్జిత సేవ – హనుమాన్ వడమాల (నెలవారీ)"
@@ -11711,6 +12218,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 351,
      "priceUnverified": true,
      "time": "One Tuesday each month, 19:00 (12-month package)",
      "timeTe": "ప్రతి నెల ఒక మంగళవారం, 19:00 (12 నెలల ప్యాకేజీ)"
@@ -12252,6 +12760,7 @@
     },
     {
      "booking": "offline",
+     "currency": "USD",
      "name": {
       "en": "Abhishek (Balaji / Shiv / Pashupatinath)",
       "te": "అభిషేక్ (బాలాజీ / శివ / పశుపతినాథ్)"
@@ -12262,12 +12771,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 101,
      "priceUnverified": true,
      "time": "By arrangement with the temple",
      "timeTe": "ఆలయంతో ఏర్పాటు చేసుకోవాలి"
     },
     {
      "booking": "offline",
+     "currency": "USD",
      "name": {
       "en": "Special Puja (any god)",
       "te": "ప్రత్యేక పూజ (ఏ దేవతకైనా)"
@@ -12278,6 +12789,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 51,
      "priceUnverified": true,
      "time": "By arrangement with the temple",
      "timeTe": "ఆలయంతో ఏర్పాటు చేసుకోవాలి"
@@ -13519,6 +14031,7 @@
    "sevas": [
     {
      "booking": "offline",
+     "currency": "AUD",
      "name": {
       "en": "Archanai – One Deity",
       "te": "అర్చన – ఒక దేవత"
@@ -13529,12 +14042,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 10,
      "priceUnverified": true,
      "time": "During opening hours, daily",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "AUD",
      "name": {
       "en": "Archanai – 3 Deities",
       "te": "అర్చన – 3 దేవతలు"
@@ -13545,12 +14060,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 20,
      "priceUnverified": true,
      "time": "During opening hours, daily",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "AUD",
      "name": {
       "en": "Archanai – 5 Deities",
       "te": "అర్చన – 5 దేవతలు"
@@ -13561,12 +14078,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 30,
      "priceUnverified": true,
      "time": "During opening hours, daily",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "AUD",
      "name": {
       "en": "Sahasranama Archanai",
       "te": "సహస్రనామ అర్చన"
@@ -13577,12 +14096,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 175,
      "priceUnverified": true,
      "time": "During opening hours, daily",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ప్రతిరోజూ"
     },
     {
      "booking": "offline",
+     "currency": "AUD",
      "name": {
       "en": "Car Poojai (vehicle blessing)",
       "te": "కారు పూజ (వాహన ఆశీర్వాదం)"
@@ -13593,12 +14114,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 75,
      "priceUnverified": true,
      "time": "By arrangement with the temple office",
      "timeTe": "ఆలయ కార్యాలయంతో ఏర్పాటు చేసుకోవాలి"
     },
     {
      "booking": "offline",
+     "currency": "AUD",
      "name": {
       "en": "Abhishekam – Per Deity",
       "te": "అభిషేకం – దేవతకు"
@@ -13609,12 +14132,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 200,
      "priceUnverified": true,
      "time": "By arrangement with the temple office",
      "timeTe": "ఆలయ కార్యాలయంతో ఏర్పాటు చేసుకోవాలి"
     },
     {
      "booking": "offline",
+     "currency": "AUD",
      "name": {
       "en": "Navagraha Abhishekam",
       "te": "నవగ్రహ అభిషేకం"
@@ -13625,12 +14150,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 250,
      "priceUnverified": true,
      "time": "By arrangement with the temple office",
      "timeTe": "ఆలయ కార్యాలయంతో ఏర్పాటు చేసుకోవాలి"
     },
     {
      "booking": "offline",
+     "currency": "AUD",
      "name": {
       "en": "Ganapathy Homam at the Temple",
       "te": "ఆలయంలో గణపతి హోమం"
@@ -13641,6 +14168,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 400,
      "priceUnverified": true,
      "time": "By arrangement with the temple office",
      "timeTe": "ఆలయ కార్యాలయంతో ఏర్పాటు చేసుకోవాలి"
@@ -14008,6 +14536,7 @@
    "sevas": [
     {
      "booking": "offline",
+     "currency": "NZD",
      "name": {
       "en": "Daily Archana",
       "te": "దైనందిన అర్చన"
@@ -14018,12 +14547,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 5.0,
      "priceUnverified": true,
      "time": "During opening hours, by arrangement",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ఏర్పాటుతో"
     },
     {
      "booking": "offline",
+     "currency": "NZD",
      "name": {
       "en": "Astothara Archana",
       "te": "అష్టోత్తర అర్చన"
@@ -14034,12 +14565,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 15.0,
      "priceUnverified": true,
      "time": "During opening hours, by arrangement",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ఏర్పాటుతో"
     },
     {
      "booking": "offline",
+     "currency": "NZD",
      "name": {
       "en": "Sahasranama Archana",
       "te": "సహస్రనామ అర్చన"
@@ -14050,12 +14583,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 101.0,
      "priceUnverified": true,
      "time": "During opening hours, by arrangement",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ఏర్పాటుతో"
     },
     {
      "booking": "offline",
+     "currency": "NZD",
      "name": {
       "en": "Vehicle Blessings",
       "te": "వాహన ఆశీర్వాదం"
@@ -14066,12 +14601,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 31.0,
      "priceUnverified": true,
      "time": "During opening hours, by arrangement",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ఏర్పాటుతో"
     },
     {
      "booking": "offline",
+     "currency": "NZD",
      "name": {
       "en": "Sathya Narayana Pooja",
       "te": "సత్యనారాయణ పూజ"
@@ -14082,12 +14619,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 175.0,
      "priceUnverified": true,
      "time": "During opening hours, by arrangement",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ఏర్పాటుతో"
     },
     {
      "booking": "offline",
+     "currency": "NZD",
      "name": {
       "en": "Ganapathy Homam",
       "te": "గణపతి హోమం"
@@ -14098,6 +14637,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 201.0,
      "priceUnverified": true,
      "time": "During opening hours, by arrangement",
      "timeTe": "తెరిచి ఉన్న సమయాల్లో, ఏర్పాటుతో"
@@ -15125,6 +15665,7 @@
     },
     {
      "booking": "offline",
+     "currency": "EUR",
      "name": {
       "en": "Skanda Agni Homam",
       "te": "స్కంద అగ్ని హోమం"
@@ -15135,12 +15676,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 450,
      "priceUnverified": true,
      "time": "About 4 hours, at the temple only",
      "timeTe": "సుమారు 4 గంటలు, ఆలయంలో మాత్రమే"
     },
     {
      "booking": "offline",
+     "currency": "EUR",
      "name": {
       "en": "Rudra Agni Homam",
       "te": "రుద్ర అగ్ని హోమం"
@@ -15151,12 +15694,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 450,
      "priceUnverified": true,
      "time": "At the temple only",
      "timeTe": "ఆలయంలో మాత్రమే"
     },
     {
      "booking": "offline",
+     "currency": "EUR",
      "name": {
       "en": "Sri Durga Agni Homam",
       "te": "శ్రీ దుర్గా అగ్ని హోమం"
@@ -15167,12 +15712,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 450,
      "priceUnverified": true,
      "time": "At the temple",
      "timeTe": "ఆలయంలో"
     },
     {
      "booking": "offline",
+     "currency": "EUR",
      "name": {
       "en": "Navagraha Agni Homam",
       "te": "నవగ్రహ అగ్ని హోమం"
@@ -15183,12 +15730,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 450,
      "priceUnverified": true,
      "time": "At the temple",
      "timeTe": "ఆలయంలో"
     },
     {
      "booking": "offline",
+     "currency": "EUR",
      "name": {
       "en": "Mrityunjaya Agni Homam",
       "te": "మృత్యుంజయ అగ్ని హోమం"
@@ -15199,12 +15748,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 450,
      "priceUnverified": true,
      "time": "At the temple only",
      "timeTe": "ఆలయంలో మాత్రమే"
     },
     {
      "booking": "offline",
+     "currency": "EUR",
      "name": {
       "en": "Bhairava Puja",
       "te": "భైరవ పూజ"
@@ -15215,12 +15766,14 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 210,
      "priceUnverified": true,
      "time": "At the temple only",
      "timeTe": "ఆలయంలో మాత్రమే"
     },
     {
      "booking": "offline",
+     "currency": "EUR",
      "name": {
       "en": "Kantishti / Panchavarna Protection Cord",
       "te": "కంటిష్టి / పంచవర్ణ రక్షా దారం"
@@ -15231,6 +15784,7 @@
      },
      "per": "person",
      "priceINR": null,
+     "priceLocal": 8,
      "priceUnverified": true,
      "time": "At the temple",
      "timeTe": "ఆలయంలో"
