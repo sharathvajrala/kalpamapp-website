@@ -1,17 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-13",
+ "generated": "2026-12-20",
  "news": [
-  {
-   "temple": "Kondagattu Sri Anjaneya Swamy Temple",
-   "headline_en": "Kondagattu extends darshan hours for Nijaroopa Darshanam; arjita sevas suspended till December 29",
-   "headline_te": "కొండగట్టులో నిజరూప దర్శనానికి వేళలు పొడిగింపు; డిసెంబర్ 29 వరకు ఆర్జిత సేవలు నిలిపివేత",
-   "summary_en": "For the Chandanotsavam season, Kondagattu's Nijaroopa Darshanam of Lord Hanuman continues until December 29, with the temple opening at 5 AM instead of 6 AM and closing at 9 PM instead of 8 PM. All arjita sevas, including abhishekams and Satyanarayana vratams, are temporarily suspended during this period.",
-   "summary_te": "చందనోత్సవం సందర్భంగా కొండగట్టులో హనుమంతుని నిజరూప దర్శనం డిసెంబర్ 29 వరకు కొనసాగుతుంది. ఆలయం ఉదయం 6 గంటలకు బదులు 5 గంటలకు తెరుచుకుని, రాత్రి 8 గంటలకు బదులు 9 గంటలకు మూసివేస్తారు. ఈ కాలంలో అభిషేకాలు, సత్యనారాయణ వ్రతాలతో సహా అన్ని ఆర్జిత సేవలు తాత్కాలికంగా నిలిపివేశారు.",
-   "date": "2026-12-04",
-   "source_name": "The New Indian Express via Daily8",
-   "source_url": "https://www.daily8.com/en/article/d8_995f34228f72d69f7c48d03be26f66e2fd079872b31650e053fe063525572e87"
-  },
   {
    "temple": "Tirumala (TTD)",
    "headline_en": "Local devotees can register for Vaikuntha Dwara Darshanam e-DIP until December 14",
@@ -131,6 +121,26 @@
    "date": "2026-12-10",
    "source_name": "GWTCS (Official Facebook Page)",
    "source_url": "https://www.facebook.com/gwtcs/posts/pfbid0GrEUYXUPhuGoiobMBx4UypkZSBQ9nxnBaFknCzNPWc8fohVEPKXYj4y6WxCUEVhql"
+  },
+  {
+   "temple": "Tirumala (TTD)",
+   "headline_en": "TTD completes Vaikuntha Dwara Darshanam arrangements; VIP break darshan and arjitha sevas suspended December 19 to 29",
+   "headline_te": "వైకుంఠ ద్వార దర్శన ఏర్పాట్లు పూర్తి చేసిన టీటీడీ; డిసెంబర్ 19 నుంచి 29 వరకు వీఐపీ బ్రేక్ దర్శనాలు, ఆర్జిత సేవలు రద్దు",
+   "summary_en": "TTD says arrangements are complete for the ten-day Vaikuntha Dwara Darshanam at Tirumala from December 20 to 29, with 92 percent of darshan time kept for free Sarva Darshan. Only e-DIP devotees are admitted on December 20 and 21, tokenless devotees can join free Sarva Darshan from December 22 to 29, and VIP break darshan, arjitha sevas and NRI and defence darshans stay suspended from December 19 to 29.",
+   "summary_te": "డిసెంబర్ 20 నుంచి 29 వరకు తిరుమలలో జరిగే పది రోజుల వైకుంఠ ద్వార దర్శనాలకు ఏర్పాట్లు పూర్తయ్యాయని టీటీడీ తెలిపింది, దర్శన సమయంలో 92 శాతం ఉచిత సర్వదర్శనానికే కేటాయించారు. డిసెంబర్ 20, 21 తేదీల్లో ఈ-డిప్ భక్తులకు మాత్రమే ప్రవేశం, 22 నుంచి 29 వరకు టోకెన్ లేని భక్తులు ఉచిత సర్వదర్శనంలో పాల్గొనవచ్చు, డిసెంబర్ 19 నుంచి 29 వరకు వీఐపీ బ్రేక్ దర్శనాలు, ఆర్జిత సేవలు, ఎన్ఆర్ఐ, డిఫెన్స్ దర్శనాలు రద్దులో ఉంటాయి.",
+   "date": "2026-12-15",
+   "source_name": "TTD News",
+   "source_url": "https://news.tirumala.org/%e0%b0%b5%e0%b1%88%e0%b0%95%e0%b1%81%e0%b0%82%e0%b0%a0-%e0%b0%a6%e0%b1%8d%e0%b0%b5%e0%b0%be%e0%b0%b0-%e0%b0%a6%e0%b0%b0%e0%b1%8d%e0%b0%b6%e0%b0%a8%e0%b0%be%e0%b0%b2%e0%b0%95%e0%b1%81-%e0%b0%b8/"
+  },
+  {
+   "temple": "TTD local temples, Tirupati",
+   "headline_en": "Dhanurmasam celebrations in TTD local temples from December 16; Tiruppavai replaces Suprabhatam",
+   "headline_te": "డిసెంబర్ 16 నుంచి టీటీడీ స్థానిక ఆలయాల్లో ధనుర్మాస వేడుకలు; సుప్రభాతం స్థానంలో తిరుప్పావై",
+   "summary_en": "TTD will hold special Dhanurmasam rituals in its local temples from December 16 to January 14, with Tiruppavai recitation replacing Suprabhatam in selected temples from December 17, followed by Dhanurmasam darshan. Timings are published for Srinivasa Mangapuram, Tiruchanoor, Govindaraja Swamy and Kodandarama Swamy temples, and Suprabhatam tickets will not be issued at Srinivasa Mangapuram during this period.",
+   "summary_te": "డిసెంబర్ 16 నుంచి జనవరి 14 వరకు టీటీడీ తన స్థానిక ఆలయాల్లో ప్రత్యేక ధనుర్మాస కైంకర్యాలు నిర్వహిస్తుంది, డిసెంబర్ 17 నుంచి ఎంపిక చేసిన ఆలయాల్లో సుప్రభాతం స్థానంలో తిరుప్పావై పారాయణం జరిగి అనంతరం ధనుర్మాస దర్శనం కల్పిస్తారు. శ్రీనివాసమంగాపురం, తిరుచానూరు, గోవిందరాజస్వామి, కోదండరామస్వామి ఆలయాల సమయాలు ప్రకటించారు, శ్రీనివాసమంగాపురంలో ఈ కాలంలో సుప్రభాతం టికెట్లు జారీ చేయరు.",
+   "date": "2026-12-15",
+   "source_name": "TTD News",
+   "source_url": "https://news.tirumala.org/dhanurmasam-celebrations-in-ttd-local-temples-from-december-16-_-%e0%b0%9f%e0%b1%80%e0%b0%9f%e0%b1%80%e0%b0%a1%e0%b1%80-%e0%b0%b8%e0%b1%8d%e0%b0%a5%e0%b0%be%e0%b0%a8%e0%b0%bf%e0%b0%95-%e0%b0%86/"
   }
  ],
  "brief": {
