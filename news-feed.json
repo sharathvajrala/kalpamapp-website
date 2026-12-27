@@ -1,37 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-20",
+ "generated": "2026-12-27",
  "news": [
-  {
-   "temple": "Tirumala (TTD)",
-   "headline_en": "Local devotees can register for Vaikuntha Dwara Darshanam e-DIP until December 14",
-   "headline_te": "వైకుంఠ ద్వార దర్శనానికి స్థానిక భక్తుల ఈ-డిప్ నమోదు డిసెంబర్ 14 వరకు",
-   "summary_en": "TTD has opened electronic DIP registrations for devotees from Tirupati, Tirumala, Chandragiri and Renigunta for Vaikuntha Dwara Darshanam on December 22 to 29. Registration is open from December 12, 10 AM to December 14, 5 PM on the TTD booking portal, and results will be published on December 15 at 3 PM.",
-   "summary_te": "డిసెంబర్ 22 నుంచి 29 వరకు జరిగే వైకుంఠ ద్వార దర్శనానికి తిరుపతి, తిరుమల, చంద్రగిరి, రేణిగుంట ప్రాంతాల స్థానిక భక్తుల కోసం టీటీడీ ఎలక్ట్రానిక్ డిప్ నమోదును ప్రారంభించింది. డిసెంబర్ 12 ఉదయం 10 గంటల నుంచి డిసెంబర్ 14 సాయంత్రం 5 గంటల వరకు టీటీడీ బుకింగ్ పోర్టల్‌లో నమోదు చేసుకోవచ్చు; ఫలితాలు డిసెంబర్ 15 మధ్యాహ్నం 3 గంటలకు వెలువడతాయి.",
-   "date": "2026-12-12",
-   "source_name": "TTD Official Booking Portal",
-   "source_url": "https://ttdevasthanams.ap.gov.in/?cat=Accommodation"
-  },
-  {
-   "temple": "Tirumala (TTD)",
-   "headline_en": "TTD plans Vaikuntha Dwara Darshanam for 8.34 lakh devotees over ten days",
-   "headline_te": "పది రోజుల వైకుంఠ ద్వార దర్శనానికి 8.34 లక్షల మంది భక్తులకు ఏర్పాట్లు: టీటీడీ",
-   "summary_en": "TTD says about 33 lakh devotees registered for the Vaikuntha Dwara Darshanam from December 20 to 29, and it plans darshan for 8.34 lakh of them, including 1.59 lakh token holders on the first two days. From December 22 to 29, tokenless devotees will also be allowed, with annaprasadam, free EV bus transport and a buffer stock of ten lakh laddus arranged.",
-   "summary_te": "డిసెంబర్ 20 నుంచి 29 వరకు జరిగే వైకుంఠ ద్వార దర్శనానికి సుమారు 33 లక్షల మంది భక్తులు నమోదు చేసుకున్నారని, వారిలో 8.34 లక్షల మందికి దర్శనం కల్పించేలా ప్రణాళిక సిద్ధం చేసినట్లు టీటీడీ తెలిపింది. తొలి రెండు రోజుల్లో 1.59 లక్షల టోకెన్ దారులకు దర్శనం కల్పిస్తారు. డిసెంబర్ 22 నుంచి 29 వరకు టోకెన్ లేని భక్తులను కూడా అనుమతిస్తారు; అన్నప్రసాదం, ఉచిత ఈవీ బస్సుల రవాణా, పది లక్షల లడ్డూల నిల్వ సిద్ధం చేశారు.",
-   "date": "2026-12-10",
-   "source_name": "TTD News",
-   "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/"
-  },
-  {
-   "temple": "Tirumala (TTD)",
-   "headline_en": "Dhanurmasam begins December 16 at Tirumala; Tiruppavai replaces Suprabhatam",
-   "headline_te": "తిరుమలలో డిసెంబర్ 16 నుంచి ధనుర్మాసం; సుప్రభాతం స్థానంలో తిరుప్పావై",
-   "summary_en": "Dhanurmasam commences at Tirumala on December 16, and from December 17 to January 14 the early-morning Suprabhata Seva will be replaced by Tiruppavai. One of Sri Andal Goda Devi's thirty Pasurams will be recited each morning in place of Suprabhatam through the month.",
-   "summary_te": "తిరుమలలో డిసెంబర్ 16న ధనుర్మాసం ప్రారంభం కానుంది. డిసెంబర్ 17 నుంచి జనవరి 14 వరకు తెల్లవారుజామున జరిగే సుప్రభాత సేవ స్థానంలో తిరుప్పావై నివేదిస్తారు. నెల రోజుల పాటు ప్రతిరోజూ శ్రీ ఆండాళ్ గోదాదేవి రచించిన ముప్పై పాశురాల్లో ఒకటి వంతున పారాయణం చేస్తారు.",
-   "date": "2026-12-11",
-   "source_name": "TTD News",
-   "source_url": "https://news.tirumala.org/dhanurmasam-to-commence-from-december-16/"
-  },
   {
    "temple": "Tiruchanoor Sri Padmavathi Ammavari Temple (TTD)",
    "headline_en": "Padmavathi Ammavaru blesses devotees on Aswa Vahanam at Tiruchanoor",
@@ -51,36 +21,6 @@
    "date": "2026-12-13",
    "source_name": "TTD News",
    "source_url": "https://news.tirumala.org/annamacharya-kalamandiram-resonates-with-bhagavad-gita-chants-_-%e0%b0%ad%e0%b0%97%e0%b0%b5%e0%b0%a6%e0%b1%8d%e0%b0%97%e0%b1%80%e0%b0%a4-%e0%b0%b6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%95%e0%b0%be%e0%b0%b2/"
-  },
-  {
-   "temple": "Hindu Temple of Colorado, Centennial",
-   "headline_en": "Vaikuntha Ekadashi and Arudra Mahotsava announced at Hindu Temple of Colorado",
-   "headline_te": "కొలరాడో హిందూ దేవాలయంలో వైకుంఠ ఏకాదశి, ఆరుద్ర మహోత్సవ ఏర్పాట్లు",
-   "summary_en": "The Hindu Temple and Cultural Center of the Rockies in Centennial will celebrate Vaikuntha Ekadashi Mahotsava on Sunday, December 20, from 4:30 to 8:30 AM, with the opening of the Vaikuntha gates and special pujas. Arudra Mahotsava, honouring Lord Shiva as Nataraja, follows on Thursday, December 24, from 7:15 AM to 12:30 PM.",
-   "summary_te": "సెంటెనియల్‌లోని హిందూ టెంపుల్ అండ్ కల్చరల్ సెంటర్ ఆఫ్ ది రాకీస్‌లో డిసెంబర్ 20, ఆదివారం ఉదయం 4:30 నుంచి 8:30 వరకు వైకుంఠ ఏకాదశి మహోత్సవం జరుగుతుంది; వైకుంఠ ద్వార ప్రవేశంతో పాటు ప్రత్యేక పూజలు నిర్వహిస్తారు. నటరాజ స్వరూపుడైన శివుని ఆరుద్ర మహోత్సవం డిసెంబర్ 24, గురువారం ఉదయం 7:15 నుంచి మధ్యాహ్నం 12:30 వరకు జరుగుతుంది.",
-   "date": "2026-12-08",
-   "source_name": "Hindu Temple of Colorado (Official Facebook Page)",
-   "source_url": "https://www.facebook.com/Hindutempleofcolorado/posts/pfbid02X4SeH1kqsfsLYNGEKBDZCewevr2TSaqeqbdqhZdEC5HMyRub1UEWRoS72nrnQMSTl"
-  },
-  {
-   "temple": "Sri Venkateswara Temple of Colorado, Castle Rock",
-   "headline_en": "Adhyayana Utsavam under way at Castle Rock Balaji temple; Gita Jayanti on December 20",
-   "headline_te": "కాజిల్ రాక్ బాలాజీ ఆలయంలో అధ్యయన ఉత్సవం; డిసెంబర్ 20న గీతా జయంతి",
-   "summary_en": "The Sri Venkateswara Swamy Temple of Colorado is holding its Adhyayana Utsavam, the recitation of the 4000 Divya Prabandhams, from December 12 to 19, in afternoon and evening sessions. The observances conclude on Sunday, December 20, with Nammazhwar Moksham at 11 AM and Gita Jayanti with Gita Parayanam from 2 to 5 PM.",
-   "summary_te": "కొలరాడో శ్రీ వేంకటేశ్వర స్వామి ఆలయంలో డిసెంబర్ 12 నుంచి 19 వరకు 4000 దివ్య ప్రబంధాల పారాయణంతో అధ్యయన ఉత్సవం జరుగుతోంది; మధ్యాహ్నం, సాయంత్రం వేళల్లో పారాయణం కొనసాగుతుంది. డిసెంబర్ 20, ఆదివారం ఉదయం 11 గంటలకు నమ్మాళ్వార్ మోక్షం, మధ్యాహ్నం 2 నుంచి 5 వరకు గీతా పారాయణంతో గీతా జయంతి జరుగుతాయి.",
-   "date": "2026-12-12",
-   "source_name": "Sri Venkateswara Temple of Colorado (Official Facebook Page)",
-   "source_url": "https://www.facebook.com/SVTC.COLORADO/posts/pfbid02xEUMZFAjQi7YEQnRJRQtkanJ4VsjeZruHHa2ppKX7whKAZmp4Cr96dKC7pfoJgrLl"
-  },
-  {
-   "temple": "Sri Venkateswara Temple of North Carolina, Cary",
-   "headline_en": "Cary Balaji temple announces Vaikunta Ekadasi with 6 AM Dwara Pravesam; temple open 6 AM to 9 PM",
-   "headline_te": "క్యారీ బాలాజీ ఆలయంలో వైకుంఠ ఏకాదశి: ఉదయం 6 గంటలకు ద్వార ప్రవేశం, రాత్రి 9 వరకు ఆలయం తెరిచి ఉంటుంది",
-   "summary_en": "Sri Venkateswara Temple of North Carolina in Cary will observe Vaikunta Ekadasi on Sunday, December 20, beginning with Vaikunta Dwara Pravesam at 6 AM, and the temple will remain open from 6 AM to 9 PM for darshan. The announcement also opens the temple's Dhanur Masam celebrations, which close with Goda Kalyanam.",
-   "summary_te": "నార్త్ కరోలినా క్యారీలోని శ్రీ వేంకటేశ్వర ఆలయంలో డిసెంబర్ 20, ఆదివారం వైకుంఠ ఏకాదశి జరుగుతుంది; ఉదయం 6 గంటలకు వైకుంఠ ద్వార ప్రవేశంతో ప్రారంభమై, దర్శనం కోసం ఆలయం ఉదయం 6 నుంచి రాత్రి 9 వరకు తెరిచి ఉంటుంది. గోదా కళ్యాణంతో ముగిసే ధనుర్మాస ఉత్సవాలను కూడా ఆలయం ప్రకటించింది.",
-   "date": "2026-12-12",
-   "source_name": "SVTNC (Official Facebook Page)",
-   "source_url": "https://www.facebook.com/SVTNC/posts/pfbid0g7XUGfRQuanQqt7onEe3m4sVRRjCLe4dsJEmATwj4kmawnW3JurnWkyEgre7cyKPl"
   },
   {
    "temple": "Sri Meenakshi Temple, Pearland, Texas",
@@ -113,16 +53,6 @@
    "source_url": "https://rajdhanimandir.org"
   },
   {
-   "temple": "TANA & GWTCS, Chantilly, Virginia",
-   "headline_en": "Sri Srinivasa Kalyanam by TANA and GWTCS in Chantilly on December 13",
-   "headline_te": "చాంటిల్లీలో డిసెంబర్ 13న టానా, జీడబ్ల్యూటీసీఎస్ ఆధ్వర్యంలో శ్రీ శ్రీనివాస కళ్యాణం",
-   "summary_en": "The Telugu Association of North America and the Greater Washington Telugu Cultural Sangam are jointly conducting Sri Srinivasa Kalyanam on Sunday, December 13, at Triveni Banquet Hall in Chantilly, Virginia. The programme runs from Mangala Snanam at 8 AM through the Kalyanam, Mahaprasadam with TTD laddu, and lunch.",
-   "summary_te": "ఉత్తర అమెరికా తెలుగు సంఘం (టానా), గ్రేటర్ వాషింగ్టన్ తెలుగు సాంస్కృతిక సంఘం సంయుక్తంగా వర్జీనియా చాంటిల్లీలోని త్రివేణి బాంక్వెట్ హాల్‌లో డిసెంబర్ 13, ఆదివారం శ్రీ శ్రీనివాస కళ్యాణం నిర్వహిస్తున్నాయి. ఉదయం 8 గంటలకు మంగళ స్నానంతో ప్రారంభమై, కళ్యాణం, టీటీడీ లడ్డూతో మహాప్రసాదం, భోజనంతో కార్యక్రమం కొనసాగుతుంది.",
-   "date": "2026-12-10",
-   "source_name": "GWTCS (Official Facebook Page)",
-   "source_url": "https://www.facebook.com/gwtcs/posts/pfbid0GrEUYXUPhuGoiobMBx4UypkZSBQ9nxnBaFknCzNPWc8fohVEPKXYj4y6WxCUEVhql"
-  },
-  {
    "temple": "Tirumala (TTD)",
    "headline_en": "TTD completes Vaikuntha Dwara Darshanam arrangements; VIP break darshan and arjitha sevas suspended December 19 to 29",
    "headline_te": "వైకుంఠ ద్వార దర్శన ఏర్పాట్లు పూర్తి చేసిన టీటీడీ; డిసెంబర్ 19 నుంచి 29 వరకు వీఐపీ బ్రేక్ దర్శనాలు, ఆర్జిత సేవలు రద్దు",
@@ -141,6 +71,46 @@
    "date": "2026-12-15",
    "source_name": "TTD News",
    "source_url": "https://news.tirumala.org/dhanurmasam-celebrations-in-ttd-local-temples-from-december-16-_-%e0%b0%9f%e0%b1%80%e0%b0%9f%e0%b1%80%e0%b0%a1%e0%b1%80-%e0%b0%b8%e0%b1%8d%e0%b0%a5%e0%b0%be%e0%b0%a8%e0%b0%bf%e0%b0%95-%e0%b0%86/"
+  },
+  {
+   "temple": "Tirumala (TTD)",
+   "headline_en": "TTD cancels VIP break darshan December 27 to 29 as Vaikuntha Dwara wait reaches 48 hours",
+   "headline_te": "వైకుంఠ ద్వార దర్శన నిరీక్షణ 48 గంటలకు చేరడంతో డిసెంబర్ 27 నుంచి 29 వరకు వీఐపీ బ్రేక్ దర్శనాలు రద్దు చేసిన టీటీడీ",
+   "summary_en": "TTD says the waiting time for Vaikuntha Dwara Darshan at Tirumala extended to 48 hours with the unprecedented influx of devotees. VIP Break Darshan for protocol dignitaries, even those arriving in person, is cancelled for December 27, 28 and 29, and they are requested to reschedule after December 29.",
+   "summary_te": "భక్తుల అపూర్వ రద్దీతో తిరుమలలో వైకుంఠ ద్వార దర్శన నిరీక్షణ సమయం 48 గంటలకు చేరిందని టీటీడీ తెలిపింది. స్వయంగా వచ్చే ప్రోటోకాల్ ప్రముఖులకు కూడా డిసెంబర్ 27, 28, 29 తేదీల్లో వీఐపీ బ్రేక్ దర్శనాలు రద్దు చేశారు; వారు డిసెంబర్ 29 తర్వాత యాత్రకు ప్రణాళికలు రూపొందించుకోవాలని కోరారు.",
+   "date": "2026-12-25",
+   "source_name": "TTD News",
+   "source_url": "https://news.tirumala.org/27-28-29%e0%b0%b5-%e0%b0%a4%e0%b1%87%e0%b0%a6%e0%b1%80%e0%b0%b2%e0%b0%b2%e0%b1%8b-%e0%b0%aa%e0%b1%8d%e0%b0%b0%e0%b1%8b%e0%b0%9f%e0%b1%8b%e0%b0%95%e0%b0%be%e0%b0%b2%e0%b1%8d-%e0%b0%aa%e0%b1%8d%e0%b0%b0/"
+  },
+  {
+   "temple": "Tirumala (TTD)",
+   "headline_en": "95,353 pilgrims have Vaikunta Dwara Darshan on day seven; Sarva Darshan wait about 15 hours",
+   "headline_te": "ఏడో రోజు 95,353 మంది భక్తులకు వైకుంఠ ద్వార దర్శనం; సర్వదర్శన నిరీక్షణ సుమారు 15 గంటలు",
+   "summary_en": "TTD reports 95,353 pilgrims had darshan on December 26, the seventh day of Vaikunta Dwara Darshan, with 4.93 lakh laddus sold and 3.82 lakh annaprasadam servings. On the morning of December 27 the outside line was adding at Krishna Teja guest house and the approximate Sarva Darshan time was 15 hours.",
+   "summary_te": "వైకుంఠ ద్వార దర్శన ఏడో రోజైన డిసెంబర్ 26న 95,353 మంది భక్తులు దర్శనం చేసుకున్నారని, 4.93 లక్షల లడ్డూలు అమ్ముడయ్యాయని, 3.82 లక్షల మందికి అన్నప్రసాదం అందించారని టీటీడీ తెలిపింది. డిసెంబర్ 27 ఉదయం బయటి క్యూ కృష్ణ తేజ అతిథి గృహం వద్ద కొనసాగుతోంది, సర్వదర్శన సమయం సుమారు 15 గంటలుగా ఉంది.",
+   "date": "2026-12-27",
+   "source_name": "TTD News",
+   "source_url": "https://news.tirumala.org/total-pilgrims-who-had-darshan-on-26-12-2026-95353/"
+  },
+  {
+   "temple": "Sri Govindaraja Swamy Temple, Tirupati (TTD)",
+   "headline_en": "January festivals announced at Govindaraja Swamy Temple: Neeratotsavams, Bhogi Theru and Goda Kalyanam",
+   "headline_te": "గోవిందరాజస్వామి ఆలయంలో జనవరి ఉత్సవాలు ప్రకటన: నీరాటోత్సవాలు, భోగి తేరు, గోదా కళ్యాణం",
+   "summary_en": "TTD has announced special festivals at Sri Govindaraja Swamy Temple in Tirupati during January, including Andal Ammavaru processions at 6 PM on January 1, 22 and 29. The month also carries Neeratotsavams from January 7 to 13, Adhyayanotsavams from January 8 to 31, Bhogi Theru on January 14, Makara Sankranti on January 15 and Goda Kalyanam on January 16.",
+   "summary_te": "తిరుపతి శ్రీ గోవిందరాజస్వామి ఆలయంలో జనవరిలో విశేష ఉత్సవాలు నిర్వహిస్తామని టీటీడీ ప్రకటించింది; జనవరి 1, 22, 29 తేదీల్లో సాయంత్రం 6 గంటలకు ఆండాళ్ అమ్మవారి ఊరేగింపు జరుగుతుంది. జనవరి 7 నుంచి 13 వరకు నీరాటోత్సవాలు, 8 నుంచి 31 వరకు అధ్యయనోత్సవాలు, 14న భోగి తేరు, 15న మకర సంక్రాంతి, 16న గోదా కళ్యాణం కూడా ఉన్నాయి.",
+   "date": "2026-12-26",
+   "source_name": "TTD News",
+   "source_url": "https://news.tirumala.org/category/press-releases/"
+  },
+  {
+   "temple": "Kanaka Durga Temple, Vijayawada",
+   "headline_en": "Bhavani Deeksha Viramana December 30 to January 3; VIP darshan suspended, free darshan for all",
+   "headline_te": "డిసెంబర్ 30 నుంచి జనవరి 3 వరకు భవానీ దీక్ష విరమణ; వీఐపీ దర్శనాలు రద్దు, అందరికీ ఉచిత దర్శనం",
+   "summary_en": "The Kanaka Durga Temple in Vijayawada will hold the five-day Bhavani Deeksha relinquishment from December 30 to January 3, with around five lakh devotees expected. The temple administration will suspend VIP and protocol darshan from December 30 so ordinary pilgrims and those arriving on foot can have darshan without special entry.",
+   "summary_te": "విజయవాడ కనకదుర్గ ఆలయంలో డిసెంబర్ 30 నుంచి జనవరి 3 వరకు ఐదు రోజుల భవానీ దీక్ష విరమణ జరుగుతుంది, సుమారు ఐదు లక్షల మంది భక్తులు వస్తారని అంచనా. సాధారణ భక్తులు, కాలి నడకన వచ్చేవారు ప్రత్యేక ప్రవేశం లేకుండా దర్శనం చేసుకోవడానికి డిసెంబర్ 30 నుంచి వీఐపీ, ప్రోటోకాల్ దర్శనాలను ఆలయ యాజమాన్యం నిలిపివేస్తుంది.",
+   "date": "2026-12-16",
+   "source_name": "Fact.net.in",
+   "source_url": "https://www.fact.net.in/amp/story/leisure/travel/no-vip-passes-no-special-fees-vijayawada-temple-opens-doors-to-all-from-december-30"
   }
  ],
  "brief": {
