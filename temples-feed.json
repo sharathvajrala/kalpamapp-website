@@ -1,5 +1,6 @@
 {
- "generated": "2026-12-07",
+ "version": 1,
+ "generated": "2027-01-01",
  "temples": [
   {
    "booking": {
@@ -16088,7 +16089,3738 @@
    "state": "Western Division, Fiji",
    "stateTe": "పశ్చిమ విభాగం, ఫిజీ",
    "country": "Fiji"
+  },
+  {
+   "id": "srisailam",
+   "name": {
+    "en": "Sri Bhramaramba Mallikarjuna Swamy Temple, Srisailam",
+    "te": "శ్రీ భ్రమరాంబ మల్లికార్జున స్వామి ఆలయం, శ్రీశైలం"
+   },
+   "deity": "Mallikarjuna Swamy (Shiva) and Bhramaramba Devi",
+   "deityTe": "మల్లికార్జున స్వామి, భ్రమరాంబ దేవి",
+   "city": "Srisailam",
+   "cityTe": "శ్రీశైలం",
+   "district": "Nandyal",
+   "districtTe": "నంద్యాల",
+   "state": "Andhra Pradesh",
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India",
+   "famousFor": {
+    "en": "Jyotirlinga and Shakti Peetha in the Nallamala hills by the Krishna river.",
+    "te": "నల్లమల కొండల్లో కృష్ణా నది ఒడ్డున జ్యోతిర్లింగం, శక్తిపీఠం కలిసిన క్షేత్రం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Sri Bhramaramba Mallikarjuna Swamy Temple, Srisailam",
+      "reportingPointTe": "శ్రీ భ్రమరాంబ మల్లికార్జున స్వామి ఆలయం, శ్రీశైలం",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings/prices UNVERIFIED — devasthanam FAQ answers not extractable; confirm before publish. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://srisailadevasthanam.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Bhramaramba+Mallikarjuna+Swamy+Temple%2C+Srisailam+Srisailam+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://v1.srisailadevasthanam.org/en-in/faqs/darshanam"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "dwaraka-tirumala",
+   "name": {
+    "en": "Sri Venkateswara Swamy Temple, Dwaraka Tirumala",
+    "te": "శ్రీ వేంకటేశ్వర స్వామి ఆలయం, ద్వారకా తిరుమల"
+   },
+   "deity": "Lord Venkateswara",
+   "deityTe": "శ్రీ వేంకటేశ్వర స్వామి",
+   "city": "Dwaraka Tirumala",
+   "cityTe": "ద్వారకా తిరుమల",
+   "district": "Eluru",
+   "districtTe": "ఏలూరు",
+   "state": "Andhra Pradesh",
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India",
+   "famousFor": {
+    "en": "Chinna Tirupati — the smaller Tirupati of the Godavari districts.",
+    "te": "చిన్న తిరుపతిగా ప్రసిద్ధి చెందిన క్షేత్రం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Sri Venkateswara Swamy Temple, Dwaraka Tirumala",
+      "reportingPointTe": "శ్రీ వేంకటేశ్వర స్వామి ఆలయం, ద్వారకా తిరుమల",
+      "notes": {
+       "en": "PARTIAL ENTRY — Darshan hours UNVERIFIED; seva timings/prices official. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Suprabhata Seva",
+      "te": "సుప్రభాత సేవ"
+     },
+     "time": "Weekdays 4:30 AM; Sat–Sun 4:00 AM",
+     "timeTe": "Weekdays 4:30 AM; Sat–Sun 4:00 AM",
+     "priceINR": 300,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 300,
+     "currency": "INR"
+    },
+    {
+     "name": {
+      "en": "Nitya Arjita Kalyanam",
+      "te": "నిత్య అర్జిత కల్యాణం"
+     },
+     "time": "Daily 9:30 AM",
+     "timeTe": "Daily 9:30 AM",
+     "priceINR": 2000,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 2000,
+     "currency": "INR"
+    },
+    {
+     "name": {
+      "en": "Arjita Brahmotsavam",
+      "te": "అర్జిత బ్రహ్మోత్సవం"
+     },
+     "time": "Daily 8:30 AM",
+     "timeTe": "Daily 8:30 AM",
+     "priceINR": 516,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 516,
+     "currency": "INR"
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "http://dwarakatirumala.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "+91 08829 271427",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Venkateswara+Swamy+Temple%2C+Dwaraka+Tirumala+Dwaraka+Tirumala+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "http://dwarakatirumala.org/pooja.html"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "http://www.dwarakatirumala.org/contactus.html"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "ahobilam",
+   "name": {
+    "en": "Sri Lakshmi Narasimha Swamy Temple, Ahobilam",
+    "te": "శ్రీ లక్ష్మీ నరసింహ స్వామి ఆలయం, అహోబిలం"
+   },
+   "deity": "Lakshmi Narasimha Swamy",
+   "deityTe": "శ్రీ లక్ష్మీ నరసింహ స్వామి",
+   "city": "Ahobilam",
+   "cityTe": "అహోబిలం",
+   "district": "Nandyal",
+   "districtTe": "నంద్యాల",
+   "state": "Andhra Pradesh",
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India",
+   "famousFor": {
+    "en": "Nava Narasimha kshetra across Lower and Upper Ahobilam.",
+    "te": "దిగువ, ఎగువ అహోబిలంలో నవ నరసింహ క్షేత్రం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily (Lower Ahobilam)",
+      "daysTe": "ప్రతిరోజూ (Lower Ahobilam)",
+      "windows": [
+       "06:30–13:00",
+       "15:00–20:00"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–15:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Daily (Upper Ahobilam)",
+      "daysTe": "ప్రతిరోజూ (Upper Ahobilam)",
+      "windows": [
+       "07:00–13:00",
+       "14:00–19:00"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–14:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Ahobilam, Nandyal District, Andhra Pradesh 518545",
+      "reportingPointTe": "శ్రీ లక్ష్మీ నరసింహ స్వామి ఆలయం, అహోబిలం",
+      "notes": {
+       "en": "PARTIAL ENTRY — Publish-ready timings; special darshan booking 'opening soon' per official site. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://www.samslnsd.com",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "+91 94401 20878",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Lakshmi+Narasimha+Swamy+Temple%2C+Ahobilam+Ahobilam%2C+Nandyal+District%2C+Andhra+Pradesh+518545",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.samslnsd.com/darshan-special-darshan.php"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.samslnsd.com/contact.php"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "mahanandi",
+   "name": {
+    "en": "Sri Mahanandeeswara Swamy Temple, Mahanandi",
+    "te": "శ్రీ మహానందీశ్వర స్వామి ఆలయం, మహానంది"
+   },
+   "deity": "Mahanandeeswara Swamy (Shiva)",
+   "deityTe": "శ్రీ మహానందీశ్వర స్వామి",
+   "city": "Mahanandi",
+   "cityTe": "మహానంది",
+   "district": "Nandyal",
+   "districtTe": "నంద్యాల",
+   "state": "Andhra Pradesh",
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India",
+   "famousFor": {
+    "en": "Perennial crystal-clear spring Pushkarini at the foot of the Nallamalas.",
+    "te": "నల్లమల పాదాల వద్ద స్వచ్ఛమైన ఊట నీటి పుష్కరిణి."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Sri Mahanandeeswara Swamy Temple, Mahanandi",
+      "reportingPointTe": "శ్రీ మహానందీశ్వర స్వామి ఆలయం, మహానంది",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings/prices UNVERIFIED — AP Endowments portal route only. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://aptemples.ap.gov.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Mahanandeeswara+Swamy+Temple%2C+Mahanandi+Mahanandi+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://nandyal.ap.gov.in/tourist-place/mahanandi"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "kadiri",
+   "name": {
+    "en": "Sri Khadri Lakshmi Narasimha Swamy Temple, Kadiri",
+    "te": "శ్రీ ఖాద్రి లక్ష్మీ నరసింహ స్వామి ఆలయం, కదిరి"
+   },
+   "deity": "Lakshmi Narasimha Swamy",
+   "deityTe": "శ్రీ లక్ష్మీ నరసింహ స్వామి",
+   "city": "Kadiri",
+   "cityTe": "కదిరి",
+   "district": "Sri Sathya Sai",
+   "districtTe": "శ్రీ సత్యసాయి",
+   "state": "Andhra Pradesh",
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India",
+   "famousFor": {
+    "en": "Major Rayalaseema Narasimha shrine.",
+    "te": "రాయలసీమ ప్రధాన నరసింహ క్షేత్రం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Sri Khadri Lakshmi Narasimha Swamy Temple, Kadiri",
+      "reportingPointTe": "శ్రీ ఖాద్రి లక్ష్మీ నరసింహ స్వామి ఆలయం, కదిరి",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings/prices UNVERIFIED — no verified temple website; Endowments portal only. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://aptemples.ap.gov.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Khadri+Lakshmi+Narasimha+Swamy+Temple%2C+Kadiri+Kadiri+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://aptemples.ap.gov.in"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "arasavalli",
+   "name": {
+    "en": "Sri Suryanarayana Swamy Temple, Arasavalli",
+    "te": "శ్రీ సూర్యనారాయణ స్వామి ఆలయం, అరసవల్లి"
+   },
+   "deity": "Suryanarayana Swamy (Surya)",
+   "deityTe": "శ్రీ సూర్యనారాయణ స్వామి",
+   "city": "Arasavalli",
+   "cityTe": "అరసవల్లి",
+   "district": "Srikakulam",
+   "districtTe": "శ్రీకాకుళం",
+   "state": "Andhra Pradesh",
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India",
+   "famousFor": {
+    "en": "Ancient Sun temple near Srikakulam.",
+    "te": "శ్రీకాకుళం సమీపంలోని ప్రాచీన సూర్య దేవాలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Arasavalli 532401, Srikakulam, Andhra Pradesh",
+      "reportingPointTe": "శ్రీ సూర్యనారాయణ స్వామి ఆలయం, అరసవల్లి",
+      "notes": {
+       "en": "PARTIAL ENTRY — Darshan hours UNVERIFIED (official timings page not extractable); Sunday Surya Namaskarams 6 AM–12 PM official. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://arasavallisungod.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "08942-222421",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Suryanarayana+Swamy+Temple%2C+Arasavalli+Arasavalli+532401%2C+Srikakulam%2C+Andhra+Pradesh",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://arasavallisungod.org/contactus.html"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://arasavallisungod.org/sevas.html"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://srikakulam.ap.gov.in/tourist-place/arasavilli"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "alampur-jogulamba",
+   "name": {
+    "en": "Sri Jogulamba Bala Brahmeswara Swamy Temple, Alampur",
+    "te": "శ్రీ జోగులాంబ బాల బ్రహ్మేశ్వర స్వామి ఆలయం, అలంపూర్"
+   },
+   "deity": "Goddess Jogulamba and Bala Brahmeswara",
+   "deityTe": "శ్రీ జోగులాంబ దేవి, బాల బ్రహ్మేశ్వర స్వామి",
+   "city": "Alampur",
+   "cityTe": "అలంపూర్",
+   "district": "Jogulamba Gadwal",
+   "districtTe": "జోగులాంబ గద్వాల",
+   "state": "Telangana",
+   "stateTe": "తెలంగాణ",
+   "country": "India",
+   "famousFor": {
+    "en": "Fifth Maha Shakti Peetha on the Tungabhadra; Navabrahma temples.",
+    "te": "తుంగభద్ర ఒడ్డున ఐదవ మహా శక్తిపీఠం; నవబ్రహ్మ ఆలయాలు."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily",
+      "daysTe": "ప్రతిరోజూ",
+      "windows": [
+       "06:30–13:00",
+       "14:00–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–14:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Sri Jogulamba Bala Brahmeswara Swamy Temple, Alampur",
+      "reportingPointTe": "శ్రీ జోగులాంబ బాల బ్రహ్మేశ్వర స్వామి ఆలయం, అలంపూర్",
+      "notes": {
+       "en": "PARTIAL ENTRY — Publish-ready timings (Jogulamba temple; Bala Brahmeswara 6:00 AM–8:30 PM, break 1–2 PM). General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "http://srijogulamba.com",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "+91 08502-241327",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Jogulamba+Bala+Brahmeswara+Swamy+Temple%2C+Alampur+Alampur+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "http://srijogulamba.com/"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://gadwal.telangana.gov.in/tourist-place/jogulamba-devi/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "mantralayam",
+   "name": {
+    "en": "Sri Raghavendra Swamy Matha, Mantralayam",
+    "te": "శ్రీ రాఘవేంద్ర స్వామి మఠం, మంత్రాలయం"
+   },
+   "deity": "Sri Raghavendra Swamy (Moola Brindavana)",
+   "deityTe": "శ్రీ రాఘవేంద్ర స్వామి",
+   "city": "Mantralayam",
+   "cityTe": "మంత్రాలయం",
+   "district": "Kurnool",
+   "districtTe": "కర్నూలు",
+   "state": "Andhra Pradesh",
+   "stateTe": "ఆంధ్రప్రదేశ్",
+   "country": "India",
+   "famousFor": {
+    "en": "Living Brindavana of Guru Raghavendra; Dvaita pilgrimage centre.",
+    "te": "గురు రాఘవేంద్రుల జీవ బృందావనం; ద్వైత పుణ్యక్షేత్రం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily",
+      "daysTe": "ప్రతిరోజూ",
+      "windows": [
+       "06:00–14:00",
+       "16:00–21:00"
+      ],
+      "breaks": [
+       {
+        "window": "14:00–16:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Sri Raghavendra Swamy Matha, Mantralayam",
+      "reportingPointTe": "శ్రీ రాఘవేంద్ర స్వామి మఠం, మంత్రాలయం",
+      "notes": {
+       "en": "PARTIAL ENTRY — Publish-ready timings; use only srsmatha.org (site warns of fraudulent sites). General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://srsmatha.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Raghavendra+Swamy+Matha%2C+Mantralayam+Mantralayam+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://srsmatha.org/brundavanadarshana.php"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "keesaragutta",
+   "name": {
+    "en": "Sri Ramalingeshwara Swamy Temple, Keesaragutta",
+    "te": "శ్రీ రామలింగేశ్వర స్వామి ఆలయం, కీసరగుట్ట"
+   },
+   "deity": "Ramalingeshwara Swamy (Shiva)",
+   "deityTe": "శ్రీ రామలింగేశ్వర స్వామి",
+   "city": "Keesaragutta",
+   "cityTe": "కీసరగుట్ట",
+   "district": "Medchal-Malkajgiri",
+   "districtTe": "మేడ్చల్-మల్కాజ్‌గిరి",
+   "state": "Telangana",
+   "stateTe": "తెలంగాణ",
+   "country": "India",
+   "famousFor": {
+    "en": "Shiva kshetra near Hyderabad, famed for Maha Shivaratri.",
+    "te": "హైదరాబాద్ సమీప శివక్షేత్రం; మహాశివరాత్రికి ప్రసిద్ధి."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Sri Ramalingeshwara Swamy Temple, Keesaragutta",
+      "reportingPointTe": "శ్రీ రామలింగేశ్వర స్వామి ఆలయం, కీసరగుట్ట",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings/prices UNVERIFIED — Telangana Endowments list only. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://endowments.ts.nic.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Ramalingeshwara+Swamy+Temple%2C+Keesaragutta+Keesaragutta+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://endowments.ts.nic.in/templedetails.html"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "dharmapuri-telangana",
+   "name": {
+    "en": "Sri Lakshmi Narasimha Swamy Temple, Dharmapuri",
+    "te": "శ్రీ లక్ష్మీ నరసింహ స్వామి ఆలయం, ధర్మపురి"
+   },
+   "deity": "Lakshmi Narasimha Swamy",
+   "deityTe": "శ్రీ లక్ష్మీ నరసింహ స్వామి",
+   "city": "Dharmapuri",
+   "cityTe": "ధర్మపురి",
+   "district": "Jagtial",
+   "districtTe": "జగిత్యాల",
+   "state": "Telangana",
+   "stateTe": "తెలంగాణ",
+   "country": "India",
+   "famousFor": {
+    "en": "Godavari-bank Narasimha kshetra.",
+    "te": "గోదావరి ఒడ్డున నరసింహ క్షేత్రం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Sri Lakshmi Narasimha Swamy Temple, Dharmapuri",
+      "reportingPointTe": "శ్రీ లక్ష్మీ నరసింహ స్వామి ఆలయం, ధర్మపురి",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings/prices UNVERIFIED; dharmapurikshetram.in is unofficial — do not use. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://endowments.ts.nic.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Lakshmi+Narasimha+Swamy+Temple%2C+Dharmapuri+Dharmapuri+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://endowments.ts.nic.in/templedetails.html"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "puri-jagannath",
+   "name": {
+    "en": "Shree Jagannatha Temple, Puri",
+    "te": "శ్రీ జగన్నాథ ఆలయం, పూరీ"
+   },
+   "deity": "Lord Jagannatha with Balabhadra and Subhadra",
+   "deityTe": "శ్రీ జగన్నాథుడు, బలభద్రుడు, సుభద్ర",
+   "city": "Puri",
+   "cityTe": "పూరీ",
+   "district": "Puri",
+   "districtTe": "పూరీ",
+   "state": "Odisha",
+   "stateTe": "ఒడిశా",
+   "country": "India",
+   "famousFor": {
+    "en": "Rath Yatra and Mahaprasada.",
+    "te": "రథయాత్ర, మహాప్రసాదానికి ప్రసిద్ధి."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily",
+      "daysTe": "ప్రతిరోజూ",
+      "windows": [
+       "05:30–08:00",
+       "09:15–13:00",
+       "14:00–17:30",
+       "20:00–21:00"
+      ],
+      "breaks": [
+       {
+        "window": "08:00–09:15",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       },
+       {
+        "window": "13:00–14:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       },
+       {
+        "window": "17:30–20:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Shree Jagannatha Temple, Puri",
+      "reportingPointTe": "శ్రీ జగన్నాథ ఆలయం, పూరీ",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings approximate per official page ('around'); phone is wheelchair-assistance line. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://www.shreejagannatha.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "06752-252527",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Jagannatha+Temple%2C+Puri+Puri+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.shreejagannatha.in/darsan-facilities/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "kashi-vishwanath",
+   "name": {
+    "en": "Shri Kashi Vishwanath Temple, Varanasi",
+    "te": "శ్రీ కాశీ విశ్వనాథ ఆలయం, వారణాసి"
+   },
+   "deity": "Shiva as Vishwanath",
+   "deityTe": "శ్రీ విశ్వనాథుడు",
+   "city": "Varanasi",
+   "cityTe": "వారణాసి",
+   "district": "Varanasi",
+   "districtTe": "వారణాసి",
+   "state": "Uttar Pradesh",
+   "stateTe": "ఉత్తరప్రదేశ్",
+   "country": "India",
+   "famousFor": {
+    "en": "Jyotirlinga on the Ganga at Kashi.",
+    "te": "కాశీలో గంగ ఒడ్డున జ్యోతిర్లింగం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily",
+      "daysTe": "ప్రతిరోజూ",
+      "windows": [
+       "04:00–11:00",
+       "12:00–19:00",
+       "19:00–21:00"
+      ],
+      "breaks": [
+       {
+        "window": "11:00–12:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       },
+       {
+        "window": "19:00–19:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "CK 37/40,41,42 Bansphatak, Varanasi 221001",
+      "reportingPointTe": "శ్రీ కాశీ విశ్వనాథ ఆలయం, వారణాసి",
+      "notes": {
+       "en": "PARTIAL ENTRY — Mangala Aarti 3–4 AM ticket holders; closes 11 PM. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://shrikashivishwanath.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "+91 6393131608",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shri+Kashi+Vishwanath+Temple%2C+Varanasi+CK+37%2F40%2C41%2C42+Bansphatak%2C+Varanasi+221001",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://shrikashivishwanath.org/general/rituals"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "somnath",
+   "name": {
+    "en": "Shree Somnath Temple",
+    "te": "శ్రీ సోమనాథ ఆలయం"
+   },
+   "deity": "Shiva as Somnath",
+   "deityTe": "శ్రీ సోమనాథుడు",
+   "city": "Somnath",
+   "cityTe": "సోమనాథ్",
+   "district": "Gir Somnath",
+   "districtTe": "గిర్ సోమనాథ్",
+   "state": "Gujarat",
+   "stateTe": "గుజరాత్",
+   "country": "India",
+   "famousFor": {
+    "en": "First Jyotirlinga, on the Arabian Sea coast.",
+    "te": "అరేబియా సముద్ర తీరంలో మొదటి జ్యోతిర్లింగం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily",
+      "daysTe": "ప్రతిరోజూ",
+      "windows": [
+       "06:00–22:00"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Shree Somnath Temple",
+      "reportingPointTe": "శ్రీ సోమనాథ ఆలయం",
+      "notes": {
+       "en": "PARTIAL ENTRY — Entrance free per official FAQ; aarti 7 AM/12 PM/7 PM. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      }
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://somnath.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Somnath+Temple+Somnath+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://somnath.org/faq/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "dwarkadhish",
+   "name": {
+    "en": "Shree Dwarkadhish Temple, Dwarka",
+    "te": "శ్రీ ద్వారకాధీశ ఆలయం, ద్వారక"
+   },
+   "deity": "Krishna as Dwarkadhish",
+   "deityTe": "శ్రీ ద్వారకాధీశుడు",
+   "city": "Dwarka",
+   "cityTe": "ద్వారక",
+   "district": "Devbhumi Dwarka",
+   "districtTe": "దేవభూమి ద్వారక",
+   "state": "Gujarat",
+   "stateTe": "గుజరాత్",
+   "country": "India",
+   "famousFor": {
+    "en": "Char Dham temple of Krishna's Dwarka.",
+    "te": "కృష్ణుని ద్వారకలో చార్ ధామ్ ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily",
+      "daysTe": "ప్రతిరోజూ",
+      "windows": [
+       "06:30–13:00",
+       "17:00–21:30"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–17:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Shree Dwarkadhish Temple, Dwarka",
+      "reportingPointTe": "శ్రీ ద్వారకాధీశ ఆలయం, ద్వారక",
+      "notes": {
+       "en": "PARTIAL ENTRY — Breaks for abhishek/bhog within windows per official timetable. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://www.dwarkadhish.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Dwarkadhish+Temple%2C+Dwarka+Dwarka+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.dwarkadhish.org/jagad-mandir/time-table/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "rameswaram",
+   "name": {
+    "en": "Arulmigu Ramanathaswamy Temple, Rameswaram",
+    "te": "శ్రీ రామనాథస్వామి ఆలయం, రామేశ్వరం"
+   },
+   "deity": "Ramanathaswamy (Shiva)",
+   "deityTe": "శ్రీ రామనాథస్వామి",
+   "city": "Rameswaram",
+   "cityTe": "రామేశ్వరం",
+   "district": "Ramanathapuram",
+   "districtTe": "రామనాథపురం",
+   "state": "Tamil Nadu",
+   "stateTe": "తమిళనాడు",
+   "country": "India",
+   "famousFor": {
+    "en": "Jyotirlinga and Char Dham with 22 theerthams.",
+    "te": "22 తీర్థాలతో జ్యోతిర్లింగం, చార్ ధామ్ క్షేత్రం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily",
+      "daysTe": "ప్రతిరోజూ",
+      "windows": [
+       "05:00–13:00",
+       "15:15–20:00"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–15:15",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Rameswaram 623526, Ramanathapuram District",
+      "reportingPointTe": "శ్రీ రామనాథస్వామి ఆలయం, రామేశ్వరం",
+      "notes": {
+       "en": "PARTIAL ENTRY — Spatiga linga darshan 5–6 AM; theertham bathing hours official. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://rameswaramramanathar.hrce.tn.gov.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arulmigu+Ramanathaswamy+Temple%2C+Rameswaram+Rameswaram+623526%2C+Ramanathapuram+District",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://rameswaramramanathar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=35671&action=pooja_info"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "madurai-meenakshi",
+   "name": {
+    "en": "Arulmigu Meenakshi Sundaraswarar Temple, Madurai",
+    "te": "శ్రీ మీనాక్షి సుందరేశ్వర ఆలయం, మధురై"
+   },
+   "deity": "Meenakshi and Sundareshwar",
+   "deityTe": "శ్రీ మీనాక్షి, సుందరేశ్వరుడు",
+   "city": "Madurai",
+   "cityTe": "మధురై",
+   "district": "Madurai",
+   "districtTe": "మధురై",
+   "state": "Tamil Nadu",
+   "stateTe": "తమిళనాడు",
+   "country": "India",
+   "famousFor": {
+    "en": "Fourteen gopurams and Meenakshi Tirukalyanam.",
+    "te": "పద్నాలుగు గోపురాలు, మీనాక్షి తిరుకల్యాణం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Madurai 625001",
+      "reportingPointTe": "శ్రీ మీనాక్షి సుందరేశ్వర ఆలయం, మధురై",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings UNVERIFIED direct from HR&CE page in this pass. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://maduraimeenakshi.hrce.tn.gov.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "0452-2344360",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arulmigu+Meenakshi+Sundaraswarar+Temple%2C+Madurai+Madurai+625001",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://maduraimeenakshi.hrce.tn.gov.in/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "guruvayur",
+   "name": {
+    "en": "Guruvayur Sree Krishna Temple",
+    "te": "గురువాయూర్ శ్రీ కృష్ణ ఆలయం"
+   },
+   "deity": "Guruvayurappan (Krishna)",
+   "deityTe": "శ్రీ గురువాయూరప్పన్",
+   "city": "Guruvayur",
+   "cityTe": "గురువాయూర్",
+   "district": "Thrissur",
+   "districtTe": "త్రిస్సూర్",
+   "state": "Kerala",
+   "stateTe": "కేరళ",
+   "country": "India",
+   "famousFor": {
+    "en": "Bhuloka Vaikuntham; Nirmalyam darshan.",
+    "te": "భూలోక వైకుంఠం; నిర్మాల్య దర్శనం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Guruvayur Sree Krishna Temple",
+      "reportingPointTe": "గురువాయూర్ శ్రీ కృష్ణ ఆలయం",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings/prices UNVERIFIED direct — Devaswom page not extractable this pass. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://guruvayurdevaswom.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "0487-2556335",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Guruvayur+Sree+Krishna+Temple+Guruvayur+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://guruvayurdevaswom.in/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "padmanabhaswamy",
+   "name": {
+    "en": "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+    "te": "శ్రీ పద్మనాభస్వామి ఆలయం, తిరువనంతపురం"
+   },
+   "deity": "Padmanabhaswamy (Vishnu)",
+   "deityTe": "శ్రీ పద్మనాభస్వామి",
+   "city": "Thiruvananthapuram",
+   "cityTe": "తిరువనంతపురం",
+   "district": "Thiruvananthapuram",
+   "districtTe": "తిరువనంతపురం",
+   "state": "Kerala",
+   "stateTe": "కేరళ",
+   "country": "India",
+   "famousFor": {
+    "en": "Reclining Anantha Padmanabha; Ottakkal Mandapam.",
+    "te": "అనంతశయన పద్మనాభుడు; ఒట్టక్కల్ మండపం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "North Nada, Fort, Thiruvananthapuram 695023",
+      "reportingPointTe": "శ్రీ పద్మనాభస్వామి ఆలయం, తిరువనంతపురం",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings UNVERIFIED direct this pass. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://spst.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "0471-2450233",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sree+Padmanabhaswamy+Temple%2C+Thiruvananthapuram+North+Nada%2C+Fort%2C+Thiruvananthapuram+695023",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.spst.in/Contact"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "udupi-krishna",
+   "name": {
+    "en": "Udupi Shri Krishna Matha",
+    "te": "ఉడిపి శ్రీ కృష్ణ మఠం"
+   },
+   "deity": "Kadagolu Bala Krishna",
+   "deityTe": "కడగోలు బాలకృష్ణుడు",
+   "city": "Udupi",
+   "cityTe": "ఉడిపి",
+   "district": "Udupi",
+   "districtTe": "ఉడిపి",
+   "state": "Karnataka",
+   "stateTe": "కర్ణాటక",
+   "country": "India",
+   "famousFor": {
+    "en": "Darshan through Navagraha Kindi; biennial Paryaya.",
+    "te": "నవగ్రహ కిండీ ద్వారా దర్శనం; ద్వైవార్షిక పర్యాయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Car Street, Thenkpete, Udupi, Karnataka 576101",
+      "reportingPointTe": "ఉడిపి శ్రీ కృష్ణ మఠం",
+      "notes": {
+       "en": "PARTIAL ENTRY — Darshan windows UNVERIFIED direct; 14 daily poojas + free meals official. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://shrikrishnamatha.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "+91 8202520598",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udupi+Shri+Krishna+Matha+Car+Street%2C+Thenkpete%2C+Udupi%2C+Karnataka+576101",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://shrikrishnamatha.org/"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://shrikrishnamatha.org/contact/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "tiruvannamalai",
+   "name": {
+    "en": "Arulmigu Arunachaleswarar Temple, Tiruvannamalai",
+    "te": "శ్రీ అరుణాచలేశ్వర ఆలయం, తిరువణ్ణామలై"
+   },
+   "deity": "Arunachaleswarar (Shiva)",
+   "deityTe": "శ్రీ అరుణాచలేశ్వరుడు",
+   "city": "Tiruvannamalai",
+   "cityTe": "తిరువణ్ణామలై",
+   "district": "Tiruvannamalai",
+   "districtTe": "తిరువణ్ణామలై",
+   "state": "Tamil Nadu",
+   "stateTe": "తమిళనాడు",
+   "country": "India",
+   "famousFor": {
+    "en": "Pancha Bhoota fire temple at Arunachala; Girivalam.",
+    "te": "అరుణాచలం వద్ద పంచభూత అగ్ని క్షేత్రం; గిరివలం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Tiruvannamalai 606601",
+      "reportingPointTe": "శ్రీ అరుణాచలేశ్వర ఆలయం, తిరువణ్ణామలై",
+      "notes": {
+       "en": "PARTIAL ENTRY — Timings/₹50 special darshan UNVERIFIED direct this pass. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://annamalaiyar.hrce.tn.gov.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arulmigu+Arunachaleswarar+Temple%2C+Tiruvannamalai+Tiruvannamalai+606601",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://annamalaiyar.hrce.tn.gov.in/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "palani",
+   "name": {
+    "en": "Arulmigu Dhandayuthapani Swamy Temple, Palani",
+    "te": "శ్రీ దండాయుధపాణి స్వామి ఆలయం, పళని"
+   },
+   "deity": "Dhandayuthapani (Murugan)",
+   "deityTe": "శ్రీ దండాయుధపాణి స్వామి",
+   "city": "Palani",
+   "cityTe": "పళని",
+   "district": "Dindigul",
+   "districtTe": "దిండిగల్",
+   "state": "Tamil Nadu",
+   "stateTe": "తమిళనాడు",
+   "country": "India",
+   "famousFor": {
+    "en": "One of Murugan's six abodes, on Sivagiri hill.",
+    "te": "శివగిరి కొండపై మురుగన్ ఆరు పడై వీడులలో ఒకటి."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Arulmigu Dhandayuthapani Swamy Temple, Palani",
+      "reportingPointTe": "శ్రీ దండాయుధపాణి స్వామి ఆలయం, పళని",
+      "notes": {
+       "en": "PARTIAL ENTRY — Official page not read this pass (429) — all fields to re-verify. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://palanimurugan.hrce.tn.gov.in",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Arulmigu+Dhandayuthapani+Swamy+Temple%2C+Palani+Palani+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://palanimurugan.hrce.tn.gov.in"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "kanchi-kamakshi",
+   "name": {
+    "en": "Sri Kamakshi Ambal Temple, Kanchipuram",
+    "te": "శ్రీ కామాక్షి అంబాళ్ ఆలయం, కాంచీపురం"
+   },
+   "deity": "Kamakshi Ambal",
+   "deityTe": "శ్రీ కామాక్షి అంబాళ్",
+   "city": "Kanchipuram",
+   "cityTe": "కాంచీపురం",
+   "district": "Kancheepuram",
+   "districtTe": "కాంచీపురం",
+   "state": "Tamil Nadu",
+   "stateTe": "తమిళనాడు",
+   "country": "India",
+   "famousFor": {
+    "en": "Kanchi Kamakoti Peetham Goddess temple; Sri Chakra.",
+    "te": "కంచి కామకోటి పీఠ దేవి ఆలయం; శ్రీ చక్రం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily",
+      "daysTe": "ప్రతిరోజూ",
+      "windows": [
+       "05:30–12:00",
+       "16:00–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "12:00–16:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "Sri Kamakshi Ambal Temple, Kanchipuram",
+      "reportingPointTe": "శ్రీ కామాక్షి అంబాళ్ ఆలయం, కాంచీపురం",
+      "notes": {
+       "en": "PARTIAL ENTRY — Hours derived from official pooja schedule (open 5:30 AM, Palliarai 8:30 PM); afternoon break end UNVERIFIED. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Abhishekam",
+      "te": "అభిషేకం"
+     },
+     "time": "Per official pujas page",
+     "timeTe": "Per official pujas page",
+     "priceINR": 1000,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 1000,
+     "currency": "INR"
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://kanchikamakshi.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Kamakshi+Ambal+Temple%2C+Kanchipuram+Kanchipuram+India",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://kanchikamakshi.org/pujas/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "livermore-shiva-vishnu",
+   "name": {
+    "en": "Shiva-Vishnu Temple, Livermore",
+    "te": "శివ-విష్ణు ఆలయం, లివర్‌మోర్"
+   },
+   "deity": "Shiva and Vishnu (Balaji)",
+   "deityTe": "శ్రీ శివుడు, వేంకటేశ్వరుడు",
+   "city": "Livermore",
+   "cityTe": "లివర్‌మోర్",
+   "district": "Alameda County",
+   "districtTe": "అలమేడా కౌంటీ",
+   "state": "California",
+   "stateTe": "కాలిఫోర్నియా",
+   "country": "United States",
+   "famousFor": {
+    "en": "Bay Area Shiva–Vishnu temple (HCCC, since 1977).",
+    "te": "బే ఏరియా శివ-విష్ణు ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "1232 Arrowhead Ave, Livermore, CA 94551",
+      "reportingPointTe": "శివ-విష్ణు ఆలయం, లివర్‌మోర్",
+      "notes": {
+       "en": "PARTIAL ENTRY — Hours UNVERIFIED on official homepage text retrieved. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Archana",
+      "te": "అర్చన"
+     },
+     "time": "Event flyer",
+     "timeTe": "Event flyer",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 12,
+     "currency": "USD",
+     "priceUnverified": true
+    },
+    {
+     "name": {
+      "en": "Abhishekam",
+      "te": "అభిషేకం"
+     },
+     "time": "Event flyer",
+     "timeTe": "Event flyer",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 51,
+     "currency": "USD",
+     "priceUnverified": true
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://www.livermoretemple.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "925-449-6255",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shiva-Vishnu+Temple%2C+Livermore+1232+Arrowhead+Ave%2C+Livermore%2C+CA+94551",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.livermoretemple.org/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "bothell-htcc",
+   "name": {
+    "en": "Hindu Temple & Cultural Center, Bothell (Seattle)",
+    "te": "హిందూ ఆలయం, బోథెల్ (సియాటిల్)"
+   },
+   "deity": "Sri Prasanna Venkateswara",
+   "deityTe": "శ్రీ ప్రసన్న వేంకటేశ్వర స్వామి",
+   "city": "Bothell",
+   "cityTe": "బోథెల్",
+   "district": "King County",
+   "districtTe": "కింగ్ కౌంటీ",
+   "state": "Washington",
+   "stateTe": "వాషింగ్టన్",
+   "country": "United States",
+   "famousFor": {
+    "en": "Greater Seattle's Venkateswara temple.",
+    "te": "గ్రేటర్ సియాటిల్ వేంకటేశ్వర ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekdays",
+      "daysTe": "వారపు రోజులు",
+      "windows": [
+       "09:00–12:00",
+       "18:30–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "12:00–18:30",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Weekends",
+      "daysTe": "వారాంతాలు",
+      "windows": [
+       "09:00–12:30",
+       "17:30–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "12:30–17:30",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "3818 212th St SE, Bothell, WA 98021",
+      "reportingPointTe": "హిందూ ఆలయం, బోథెల్ (సియాటిల్)",
+      "notes": {
+       "en": "General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Sri Venkateswara Abhishekam",
+      "te": "శ్రీ వేంకటేశ్వర అభిషేకం"
+     },
+     "time": "Official flyer",
+     "timeTe": "Official flyer",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 101,
+     "currency": "USD",
+     "priceUnverified": true
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://htccwa.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "425-483-7115",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindu+Temple+%26+Cultural+Center%2C+Bothell+%28Seattle%29+3818+212th+St+SE%2C+Bothell%2C+WA+98021",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://htccwa.org/index.html"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "kansas-city-htcc",
+   "name": {
+    "en": "Hindu Temple & Cultural Center of Kansas City",
+    "te": "హిందూ ఆలయం, కాన్సాస్ సిటీ"
+   },
+   "deity": "Multi-deity (Navagraha, Ayyappa, Hanuman, Ganapathi, Jagannath)",
+   "deityTe": "బహు దేవతలు",
+   "city": "Shawnee",
+   "cityTe": "షానీ",
+   "district": "Johnson County",
+   "districtTe": "జాన్సన్ కౌంటీ",
+   "state": "Kansas",
+   "stateTe": "కాన్సాస్",
+   "country": "United States",
+   "famousFor": {
+    "en": "Kansas City temple with 35-foot Rajagopuram.",
+    "te": "35 అడుగుల రాజగోపురంతో కాన్సాస్ సిటీ ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekdays",
+      "daysTe": "వారపు రోజులు",
+      "windows": [
+       "10:00–12:00",
+       "17:30–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "12:00–17:30",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "6330 Lackman Road, Shawnee, KS 66217",
+      "reportingPointTe": "హిందూ ఆలయం, కాన్సాస్ సిటీ",
+      "notes": {
+       "en": "PARTIAL ENTRY — Weekend hours UNVERIFIED (image-based on site). General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://htccofkc.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "913-631-7519",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindu+Temple+%26+Cultural+Center+of+Kansas+City+6330+Lackman+Road%2C+Shawnee%2C+KS+66217",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://htccofkc.org/contact-us"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "nashville-ganesha",
+   "name": {
+    "en": "Sri Ganesha Temple, Nashville",
+    "te": "శ్రీ గణేశ ఆలయం, నాష్‌విల్"
+   },
+   "deity": "Sri Ganesha",
+   "deityTe": "శ్రీ గణేశుడు",
+   "city": "Nashville",
+   "cityTe": "నాష్‌విల్",
+   "district": "Davidson County",
+   "districtTe": "డేవిడ్సన్ కౌంటీ",
+   "state": "Tennessee",
+   "stateTe": "టెన్నెస్సీ",
+   "country": "United States",
+   "famousFor": {
+    "en": "Chola-style Ganesha temple, opened 1985.",
+    "te": "1985లో ప్రారంభమైన చోళ శైలి గణేశ ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekdays",
+      "daysTe": "వారపు రోజులు",
+      "windows": [
+       "09:00–12:00",
+       "17:00–20:00"
+      ],
+      "breaks": [
+       {
+        "window": "12:00–17:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Weekends",
+      "daysTe": "వారాంతాలు",
+      "windows": [
+       "08:00–20:00"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "527 Old Hickory Blvd, Nashville, TN 37209",
+      "reportingPointTe": "శ్రీ గణేశ ఆలయం, నాష్‌విల్",
+      "notes": {
+       "en": "General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Archana",
+      "te": "అర్చన"
+     },
+     "time": "Official services page",
+     "timeTe": "Official services page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 15,
+     "currency": "USD",
+     "priceUnverified": true
+    },
+    {
+     "name": {
+      "en": "Abhishekam",
+      "te": "అభిషేకం"
+     },
+     "time": "Official services page",
+     "timeTe": "Official services page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 125,
+     "currency": "USD",
+     "priceUnverified": true
+    },
+    {
+     "name": {
+      "en": "Satyanarayana Pooja",
+      "te": "సత్యనారాయణ పూజ"
+     },
+     "time": "Official services page",
+     "timeTe": "Official services page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 51,
+     "currency": "USD",
+     "priceUnverified": true
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://ganeshatemple.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "615-356-7207",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Ganesha+Temple%2C+Nashville+527+Old+Hickory+Blvd%2C+Nashville%2C+TN+37209",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://ganeshatemple.org/"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://ganeshatemple.org/our-services-2/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "charlotte-hindu-center",
+   "name": {
+    "en": "Hindu Center of Charlotte",
+    "te": "హిందూ సెంటర్, షార్లెట్"
+   },
+   "deity": "Multi-deity (25 deities incl. Balaji, Shiva-Parvati, Radha Krishna)",
+   "deityTe": "బహు దేవతలు",
+   "city": "Charlotte",
+   "cityTe": "షార్లెట్",
+   "district": "Mecklenburg County",
+   "districtTe": "మెక్లెన్‌బర్గ్ కౌంటీ",
+   "state": "North Carolina",
+   "stateTe": "నార్త్ కరోలినా",
+   "country": "United States",
+   "famousFor": {
+    "en": "Charlotte's large multi-deity temple complex.",
+    "te": "షార్లెట్ పెద్ద బహు దేవతా ఆలయ సముదాయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily (Vedic Mandir)",
+      "daysTe": "ప్రతిరోజూ (Vedic Mandir)",
+      "windows": [
+       "09:00–20:30"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "7400 City View Dr, Charlotte, NC 28212",
+      "reportingPointTe": "హిందూ సెంటర్, షార్లెట్",
+      "notes": {
+       "en": "PARTIAL ENTRY — Vedant Mandir hall 9 AM–9 PM; Vedic Mandir 9 AM–8:30 PM. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://www.hcclt.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "704-535-3440",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindu+Center+of+Charlotte+7400+City+View+Dr%2C+Charlotte%2C+NC+28212",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.hcclt.org/contact"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "tampa-hindu-temple",
+   "name": {
+    "en": "Hindu Temple of Florida, Tampa",
+    "te": "హిందూ ఆలయం, టాంపా"
+   },
+   "deity": "Lord Satyanarayana",
+   "deityTe": "శ్రీ సత్యనారాయణ స్వామి",
+   "city": "Tampa",
+   "cityTe": "టాంపా",
+   "district": "Hillsborough County",
+   "districtTe": "హిల్స్‌బరో కౌంటీ",
+   "state": "Florida",
+   "stateTe": "ఫ్లోరిడా",
+   "country": "United States",
+   "famousFor": {
+    "en": "Tampa Bay Satyanarayana temple since 1983.",
+    "te": "1983 నుండి టాంపా బే సత్యనారాయణ ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekdays",
+      "daysTe": "వారపు రోజులు",
+      "windows": [
+       "09:30–11:30",
+       "18:00–21:00"
+      ],
+      "breaks": [
+       {
+        "window": "11:30–18:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Weekends",
+      "daysTe": "వారాంతాలు",
+      "windows": [
+       "09:30–21:00"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "5509 Lynn Road, Tampa, FL 33624",
+      "reportingPointTe": "హిందూ ఆలయం, టాంపా",
+      "notes": {
+       "en": "PARTIAL ENTRY — Official FAQ conflicts (daily 9–8:30) — footer/about hours used; confirm. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Satyanarayana Puja",
+      "te": "సత్యనారాయణ పూజ"
+     },
+     "time": "Official services page",
+     "timeTe": "Official services page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 151,
+     "currency": "USD",
+     "priceUnverified": true
+    },
+    {
+     "name": {
+      "en": "Rudra Abhishekam",
+      "te": "రుద్ర అభిషేకం"
+     },
+     "time": "Official services page",
+     "timeTe": "Official services page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 101,
+     "currency": "USD",
+     "priceUnverified": true
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://htfl.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "813-962-6890",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindu+Temple+of+Florida%2C+Tampa+5509+Lynn+Road%2C+Tampa%2C+FL+33624",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://htfl.org/about"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://htfl.org/services/special-pujas"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "orlando-hscf",
+   "name": {
+    "en": "Hindu Society of Central Florida, Orlando",
+    "te": "హిందూ సొసైటీ, ఆర్లాండో"
+   },
+   "deity": "Multi-deity (Ganesh, Murugan, Ayyappa, Balaji and others)",
+   "deityTe": "బహు దేవతలు",
+   "city": "Casselberry",
+   "cityTe": "కాసెల్‌బెర్రీ",
+   "district": "Seminole County",
+   "districtTe": "సెమినోల్ కౌంటీ",
+   "state": "Florida",
+   "stateTe": "ఫ్లోరిడా",
+   "country": "United States",
+   "famousFor": {
+    "en": "Orlando-area temple with Murugan and Ayyappa sanctums.",
+    "te": "మురుగన్, అయ్యప్ప సన్నిధులతో ఆర్లాండో ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekdays",
+      "daysTe": "వారపు రోజులు",
+      "windows": [
+       "08:30–12:00",
+       "17:00–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "12:00–17:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Weekends",
+      "daysTe": "వారాంతాలు",
+      "windows": [
+       "08:00–20:00"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "1994 E Lake Dr, Casselberry, FL 32707",
+      "reportingPointTe": "హిందూ సొసైటీ, ఆర్లాండో",
+      "notes": {
+       "en": "General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://www.orlandohindutemple.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "407-699-5277",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindu+Society+of+Central+Florida%2C+Orlando+1994+E+Lake+Dr%2C+Casselberry%2C+FL+32707",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://orlandohindutemple.org/contact-us/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "dfw-hindu-temple",
+   "name": {
+    "en": "DFW Hindu Temple (Ekta Mandir), Irving",
+    "te": "DFW హిందూ ఆలయం, ఇర్వింగ్"
+   },
+   "deity": "Multi-deity Ekta Mandir",
+   "deityTe": "బహు దేవతలు",
+   "city": "Irving",
+   "cityTe": "ఇర్వింగ్",
+   "district": "Dallas County",
+   "districtTe": "డల్లాస్ కౌంటీ",
+   "state": "Texas",
+   "stateTe": "టెక్సాస్",
+   "country": "United States",
+   "famousFor": {
+    "en": "Dallas–Fort Worth Ekta Mandir since 1991.",
+    "te": "1991 నుండి డల్లాస్–ఫోర్ట్ వర్త్ ఏక్తా మందిర్."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekdays",
+      "daysTe": "వారపు రోజులు",
+      "windows": [
+       "09:30–13:00",
+       "17:30–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–17:30",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Weekends",
+      "daysTe": "వారాంతాలు",
+      "windows": [
+       "09:00–20:30"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "1605 North Britain Road, Irving, TX 75061",
+      "reportingPointTe": "DFW హిందూ ఆలయం, ఇర్వింగ్",
+      "notes": {
+       "en": "PARTIAL ENTRY — No general email verified. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Archana",
+      "te": "అర్చన"
+     },
+     "time": "Official services page",
+     "timeTe": "Official services page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 15,
+     "currency": "USD",
+     "priceUnverified": true
+    },
+    {
+     "name": {
+      "en": "Individual Abhishekam",
+      "te": "అభిషేకం"
+     },
+     "time": "Official services page",
+     "timeTe": "Official services page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 101,
+     "currency": "USD",
+     "priceUnverified": true
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://dfwhindutemple.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "972-445-3111",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=DFW+Hindu+Temple+%28Ekta+Mandir%29%2C+Irving+1605+North+Britain+Road%2C+Irving%2C+TX+75061",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.dfwhindutemple.org/"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.dfwhindutemple.org/services/priest-services/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "cincinnati-hindu-temple",
+   "name": {
+    "en": "Hindu Temple of Greater Cincinnati",
+    "te": "హిందూ ఆలయం, సిన్సినాటి"
+   },
+   "deity": "Sri Venkateswara and other deities",
+   "deityTe": "శ్రీ వేంకటేశ్వర స్వామి తదితరులు",
+   "city": "Cincinnati",
+   "cityTe": "సిన్సినాటి",
+   "district": "Hamilton County",
+   "districtTe": "హామిల్టన్ కౌంటీ",
+   "state": "Ohio",
+   "stateTe": "ఒహాయో",
+   "country": "United States",
+   "famousFor": {
+    "en": "Cincinnati metro Venkateswara temple.",
+    "te": "సిన్సినాటి వేంకటేశ్వర ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekdays",
+      "daysTe": "వారపు రోజులు",
+      "windows": [
+       "09:00–12:45",
+       "17:00–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "12:45–17:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Weekends",
+      "daysTe": "వారాంతాలు",
+      "windows": [
+       "09:00–20:30"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "720 Barg Salt Run Rd, Cincinnati, OH 45244",
+      "reportingPointTe": "హిందూ ఆలయం, సిన్సినాటి",
+      "notes": {
+       "en": "PARTIAL ENTRY — Email from official newsletter PDFs. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Sri Venkateswara Archana",
+      "te": "శ్రీ వేంకటేశ్వర అర్చన"
+     },
+     "time": "Official sponsorship page",
+     "timeTe": "Official sponsorship page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 21,
+     "currency": "USD",
+     "priceUnverified": true
+    },
+    {
+     "name": {
+      "en": "Abhishekam",
+      "te": "అభిషేకం"
+     },
+     "time": "Official sponsorship page",
+     "timeTe": "Official sponsorship page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 101,
+     "currency": "USD",
+     "priceUnverified": true
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://cincinnatitemple.com",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "513-528-3714",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindu+Temple+of+Greater+Cincinnati+720+Barg+Salt+Run+Rd%2C+Cincinnati%2C+OH+45244",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://cincinnatitemple.com/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "indianapolis-htci",
+   "name": {
+    "en": "Hindu Temple of Central Indiana, Indianapolis",
+    "te": "హిందూ ఆలయం, ఇండియానాపోలిస్"
+   },
+   "deity": "Multi-deity (Balaji, Ganesha, Hanuman, Shiva, Durga and others)",
+   "deityTe": "బహు దేవతలు",
+   "city": "Indianapolis",
+   "cityTe": "ఇండియానాపోలిస్",
+   "district": "Marion County",
+   "districtTe": "మారియన్ కౌంటీ",
+   "state": "Indiana",
+   "stateTe": "ఇండియానా",
+   "country": "United States",
+   "famousFor": {
+    "en": "Central Indiana's large multi-deity temple.",
+    "te": "సెంట్రల్ ఇండియానా పెద్ద బహు దేవతా ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekdays",
+      "daysTe": "వారపు రోజులు",
+      "windows": [
+       "09:00–11:30",
+       "18:00–20:00"
+      ],
+      "breaks": [
+       {
+        "window": "11:30–18:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Weekends",
+      "daysTe": "వారాంతాలు",
+      "windows": [
+       "09:00–20:00"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "3350 N German Church Rd, Indianapolis, IN 46235",
+      "reportingPointTe": "హిందూ ఆలయం, ఇండియానాపోలిస్",
+      "notes": {
+       "en": "PARTIAL ENTRY — Weekday evening close conflict on site (8:00 vs 8:30 PM) — confirm. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Archana",
+      "te": "అర్చన"
+     },
+     "time": "Official event page",
+     "timeTe": "Official event page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 12,
+     "currency": "USD",
+     "priceUnverified": true
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://htci.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "317-891-9199",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindu+Temple+of+Central+Indiana%2C+Indianapolis+3350+N+German+Church+Rd%2C+Indianapolis%2C+IN+46235",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://htci.org/"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://htci.org/contact"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "edinburgh-hindu-mandir",
+   "name": {
+    "en": "Edinburgh Hindu Mandir & Cultural Centre",
+    "te": "ఎడిన్‌బర్గ్ హిందూ మందిర్"
+   },
+   "deity": "Multi-deity (Shiva, Hanuman, Vishnu)",
+   "deityTe": "బహు దేవతలు",
+   "city": "Edinburgh",
+   "cityTe": "ఎడిన్‌బర్గ్",
+   "district": "City of Edinburgh",
+   "districtTe": "ఎడిన్‌బర్గ్ నగరం",
+   "state": "Scotland",
+   "stateTe": "స్కాట్లాండ్",
+   "country": "United Kingdom",
+   "famousFor": {
+    "en": "Scotland's capital Hindu cultural hub in Leith.",
+    "te": "లీత్‌లో స్కాట్లాండ్ రాజధాని హిందూ కేంద్రం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "St Andrew Place, Leith, Edinburgh EH6 7EG",
+      "reportingPointTe": "ఎడిన్‌బర్గ్ హిందూ మందిర్",
+      "notes": {
+       "en": "PARTIAL ENTRY — No daily opening hours published; regular events only (Mon Shiv Abhishek 6:30 PM, Sun bhajans 12–2 PM). General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://edinburghhindumandir.org.uk",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "0131 677 0905",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Edinburgh+Hindu+Mandir+%26+Cultural+Centre+St+Andrew+Place%2C+Leith%2C+Edinburgh+EH6+7EG",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://edinburghhindumandir.org.uk/regular-events-at-the-temple/"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://edinburghhindumandir.org.uk/contact/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "burnaby-hindu-temple",
+   "name": {
+    "en": "Hindu Temple Burnaby, Vancouver",
+    "te": "హిందూ ఆలయం, బర్నబీ (వాంకూవర్)"
+   },
+   "deity": "Multi-deity Sanatana Dharma temple",
+   "deityTe": "బహు దేవతలు",
+   "city": "Burnaby",
+   "cityTe": "బర్నబీ",
+   "district": "Metro Vancouver",
+   "districtTe": "మెట్రో వాంకూవర్",
+   "state": "British Columbia",
+   "stateTe": "బ్రిటిష్ కొలంబియా",
+   "country": "Canada",
+   "famousFor": {
+    "en": "One of Canada's oldest Hindu temples (1972).",
+    "te": "కెనడా పురాతన హిందూ ఆలయాలలో ఒకటి (1972)."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Daily",
+      "daysTe": "ప్రతిరోజూ",
+      "windows": [
+       "08:00–20:00"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "5420 Marine Dr, Burnaby BC V5J 3G8",
+      "reportingPointTe": "హిందూ ఆలయం, బర్నబీ (వాంకూవర్)",
+      "notes": {
+       "en": "General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://www.hindutempleburnaby.net",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "604-299-5922",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hindu+Temple+Burnaby%2C+Vancouver+5420+Marine+Dr%2C+Burnaby+BC+V5J+3G8",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.hindutempleburnaby.net/"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.hindutempleburnaby.net/faq"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "adelaide-ganesha",
+   "name": {
+    "en": "Shri Ganesha Temple, Adelaide",
+    "te": "శ్రీ గణేశ ఆలయం, అడిలైడ్"
+   },
+   "deity": "Shri Ganesha",
+   "deityTe": "శ్రీ గణేశుడు",
+   "city": "Adelaide",
+   "cityTe": "అడిలైడ్",
+   "district": "City of Marion",
+   "districtTe": "మారియన్ నగరం",
+   "state": "South Australia",
+   "stateTe": "సౌత్ ఆస్ట్రేలియా",
+   "country": "Australia",
+   "famousFor": {
+    "en": "First Hindu temple in South Australia (1986), heritage-listed.",
+    "te": "సౌత్ ఆస్ట్రేలియా మొదటి హిందూ ఆలయం (1986)."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekdays",
+      "daysTe": "వారపు రోజులు",
+      "windows": [
+       "07:00–08:30",
+       "17:30–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "08:30–17:30",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Weekends",
+      "daysTe": "వారాంతాలు",
+      "windows": [
+       "08:00–13:00",
+       "17:30–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–17:30",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "3A Dwyer Road, Oaklands Park SA 5046",
+      "reportingPointTe": "శ్రీ గణేశ ఆలయం, అడిలైడ్",
+      "notes": {
+       "en": "PARTIAL ENTRY — Seva prices only in 2021 newsletter — excluded as dated. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://hindusocietysa.com.au/shri-ganesha-temple/",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "08 8358 4005",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shri+Ganesha+Temple%2C+Adelaide+3A+Dwyer+Road%2C+Oaklands+Park+SA+5046",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://hindusocietysa.com.au/shri-ganesha-temple/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "wellington-venkateswara",
+   "name": {
+    "en": "Sri Venkateswara Swamy Temple of Wellington",
+    "te": "శ్రీ వేంకటేశ్వర స్వామి ఆలయం, వెల్లింగ్టన్"
+   },
+   "deity": "Lord Venkateswara",
+   "deityTe": "శ్రీ వేంకటేశ్వర స్వామి",
+   "city": "Wainuiomata, Lower Hutt",
+   "cityTe": "వైనుయోమాటా, లోయర్ హట్",
+   "district": "Wellington Region",
+   "districtTe": "వెల్లింగ్టన్ ప్రాంతం",
+   "state": "Wellington",
+   "stateTe": "వెల్లింగ్టన్",
+   "country": "New Zealand",
+   "famousFor": {
+    "en": "Wellington region's Venkateswara temple.",
+    "te": "వెల్లింగ్టన్ ప్రాంత వేంకటేశ్వర ఆలయం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Weekday & Sun evenings",
+      "daysTe": "వారపు రోజులు, ఆదివారం సాయంత్రం",
+      "windows": [
+       "19:00–20:30"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Weekend mornings",
+      "daysTe": "వారాంత ఉదయం",
+      "windows": [
+       "09:30–11:30"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Saturday evening",
+      "daysTe": "శనివారం evening",
+      "windows": [
+       "18:30–20:30"
+      ],
+      "breaks": [],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "25 Waiu Street, Wainuiomata, Lower Hutt 5014",
+      "reportingPointTe": "శ్రీ వేంకటేశ్వర స్వామి ఆలయం, వెల్లింగ్టన్",
+      "notes": {
+       "en": "PARTIAL ENTRY — Hours headed 'from 1 Sep 2021' on site — re-confirm currency. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Archana Seva",
+      "te": "అర్చన సేవ"
+     },
+     "time": "Event page",
+     "timeTe": "Event page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 21,
+     "currency": "NZD",
+     "priceUnverified": true
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://www.svwt.org.nz",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "04 586 5045",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Venkateswara+Swamy+Temple+of+Wellington+25+Waiu+Street%2C+Wainuiomata%2C+Lower+Hutt+5014",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.svwt.org.nz/copy-of-temple-services"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "hamilton-balaji",
+   "name": {
+    "en": "Sri Balaji Temple, Hamilton",
+    "te": "శ్రీ బాలాజీ ఆలయం, హామిల్టన్"
+   },
+   "deity": "Sri Venkateswara with Sridevi and Bhudevi",
+   "deityTe": "శ్రీ వేంకటేశ్వర స్వామి, శ్రీదేవి, భూదేవి",
+   "city": "Hamilton",
+   "cityTe": "హామిల్టన్",
+   "district": "Waikato",
+   "districtTe": "వైకాటో",
+   "state": "Waikato",
+   "stateTe": "వైకాటో",
+   "country": "New Zealand",
+   "famousFor": {
+    "en": "Hamilton's Balaji temple; Maha Kumbhabhishekam Mar 2027.",
+    "te": "హామిల్టన్ బాలాజీ ఆలయం; 2027 మార్చిలో మహా కుంభాభిషేకం."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [
+     {
+      "days": "Mon–Thu",
+      "daysTe": "సోమ–గురు",
+      "windows": [
+       "11:00–13:00",
+       "17:30–20:00"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–17:30",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Friday",
+      "daysTe": "శుక్రవారం",
+      "windows": [
+       "11:00–13:00",
+       "17:00–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–17:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Saturday",
+      "daysTe": "శనివారం",
+      "windows": [
+       "09:30–14:30",
+       "17:00–20:30"
+      ],
+      "breaks": [
+       {
+        "window": "14:30–17:00",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     },
+     {
+      "days": "Sunday",
+      "daysTe": "ఆదివారం",
+      "windows": [
+       "10:00–13:00",
+       "17:30–19:30"
+      ],
+      "breaks": [
+       {
+        "window": "13:00–17:30",
+        "note": {
+         "en": "Temple closed between sessions.",
+         "te": "విడతల మధ్య ఆలయం మూసివే ఉంటుంది."
+        }
+       }
+      ],
+      "note": {
+       "en": "Hours per the temple's official site, verified 2026-12-29.",
+       "te": "ఆలయ అధికారిక సైట్ ప్రకారం సమయాలు; 2026-12-29న ధృవీకరించారు."
+      }
+     }
+    ],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "2 Kent Street, Frankton, Hamilton 3204",
+      "reportingPointTe": "శ్రీ బాలాజీ ఆలయం, హామిల్టన్",
+      "notes": {
+       "en": "General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [
+    {
+     "name": {
+      "en": "Archana",
+      "te": "అర్చన"
+     },
+     "time": "Official seva page",
+     "timeTe": "Official seva page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 5,
+     "currency": "NZD",
+     "priceUnverified": true
+    },
+    {
+     "name": {
+      "en": "Abhishekam",
+      "te": "అభిషేకం"
+     },
+     "time": "Official seva page",
+     "timeTe": "Official seva page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 21,
+     "currency": "NZD",
+     "priceUnverified": true
+    },
+    {
+     "name": {
+      "en": "Sri Satyanarayana Puja",
+      "te": "శ్రీ సత్యనారాయణ పూజ"
+     },
+     "time": "Official seva page",
+     "timeTe": "Official seva page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 91,
+     "currency": "NZD",
+     "priceUnverified": true
+    },
+    {
+     "name": {
+      "en": "Srinivasa Kalyanam",
+      "te": "శ్రీనివాస కల్యాణం"
+     },
+     "time": "Official seva page",
+     "timeTe": "Official seva page",
+     "priceINR": null,
+     "per": "person",
+     "booking": "offline",
+     "notes": {
+      "en": "Price per the temple's official site, verified 2026-12-29.",
+      "te": "ఆలయ అధికారిక సైట్ ప్రకారం ధర; 2026-12-29న ధృవీకరించారు."
+     },
+     "priceLocal": 251,
+     "currency": "NZD",
+     "priceUnverified": true
+    }
+   ],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://www.sribalaji.co.nz",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": "+64 7 847 0266",
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Balaji+Temple%2C+Hamilton+2+Kent+Street%2C+Frankton%2C+Hamilton+3204",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.sribalaji.co.nz/home/temple-timings"
+    },
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://www.sribalaji.co.nz/special-pujas-sevas"
+    }
+   ],
+   "lastVerified": "2026-12-29"
+  },
+  {
+   "id": "veeramakaliamman-singapore",
+   "name": {
+    "en": "Sri Veeramakaliamman Temple, Singapore",
+    "te": "శ్రీ వీరమాకాళియమ్మన్ ఆలయం, సింగపూర్"
+   },
+   "deity": "Sri Veeramakaliamman (Kali)",
+   "deityTe": "శ్రీ వీరమాకాళియమ్మన్",
+   "city": "Singapore",
+   "cityTe": "సింగపూర్",
+   "district": "Central Region",
+   "districtTe": "సెంట్రల్ ప్రాంతం",
+   "state": "Singapore",
+   "stateTe": "సింగపూర్",
+   "country": "Singapore",
+   "famousFor": {
+    "en": "One of Singapore's oldest Hindu temples, in Little India.",
+    "te": "లిటిల్ ఇండియాలో సింగపూర్ పురాతన హిందూ ఆలయాలలో ఒకటి."
+   },
+   "heroImage": null,
+   "imageCredit": null,
+   "imageLicense": null,
+   "darshanam": {
+    "generalHours": [],
+    "types": [
+     {
+      "name": {
+       "en": "General Darshanam (walk-in)",
+       "te": "సాధారణ దర్శనం (నేరుగా రావచ్చు)"
+      },
+      "priceINR": null,
+      "mode": "walk-in",
+      "reportingPoint": "141 Serangoon Road, Singapore 218042",
+      "reportingPointTe": "శ్రీ వీరమాకాళియమ్మన్ ఆలయం, సింగపూర్",
+      "notes": {
+       "en": "PARTIAL ENTRY — Hours UNVERIFIED on website; refurbishment Balalayam hours on official Facebook until Q2 2027 — confirm. General darshan during published hours; confirm on the official site before travelling, especially on festival days.",
+       "te": "పాక్షిక ఎంట్రీ — వివరాలు ధృవీకరణలో ఉన్నాయి. ప్రచురించిన సమయాల్లో సాధారణ దర్శనం; ముఖ్యంగా పండుగ రోజుల్లో ప్రయాణానికి ముందు అధికారిక సైట్‌లో నిర్ధారించుకోండి."
+      },
+      "priceUnverified": true
+     }
+    ]
+   },
+   "sevas": [],
+   "prasadam": [],
+   "specialQuotas": [],
+   "practical": {
+    "dressCode": null,
+    "phonesLockers": null,
+    "bestTime": null,
+    "crowdNote": null
+   },
+   "booking": {
+    "officialUrl": "https://srivkt.org",
+    "releaseNote": {
+     "en": "Kalpam lists only and does not book. Check the official site for darshan, sevas and festival arrangements.",
+     "te": "కల్పం సమాచారం మాత్రమే ఇస్తుంది; బుకింగ్ చేయదు. దర్శనం, సేవలు, పండుగ ఏర్పాట్ల కోసం అధికారిక సైట్ చూడండి."
+    }
+   },
+   "phone": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sri+Veeramakaliamman+Temple%2C+Singapore+141+Serangoon+Road%2C+Singapore+218042",
+   "sources": [
+    {
+     "section": "official site / verification 2026-12-29",
+     "url": "https://srivkt.org/"
+    }
+   ],
+   "lastVerified": "2026-12-29"
   }
- ],
- "version": 1
+ ]
 }
